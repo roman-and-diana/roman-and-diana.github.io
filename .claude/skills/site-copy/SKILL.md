@@ -10,7 +10,7 @@ Adapted from the HooksBy `copywriting` skill for this site. Full AI-tell blackli
 ## What the site sells (read before writing)
 - **Brands** (homepage `index.html`): UGC and AI video by Diana — Reels/TikTok ads, product videos. Proof on the page:
   portfolio, brand logos, reviews, "готові відео за 48 годин". Goal: a DM / Instagram contact (`.btn-cta`,
-  `.floating-cta`, service buttons). Analytics counts these clicks (`src/js/analytics.js`, GA on home and hub only).
+  `.floating-cta`, service buttons). Analytics counts these clicks (`data-cta` → `contact_click`: `src/js/home.js` on home, inline script on the hub).
 - **Creators and beginners** (guides): free prompts and tutorials. Goal, in order: they get the result → follow
   @diana.tsiolkovska → come back for more guides → some of them DM for collabs or recommend her to brands.
 - A guide is also proof of skill for brands: "this person knows Seedance / Nano Banana / HooksBy inside out".

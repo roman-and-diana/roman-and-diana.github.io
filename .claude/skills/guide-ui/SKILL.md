@@ -14,6 +14,13 @@ section they need.
 - They came for one thing (the prompt, the steps). Everything else (profile, other guides, DM) comes after they got it.
 
 ## Use what exists (never re-invent)
+**Design B guides** (`kino-z-konem`, `avtovoronka`; every guide once migrated) load `src/css/site.css` + `src/css/guide-b.css`:
+`.mast--guide` with `.crumbs`, `.feature` cover (`--shot` for app screenshots) with h1 + `.kick`, `.lede`, `.facts-line`,
+`.hb` product box, `.def` one-line definition, `.gbody` (+ `.aside`), `.gsteps > .step` (`--shot`, `.path`, `.opt`),
+`.flow`, `.jump`, `.pbox` with `.ph`, `.pact`, `pre.prompt`, `.field` + `.seg`, `.tl` timeline, `.fixes`, `details` FAQ,
+`.plans`, `.after`, `.related` with `.rows > li > a.row`, `.finale`, `.authorband .sig`, `.float`. Copy the closest of
+those two pages. Everything below is the old dark system, still used by the guides not migrated yet.
+
 Guide pages load `src/css/guide.css` → `components/guide-page.css`. Its vocabulary (grep the `/* ---------- name` headers):
 - Hero: `.hero` with the `.ceiling` grid signature, `.backlink` «← Всі гайди», `.eyebrow`, `h1` with one `.accent` word,
   `.lede`, `.chips` (format / model / length), `.author` pill.

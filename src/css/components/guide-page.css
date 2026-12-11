@@ -2289,6 +2289,14 @@ a.step:focus-visible {
     display: none;
 }
 
+/* Secondary link under a tip (e.g. "Одразу з Creator Pro →"): a full 44 px tap target */
+.tip .tip__link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    margin-top: 4px;
+}
+
 .updated {
     margin: 10px 0 0;
     font-size: 13px;

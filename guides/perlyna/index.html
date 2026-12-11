@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Зміни все навколо, крім себе: AI-відео в Genjutsu | Diana Tsiolkovska</title>
-<meta name="description" content="Промпти для Nano Banana Pro і Higgsfield Genjutsu: сейфова кімната з кольє, паркінг з вишневим Brabus, охоронець і новий образ. Твоє обличчя, голос і рухи лишаються справжніми.">
+<title>Зміни все навколо, крім себе: промпти для Genjutsu</title>
+<meta name="description" content="7 промптів для Nano Banana Pro і Higgsfield Genjutsu: сейф із кольє, паркінг з вишневим Brabus, охоронець і сукня з кристалами. Обличчя, голос і рухи твої.">
 <link rel="canonical" href="https://diana-creator.site/guides/perlyna/">
-<meta name="theme-color" content="#03000a">
+<meta name="theme-color" content="#ffffff">
 
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://diana-creator.site/guides/perlyna/">
@@ -15,6 +15,8 @@
 <meta property="og:image" content="https://diana-creator.site/assets/me.png">
 <meta property="og:locale" content="uk_UA">
 <meta property="og:site_name" content="Diana Tsiolkovska">
+<meta property="article:published_time" content="2026-10-01">
+<meta property="article:modified_time" content="2026-12-11">
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Зміни все навколо, крім себе">
@@ -27,10 +29,26 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;500;700;900&family=Manrope:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-
-<!-- Relative path so the page also renders when opened straight from disk -->
-<link rel="stylesheet" href="../../src/css/guide.css">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;family=Onest:wght@400;500;600&amp;family=Prata&amp;family=Source+Serif+4:opsz,wght@18,400;18,600&amp;display=swap" rel="stylesheet">
+<!-- Relative paths so the page also renders when opened straight from disk -->
+<link rel="stylesheet" href="../../src/css/site.css">
+<link rel="stylesheet" href="../../src/css/guide-b.css">
+<style>
+/* Page-scoped: type cover (no photo yet), scenes with two prompt boxes each, h4 in a box, tip line */
+.pg-perlyna .feature--type { min-height: 520px; }
+.pg-perlyna .feature--type .pic { background: var(--lilac); display: flex; align-items: flex-end; padding: 40px clamp(16px, 4vw, 64px); }
+.pg-perlyna .feature--type .pic b { font: 400 clamp(56px, 7vw, 104px)/.95 Prata, Georgia, serif; color: var(--acc); letter-spacing: -.02em; }
+.pg-perlyna .scene { margin-top: 56px; scroll-margin-top: 16px; }
+.pg-perlyna .scene > h3 { font-size: clamp(26px, 3vw, 32px); margin: 6px 0 10px; }
+.pg-perlyna .pbox h4 { font: 400 22px/1.2 Prata, Georgia, serif; margin: 0; }
+.pg-perlyna .tip { border-left: 2px solid var(--acc); padding: 2px 0 2px 14px; font-size: 16px; color: var(--sub); }
+.pg-perlyna .tip b { display: block; font: 600 16px/1.4 Onest, sans-serif; color: var(--ink); margin-bottom: 2px; }
+@media (max-width: 760px) {
+  .pg-perlyna .feature--type .pic { aspect-ratio: auto; padding: 20px var(--side); }
+  .pg-perlyna .feature--type .pic b { font-size: 44px; }
+  .pg-perlyna .scene { margin-top: 44px; }
+}
+</style>
 
 <script type="application/ld+json">
 {
@@ -41,6 +59,8 @@
   "url": "https://diana-creator.site/guides/perlyna/",
   "inLanguage": "uk",
   "image": "https://diana-creator.site/assets/me.png",
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-11",
   "author": {
     "@type": "Person",
     "name": "Diana Tsiolkovska",
@@ -59,211 +79,161 @@
   }
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "Чому Objects swap, а не Motion transfer?", "acceptedAnswer": { "@type": "Answer", "text": "Motion transfer перебудовує все, включно з тобою. Objects swap бере тебе з відео, а кімнату, машину й сукню з фото." } },
+    { "@type": "Question", "name": "Чи додавати свої фото в референси?", "acceptedAnswer": { "@type": "Answer", "text": "Ні. Ти вже є у відео, зайве фото збиває модель." } },
+    { "@type": "Question", "name": "Охоронець не зʼявився у відео. Що робити?", "acceptedAnswer": { "@type": "Answer", "text": "Genjutsu створений для заміни, а не для додавання людей, тож охоронець може зʼявитися не з першого разу. Надійніше попросити когось постояти позаду тебе під час зйомки: тоді модель просто замінить цю людину на охоронця." } },
+    { "@type": "Question", "name": "Що робити, якщо обличчя змінилось?", "acceptedAnswer": { "@type": "Answer", "text": "Розділи на два проходи: спершу сукня, кольє й петличка (кімнату лиши), потім результат знову в Genjutsu вже для паркінгу й охоронця. Якщо AI щось змінив у тобі, у CapCut можна накласти оригінальне обличчя маскою." } },
+    { "@type": "Question", "name": "У якій якості генерувати?", "acceptedAnswer": { "@type": "Answer", "text": "Спершу тест на 720p, фінал на 1080p. Так не спалиш кредити на невдалу спробу." } }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Головна", "item": "https://diana-creator.site/" },
+    { "@type": "ListItem", "position": 2, "name": "Гайди", "item": "https://diana-creator.site/guides/" },
+    { "@type": "ListItem", "position": 3, "name": "Зміни все навколо, крім себе", "item": "https://diana-creator.site/guides/perlyna/" }
+  ]
+}
+</script>
 </head>
-<body>
+<body class="B pg-perlyna">
+<a class="skip" href="#main">Перейти до змісту</a>
 
-<div class="global-background">
-  <div class="gradient-orb orb-1"></div>
-  <div class="gradient-orb orb-2"></div>
-  <div class="gradient-orb orb-3"></div>
-  <div class="grid-overlay"></div>
+<div class="wrap">
+<header class="mast mast--guide">
+<nav class="crumbs" aria-label="Шлях до сторінки"><ol><li><a href="../../">Головна</a></li><li><a href="../">Гайди</a></li><li aria-current="page">Зміни все навколо, крім себе</li></ol></nav>
+<a class="logo" href="../../" aria-label="Diana Tsiolkovska, головна">Diana Tsiolkovska</a>
+</header>
 </div>
 
-<a href="https://ig.me/m/diana.tsiolkovska"
-   target="_blank" rel="noopener noreferrer"
-   class="floating-cta"
-   aria-label="Написати в Instagram Direct">
-  <span>Написати</span>
-  <span aria-hidden="true">✈️</span>
-</a>
+<main id="main">
+<section class="feature feature--type" aria-labelledby="title">
+<div class="pic" aria-hidden="true"><b>Сейф і&nbsp;Brabus</b></div>
+<div class="txt">
+<h1 id="title"><span class="kick">Заміна локації у відео: промпти для Genjutsu</span>Зміни все навколо, крім себе</h1>
+<p class="lede">Готові промпти, якими я перенесла себе з орендованої квартири в сейфову кімнату, на паркінг до вишневого Brabus і в сукню з кольє La Peregrina. <b>Ти лишаєшся собою:</b> обличчя, міміка, голос і рухи з твого відео, а все довкола змінює AI.</p>
+<ul class="facts-line"><li>7 промптів · EN</li><li>Nano Banana Pro</li><li>Higgsfield Genjutsu</li></ul>
+<div class="acts"><a class="btn btn--go" href="#prompts">Перейти до промптів</a><span class="meta"><a href="../../">Діана Ціолковська</a>, <a href="https://www.instagram.com/diana.tsiolkovska/" target="_blank" rel="noopener noreferrer">@diana.tsiolkovska</a> · Оновлено: <time datetime="2026-12">грудень 2026</time></span></div>
+</div>
+</section>
 
-<header class="hero">
-  <div class="ceiling"><div class="ceiling__glow"></div><div class="ceiling__grid"></div></div>
-  <div class="wrap hero__inner">
-    <a class="backlink" href="../"><span aria-hidden="true">←</span> Всі гайди</a>
-    <p class="eyebrow">AI · Відео · 4 сцени · 7 промптів</p>
-    <h1>Зміни все навколо,<br><span class="accent">крім себе</span></h1>
-    <p class="lede">
-      Готові промпти, якими я перенесла себе з орендованої квартири в сейфову кімнату, на паркінг
-      до вишневого Brabus і в сукню з кольє La Peregrina. <strong>Ти лишаєшся собою</strong> — обличчя,
-      міміка, голос і рухи з твого відео, а все довкола змінює AI.
-    </p>
-    <ul class="chips">
-      <li>7 промптів · EN</li>
-      <li>Nano Banana Pro</li>
-      <li>Higgsfield Genjutsu</li>
-    </ul>
+<div class="wrap">
+<div class="gbody">
+<div>
+<p class="def"><b>«Зміни все навколо, крім себе»</b> — це 7 промптів англійською для 4 сцен: фото-референс локації робиш у Nano Banana Pro, а відео в Higgsfield Genjutsu, у режимі Objects swap.</p>
 
-    <div class="author">
-      <img src="../../assets/me.png" alt="Diana Tsiolkovska" width="52" height="52" loading="lazy">
-      <div>
-        <div class="author__name">@diana.tsiolkovska</div>
-        <div class="author__role">UGC &amp; AI Creator · твій гайд від Діани</div>
-      </div>
-    </div>
-  </div>
-</header>
+<h2 id="how">Як замінити локацію у відео через Genjutsu</h2>
+<p class="sub">Тебе модель бере з відео, а кімнату, машину й сукню — з фото. Тому спершу готуємо референси, а потім міняємо світ навколо.</p>
+<ol class="gsteps">
+<li class="step"><span class="n" aria-hidden="true">1</span><div><h3>Знімаєш себе вдома на штатив</h3><p>Будь-яка кімната, камера не рухається. Говориш текст, рухаєшся як треба для сцени.</p></div></li>
+<li class="step"><span class="n" aria-hidden="true">2</span><div><h3>Генеруєш фото-референс локації без себе</h3><p>Nano Banana Pro: береш кадр зі свого відео і прибираєш себе з нього. Так AI не має нагоди змінити тобі обличчя.</p></div></li>
+<li class="step"><span class="n" aria-hidden="true">3</span><div><h3>Заливаєш відео й референси в Higgsfield Genjutsu</h3><p>Режим <i>Objects swap</i>. Тебе модель бере з відео, а кімнату, машину, сукню — з фото.</p></div></li>
+<li class="step"><span class="n" aria-hidden="true">4</span><div><h3>Монтуєш у CapCut</h3><p>Склейки, звуки, лічильник грошей. Якщо AI щось змінив у тобі, накладаєш оригінальне обличчя маскою.</p></div></li>
+</ol>
 
-<main class="wrap">
+<h2 id="rules" class="gsec">5 правил, без яких не вийде</h2>
+<p class="sub">Більшість невдалих генерацій ламаються саме тут, а не в промпті.</p>
+<div class="fixes">
+<div><b>Objects swap, а не Motion transfer</b><p>Motion transfer перебудовує все, включно з тобою.</p></div>
+<div><b>Не додавай свої фото в референси</b><p>Ти вже є у відео, зайве фото збиває модель.</p></div>
+<div><b>Обрізай чужі обличчя з референсів</b><p>Сукня з Pinterest — лише від шиї донизу, інакше чуже обличчя «перетече» на твоє.</p></div>
+<div><b>Порядок референсів = номери в промпті</b><p>Перше фото — це @image1, друге — @image2 і так далі.</p></div>
+<div><b>Спершу тест на 720p, фінал на 1080p</b><p>Так не спалиш кредити на невдалу спробу.</p></div>
+</div>
 
-  <section>
-    <div class="sect-head">
-      <span class="sect-num">Крок за кроком</span>
-      <h2>Як це працює</h2>
-      <p class="sect-sub">Тебе модель бере з відео, а кімнату, машину й сукню — з фото. Тому спершу готуємо референси, а потім міняємо світ навколо.</p>
-    </div>
+<h2 id="prompts" class="gsec">Промпти для 4 сцен: Nano Banana Pro і Genjutsu</h2>
+<p class="sub">У кожній сцені два кроки: 1 — фото-референс у Nano Banana Pro, 2 — відео в Genjutsu з цим референсом.</p>
+<ol class="jump" aria-label="Сцени">
+<li><a href="#vault"><span>1</span>Сейф</a></li>
+<li><a href="#guard"><span>2</span>Сейф + охорона</a></li>
+<li><a href="#parking"><span>3</span>Паркінг</a></li>
+<li><a href="#gown"><span>4</span>Новий образ</a></li>
+</ol>
 
-    <div class="steps">
-      <div class="step">
-        <span class="step__n">01</span>
-        <div>
-          <span class="step__t">Знімаєш себе вдома на штатив</span>
-          <p>Будь-яка кімната, камера не рухається. Говориш текст, рухаєшся як треба для сцени.</p>
-        </div>
-      </div>
-      <div class="step">
-        <span class="step__n">02</span>
-        <div>
-          <span class="step__t">Генеруєш фото-референс локації без себе</span>
-          <p>Nano Banana Pro: береш кадр зі свого відео і прибираєш себе з нього. Так AI не має нагоди змінити тобі обличчя.</p>
-        </div>
-      </div>
-      <div class="step">
-        <span class="step__n">03</span>
-        <div>
-          <span class="step__t">Заливаєш відео + референси в Higgsfield Genjutsu</span>
-          <p>Режим <i>Objects swap</i>. Тебе модель бере з відео, а кімнату, машину, сукню — з фото.</p>
-        </div>
-      </div>
-      <div class="step">
-        <span class="step__n">04</span>
-        <div>
-          <span class="step__t">Монтуєш у CapCut</span>
-          <p>Склейки, звуки, лічильник грошей. Якщо AI щось змінив у тобі — накладаєш оригінальне обличчя маскою.</p>
-        </div>
-      </div>
-    </div>
-  </section>
+<section class="scene" id="vault" aria-labelledby="vault-title">
+<p class="kick">Сцена 1 · Сейф · без охоронця</p>
+<h3 id="vault-title">Я в сейфовій кімнаті поруч із кольє</h3>
+<p class="sub">Фото кімнати + відео. Найпростіша сцена — з неї варто почати.</p>
 
-  <section>
-    <div class="sect-head">
-      <span class="sect-num">Перед стартом</span>
-      <h2>5 правил, без яких не вийде</h2>
-      <p class="sect-sub">Більшість невдалих генерацій ламаються саме тут, а не в промпті.</p>
-    </div>
-
-    <div class="tips">
-      <div class="tip"><b>Objects swap, а не Motion transfer</b>Motion transfer перебудовує все, включно з тобою.</div>
-      <div class="tip"><b>Не додавай свої фото в референси</b>Ти вже є у відео — зайве фото збиває модель.</div>
-      <div class="tip"><b>Обрізай чужі обличчя з референсів</b>Сукня з Pinterest — лише від шиї донизу, інакше чуже обличчя «перетече» на твоє.</div>
-      <div class="tip"><b>Порядок референсів = номери в промпті</b>Перше фото — це @image1, друге — @image2 і так далі.</div>
-      <div class="tip"><b>Спершу тест на 720p, фінал на 1080p</b>Так не спалиш кредити на невдалу спробу.</div>
-    </div>
-  </section>
-
-  <section>
-    <div class="sect-head">
-      <span class="sect-num">Промпти / EN</span>
-      <h2>Чотири сцени з відео</h2>
-      <p class="sect-sub">У кожній сцені два кроки: <b>1</b> — фото-референс у Nano Banana Pro, <b>2</b> — відео в Genjutsu з цим референсом.</p>
-    </div>
-
-    <nav class="jump" aria-label="Сцени">
-      <a href="#vault"><b>01</b>Сейф</a>
-      <a href="#guard"><b>02</b>Сейф + охорона</a>
-      <a href="#parking"><b>03</b>Паркінг</a>
-      <a href="#gown"><b>04</b>Новий образ</a>
-    </nav>
-
-    <div class="cards">
-
-      <article class="card" id="vault">
-        <div class="card__top"><span class="card__n">01</span><h3>Я в сейфовій кімнаті поруч із кольє</h3></div>
-        <div class="card__tags"><span class="guide-tag">Сейф</span><span class="guide-tag">Без охоронця</span></div>
-        <p class="card__desc">Фото кімнати + відео. Найпростіша сцена — з неї варто почати.</p>
-
-        <div class="prompt">
-          <div class="prompt__label"><span class="prompt__step">1</span><span class="prompt__text">Фото: порожня сейфова кімната</span><span class="prompt__tool">Nano Banana Pro</span></div>
-          <p class="prompt__lead">Завантаж у такому порядку:</p>
-          <ol class="refs">
-            <li><code>1</code><span><b>Кадр з твого відео</b> — звідти беремо ракурс і місце столика. Себе на ньому залиш, промпт тебе прибере.</span></li>
-            <li><code>2</code><span><b>Фото прикраси</b> в шкатулці.</span></li>
-          </ol>
-<pre class="design design--long">Use the first image only for the camera angle, camera height, framing and the position and size of the small table. Remove the person completely — the room is empty, no people.
+<article class="pbox" aria-labelledby="vault-1">
+<div class="ph"><h4 id="vault-1">1. Фото: порожня сейфова кімната</h4><span>Nano Banana Pro</span></div>
+<p class="sub">Завантаж у такому порядку:</p>
+<ol class="tl" aria-label="Порядок фото">
+<li><span class="t">1</span><span><b>Кадр з твого відео</b> — звідти беремо ракурс і місце столика. Себе на ньому залиш, промпт тебе прибере.</span></li>
+<li><span class="t">2</span><span><b>Фото прикраси</b> в шкатулці.</span></li>
+</ol>
+<div class="pact"><button type="button" class="btn btn--go" data-copy="p-vault-photo">Копіювати промпт</button></div>
+<pre class="prompt" id="p-vault-photo">Use the first image only for the camera angle, camera height, framing and the position and size of the small table. Remove the person completely — the room is empty, no people.
 
 Replace the entire room with the inside of a closed high-security vault room. All walls, the ceiling and the floor are made of brushed steel modular panels with bolted seams — steel on every side. The room is fully enclosed: no door, no doorway, no opening, no window. A small ventilation grille high on the back wall and a small biometric panel on one side wall.
 
 In place of the table, in exactly the same position and size, stands a dark stone pedestal table. On it, an open black velvet jewelry case with the necklace from the second image, catching the light.
 
 Lighting: cool white overhead light, soft and even, gentle reflections on the steel panels, soft shadow under the pedestal. Photorealistic, same lens and perspective as the first image, quiet and expensive mood.</pre>
-          <div class="card__foot">
-            <button class="copy" type="button">Копіювати промпт</button>
-          </div>
-          <span class="prompt__sub">Negative prompt</span>
-<pre class="design design--neg">woman, person, people, face, door, doorway, open door, opening, window, apartment, kitchen, cabinets, wooden furniture, painting, guard, cartoon, CGI look, text, logo</pre>
-          <div class="card__foot">
-            <button class="copy copy--ghost" type="button">Копіювати negative</button>
-          </div>
-          <div class="tip"><b>Постамент має бути тієї ж висоти, що й твій столик</b>Інакше у відео руки «зависнуть» над шкатулкою. Якщо вийшов вищим — допиши: <i>make the pedestal lower, about 55 cm tall</i>.</div>
-        </div>
+<div class="pact"><button type="button" class="btn btn--line" data-copy="p-vault-neg">Копіювати negative</button><span class="meta">Negative prompt</span></div>
+<pre class="prompt" id="p-vault-neg">woman, person, people, face, door, doorway, open door, opening, window, apartment, kitchen, cabinets, wooden furniture, painting, guard, cartoon, CGI look, text, logo</pre>
+<p class="tip"><b>Постамент має бути тієї ж висоти, що й твій столик</b>Інакше у відео руки «зависнуть» над шкатулкою. Якщо вийшов вищим, допиши: <i>make the pedestal lower, about 55 cm tall</i>.</p>
+</article>
 
-        <div class="prompt">
-          <div class="prompt__label"><span class="prompt__step">2</span><span class="prompt__text">Відео: я розповідаю в сейфі</span><span class="prompt__tool">Genjutsu</span></div>
-          <p class="prompt__lead">Higgsfield Genjutsu → <b>Objects swap</b>. Референси:</p>
-          <ol class="refs">
-            <li><code>@image1</code><span><b>Порожня кімната</b> з кроку 1</span></li>
-            <li><code>@image2</code><span><b>Фото прикраси</b> в шкатулці</span></li>
-          </ol>
-<pre class="design design--long">Keep the woman 100% as filmed. Do not change her in any way: same face, facial features, eyes, gaze direction, expressions, eyebrows, bangs, hair color, hair length and every hair movement, skin tone and skin texture, body shape, clothes, jewelry, nails, every gesture, step and posture, and every lip and mouth movement exactly in sync with her speech. Keep the original audio. Keep the camera position, angle, framing and focus exactly as in the video.
+<article class="pbox" aria-labelledby="vault-2">
+<div class="ph"><h4 id="vault-2">2. Відео: я розповідаю в сейфі</h4><span>Genjutsu</span></div>
+<p class="sub">Higgsfield Genjutsu → <b>Objects swap</b>. Референси:</p>
+<ol class="tl" aria-label="Референси">
+<li><span class="t">@image1</span><span><b>Порожня кімната</b> з кроку 1</span></li>
+<li><span class="t">@image2</span><span><b>Фото прикраси</b> в шкатулці</span></li>
+</ol>
+<div class="pact"><button type="button" class="btn btn--go" data-copy="p-vault-video">Копіювати відео</button></div>
+<pre class="prompt" id="p-vault-video">Keep the woman 100% as filmed. Do not change her in any way: same face, facial features, eyes, gaze direction, expressions, eyebrows, bangs, hair color, hair length and every hair movement, skin tone and skin texture, body shape, clothes, jewelry, nails, every gesture, step and posture, and every lip and mouth movement exactly in sync with her speech. Keep the original audio. Keep the camera position, angle, framing and focus exactly as in the video.
 
 Swap only the location and two objects:
 Location: replace the whole room with the enclosed high-security vault room from @image1: brushed steel modular panels with bolted seams on every wall, the ceiling and the floor, a ventilation grille high on the back wall, a biometric panel on a side wall, soft even cool white overhead light. Fully enclosed room, steel on every side, no door, no opening, no window.
 Objects: replace the table with the dark stone pedestal from @image1, in exactly the same position and at the same height as the table, so her hands meet the case naturally. Replace the jewelry box with the open black velvet case with the necklace from @image2, same position and size.
 
 Make it look like real footage filmed inside this vault: her shadow falls softly on the steel floor, a faint soft reflection of her on the brushed steel floor, subtle cool reflections of the steel on her skin while her natural skin tone stays warm and realistic. No other changes, no extra people, no text.</pre>
-          <div class="card__foot">
-            <button class="copy" type="button">Копіювати відео</button>
-          </div>
-        </div>
-      </article>
+</article>
+</section>
 
-      <article class="card" id="guard">
-        <div class="card__top"><span class="card__n">02</span><h3>Я в сейфі, поруч стоїть охоронець</h3></div>
-        <div class="card__tags"><span class="guide-tag">Сейф</span><span class="guide-tag">Охоронець</span></div>
-        <p class="card__desc">Та сама кімната, але з охоронцем: спершу додаємо його на фото, потім оживляємо у відео.</p>
+<section class="scene" id="guard" aria-labelledby="guard-title">
+<p class="kick">Сцена 2 · Сейф · охоронець</p>
+<h3 id="guard-title">Я в сейфі, поруч стоїть охоронець</h3>
+<p class="sub">Та сама кімната, але з охоронцем: спершу додаємо його на фото, потім оживляємо у відео.</p>
 
-        <div class="prompt">
-          <div class="prompt__label"><span class="prompt__step">1</span><span class="prompt__text">Фото: та сама кімната + охоронець</span><span class="prompt__tool">Nano Banana Pro</span></div>
-          <p class="prompt__lead">Завантаж у такому порядку:</p>
-          <ol class="refs">
-            <li><code>1</code><span><b>Порожня кімната</b> зі сцени 1</span></li>
-            <li><code>2</code><span><b>Фото прикраси</b> — щоб кольє вийшло чітким</span></li>
-          </ol>
-<pre class="design design--long">Edit the first image. Keep everything exactly the same: the steel vault room, every wall, ceiling and floor panel, the bolted seams, the ventilation grille, the biometric panel, the dark stone pedestal, the open black velvet case, the lighting, the colors, the camera angle and framing. Do not move, resize or change anything that is already in the room.
+<article class="pbox" aria-labelledby="guard-1">
+<div class="ph"><h4 id="guard-1">1. Фото: та сама кімната + охоронець</h4><span>Nano Banana Pro</span></div>
+<p class="sub">Завантаж у такому порядку:</p>
+<ol class="tl" aria-label="Порядок фото">
+<li><span class="t">1</span><span><b>Порожня кімната</b> зі сцени 1</span></li>
+<li><span class="t">2</span><span><b>Фото прикраси</b> — щоб кольє вийшло чітким</span></li>
+</ol>
+<div class="pact"><button type="button" class="btn btn--go" data-copy="p-guard-photo">Копіювати промпт</button></div>
+<pre class="prompt" id="p-guard-photo">Edit the first image. Keep everything exactly the same: the steel vault room, every wall, ceiling and floor panel, the bolted seams, the ventilation grille, the biometric panel, the dark stone pedestal, the open black velvet case, the lighting, the colors, the camera angle and framing. Do not move, resize or change anything that is already in the room.
 
 Only two changes:
 1. Add a private security professional standing on the right side of the pedestal, slightly behind it, fully visible from head to shoes. He is in his 40s, calm and serious, short dark hair, short stubble, athletic but not bulky, realistic height of about 185 cm relative to the pedestal. He wears a well-fitted dark charcoal suit, a white shirt with the top button open, no tie, black leather shoes, and a discreet clear earpiece coil in his right ear. His hands are loosely clasped in front at waist level; he stands still, turned slightly toward the pedestal, looking at the jewelry case, not at the camera. He is lit by the same cool white overhead light as the room, with a soft shadow and a faint reflection on the brushed steel floor.
 2. Make the necklace in the case perfectly sharp and detailed, exactly matching the second image: two strands of lustrous white pearls with square diamond clusters, each with a red ruby at its centre; below them a small pearl and a tiny ruby drop, a large openwork diamond pendant with a pear-shaped ruby in the centre, and at the bottom one large pear-shaped white pearl. Crisp diamond sparkle, clear ruby color, soft pearl lustre, in sharp focus.
 
 Photorealistic, understated, a real private security professional, not a movie bodyguard.</pre>
-          <div class="card__foot">
-            <button class="copy" type="button">Копіювати промпт</button>
-          </div>
-          <span class="prompt__sub">Negative prompt</span>
-<pre class="design design--neg">extra people, woman, changes to the room, moved pedestal, changed case, blurry necklace, simplified necklace, missing rubies, missing pendant, round pearl pendant, yellow gold, sunglasses, tie, duty belt, holster, gun, weapon, radio, crossed arms, looking at camera, posing, cartoon, CGI look, text, logo</pre>
-          <div class="card__foot">
-            <button class="copy copy--ghost" type="button">Копіювати negative</button>
-          </div>
-        </div>
+<div class="pact"><button type="button" class="btn btn--line" data-copy="p-guard-neg">Копіювати negative</button><span class="meta">Negative prompt</span></div>
+<pre class="prompt" id="p-guard-neg">extra people, woman, changes to the room, moved pedestal, changed case, blurry necklace, simplified necklace, missing rubies, missing pendant, round pearl pendant, yellow gold, sunglasses, tie, duty belt, holster, gun, weapon, radio, crossed arms, looking at camera, posing, cartoon, CGI look, text, logo</pre>
+</article>
 
-        <div class="prompt">
-          <div class="prompt__label"><span class="prompt__step">2</span><span class="prompt__text">Відео: охоронець живий, але майже нерухомий</span><span class="prompt__tool">Genjutsu</span></div>
-          <p class="prompt__lead">Higgsfield Genjutsu → <b>Objects swap</b>. Референси:</p>
-          <ol class="refs">
-            <li><code>@image1</code><span><b>Кімната з охоронцем</b> з кроку 1</span></li>
-            <li><code>@image2</code><span><b>Фото прикраси</b> в шкатулці</span></li>
-          </ol>
-<pre class="design design--long">Keep the woman 100% as filmed. Do not change her in any way: same face, facial features, eyes, gaze, expressions, bangs, hair, skin tone and texture, body, clothes, jewelry, nails, every gesture and posture, and every lip and mouth movement exactly in sync with her speech. Keep the original audio. Keep the camera position, angle, framing and focus exactly as in the video.
+<article class="pbox" aria-labelledby="guard-2">
+<div class="ph"><h4 id="guard-2">2. Відео: охоронець живий, але майже нерухомий</h4><span>Genjutsu</span></div>
+<p class="sub">Higgsfield Genjutsu → <b>Objects swap</b>. Референси:</p>
+<ol class="tl" aria-label="Референси">
+<li><span class="t">@image1</span><span><b>Кімната з охоронцем</b> з кроку 1</span></li>
+<li><span class="t">@image2</span><span><b>Фото прикраси</b> в шкатулці</span></li>
+</ol>
+<div class="pact"><button type="button" class="btn btn--go" data-copy="p-guard-video">Копіювати відео</button></div>
+<pre class="prompt" id="p-guard-video">Keep the woman 100% as filmed. Do not change her in any way: same face, facial features, eyes, gaze, expressions, bangs, hair, skin tone and texture, body, clothes, jewelry, nails, every gesture and posture, and every lip and mouth movement exactly in sync with her speech. Keep the original audio. Keep the camera position, angle, framing and focus exactly as in the video.
 
 Change the location, two objects, and add one person:
 Location: replace the whole room with the enclosed vault room from @image1 — identical brushed steel panels with bolted seams, ventilation grille, biometric panel, cool white overhead light, steel on every side, no door, no opening, no window.
@@ -271,26 +241,24 @@ Objects: replace the table with the dark stone pedestal from @image1, same posit
 Person: add the security guard from @image1 — same face, dark charcoal suit, white shirt, no tie, discreet earpiece — standing on the right side of the pedestal, slightly behind it, exactly as in @image1. He is present from the very first frame to the last.
 
 The guard moves naturally, like a real person on duty, calm and restrained: slow natural breathing, a calm blink, a slight shift of weight from one foot to the other, a small adjustment of his hands clasped in front. At about 2 seconds he slowly turns his head and gives the camera one short, calm, neutral glance — about half a second, no smile, no expression change, as if simply checking — then turns his eyes back to the jewelry case and stays still until the end. He never reacts to the woman and never gestures. Real footage look: soft shadows of both people on the steel floor, faint reflections on the brushed steel, natural skin tones. No other changes, no extra people, no text.</pre>
-          <div class="card__foot">
-            <button class="copy" type="button">Копіювати відео</button>
-          </div>
-          <div class="tip"><b>Genjutsu створений для заміни, а не для додавання людей</b>Тож охоронець може з'явитися не з першого разу. Надійніше — попросити когось постояти позаду тебе під час зйомки: тоді модель просто замінить цю людину на охоронця.</div>
-        </div>
-      </article>
+<p class="tip"><b>Genjutsu створений для заміни, а не для додавання людей</b>Тож охоронець може зʼявитися не з першого разу. Надійніше попросити когось постояти позаду тебе під час зйомки: тоді модель просто замінить цю людину на охоронця.</p>
+</article>
+</section>
 
-      <article class="card" id="parking">
-        <div class="card__top"><span class="card__n">03</span><h3>Йду від вишневого Brabus, біля машини охоронець</h3></div>
-        <div class="card__tags"><span class="guide-tag">Паркінг</span><span class="guide-tag">Йдеш на камеру</span></div>
-        <p class="card__desc">Фото паркінгу + відео. Знімала у вітальні, йдучи до камери.</p>
+<section class="scene" id="parking" aria-labelledby="parking-title">
+<p class="kick">Сцена 3 · Паркінг · йдеш на камеру</p>
+<h3 id="parking-title">Йду від вишневого Brabus, біля машини охоронець</h3>
+<p class="sub">Фото паркінгу + відео. Знімала у вітальні, йдучи до камери.</p>
 
-        <div class="prompt">
-          <div class="prompt__label"><span class="prompt__step">1</span><span class="prompt__text">Фото: паркінг з Brabus і охоронцем</span><span class="prompt__tool">Nano Banana Pro</span></div>
-          <p class="prompt__lead">Завантаж у такому порядку:</p>
-          <ol class="refs">
-            <li><code>1</code><span><b>Кадр з твого відео</b> — для ракурсу. Себе не прибирай вручну, промпт зробить це сам.</span></li>
-            <li><code>2</code><span><b>Фото охоронця</b> зі сцени 2 — щоб це був той самий чоловік.</span></li>
-          </ol>
-<pre class="design design--long">Use the first image only for the camera angle, camera height, lens and perspective. Remove the woman completely — no people except the guard described below.
+<article class="pbox" aria-labelledby="parking-1">
+<div class="ph"><h4 id="parking-1">1. Фото: паркінг з Brabus і охоронцем</h4><span>Nano Banana Pro</span></div>
+<p class="sub">Завантаж у такому порядку:</p>
+<ol class="tl" aria-label="Порядок фото">
+<li><span class="t">1</span><span><b>Кадр з твого відео</b> — для ракурсу. Себе не прибирай вручну, промпт зробить це сам.</span></li>
+<li><span class="t">2</span><span><b>Фото охоронця</b> зі сцени 2 — щоб це був той самий чоловік.</span></li>
+</ol>
+<div class="pact"><button type="button" class="btn btn--go" data-copy="p-parking-photo">Копіювати промпт</button></div>
+<pre class="prompt" id="p-parking-photo">Use the first image only for the camera angle, camera height, lens and perspective. Remove the woman completely — no people except the guard described below.
 
 Replace the entire apartment with a private underground garage of an expensive residential building: smooth polished grey concrete floor with soft reflections, clean concrete walls and columns, recessed linear LED ceiling lights, calm and quiet, spotless, no other cars.
 
@@ -299,25 +267,20 @@ In the left and middle part of the frame, where the dining table was, a deep che
 Next to the open rear door stands the security guard from the second image — same face, hair, build, dark charcoal suit, white shirt with the top button open, no tie, discreet earpiece. He stands calmly, hands loosely clasped in front, looking toward the camera side of the garage as if watching the surroundings, not posing.
 
 The right half of the frame stays open, empty concrete floor leading from the car toward the camera — free space for a person to walk. Lighting: soft cool-neutral LED light, gentle reflections on the car paint and the floor, realistic shadows under the car and the guard. Photorealistic, same lens and perspective as the first image, understated luxury.</pre>
-          <div class="card__foot">
-            <button class="copy" type="button">Копіювати промпт</button>
-          </div>
-          <span class="prompt__sub">Negative prompt</span>
-<pre class="design design--neg">woman, extra people, crowd, other cars, apartment, furniture, dining table, chairs, kitchen, windows, street, outdoor, sunglasses, weapons, holster, duty belt, tie, crossed arms, distorted car, wrong proportions, toy car, melted logo, text, watermark, cartoon, CGI look</pre>
-          <div class="card__foot">
-            <button class="copy copy--ghost" type="button">Копіювати negative</button>
-          </div>
-          <div class="tip"><b>Чому паркінг, а не машина у вітальні?</b>G-Class — майже 5 метрів завдовжки. У квартирі він перекриє пів кадру й виглядатиме як колаж.</div>
-        </div>
+<div class="pact"><button type="button" class="btn btn--line" data-copy="p-parking-neg">Копіювати negative</button><span class="meta">Negative prompt</span></div>
+<pre class="prompt" id="p-parking-neg">woman, extra people, crowd, other cars, apartment, furniture, dining table, chairs, kitchen, windows, street, outdoor, sunglasses, weapons, holster, duty belt, tie, crossed arms, distorted car, wrong proportions, toy car, melted logo, text, watermark, cartoon, CGI look</pre>
+<p class="tip"><b>Чому паркінг, а не машина у вітальні?</b>G-Class — майже 5 метрів завдовжки. У квартирі він перекриє пів кадру й виглядатиме як колаж.</p>
+</article>
 
-        <div class="prompt">
-          <div class="prompt__label"><span class="prompt__step">2</span><span class="prompt__text">Відео: я йду від машини і зупиняюсь</span><span class="prompt__tool">Genjutsu</span></div>
-          <p class="prompt__lead">Higgsfield Genjutsu → <b>Objects swap</b>. Референси:</p>
-          <ol class="refs">
-            <li><code>@image1</code><span><b>Паркінг з Brabus і охоронцем</b> з кроку 1</span></li>
-            <li><code>@image2</code><span><b>Фото охоронця</b> — з чітким обличчям, не обрізаним</span></li>
-          </ol>
-<pre class="design design--long">Keep the woman's identity 100% as filmed: same face, facial features, eyes and eye color, eyebrows, nose, lips, skin tone and texture, hair and bangs, clothes, jewelry, every step of her walk, the moment she stops, every gesture and hand movement, posture, and every lip and mouth movement exactly in sync with her speech. Keep the original audio. Keep the camera position, angle, framing and focus exactly as in the video.
+<article class="pbox" aria-labelledby="parking-2">
+<div class="ph"><h4 id="parking-2">2. Відео: я йду від машини і зупиняюсь</h4><span>Genjutsu</span></div>
+<p class="sub">Higgsfield Genjutsu → <b>Objects swap</b>. Референси:</p>
+<ol class="tl" aria-label="Референси">
+<li><span class="t">@image1</span><span><b>Паркінг з Brabus і охоронцем</b> з кроку 1</span></li>
+<li><span class="t">@image2</span><span><b>Фото охоронця</b> — з чітким обличчям, не обрізаним</span></li>
+</ol>
+<div class="pact"><button type="button" class="btn btn--go" data-copy="p-parking-video">Копіювати відео</button></div>
+<pre class="prompt" id="p-parking-video">Keep the woman's identity 100% as filmed: same face, facial features, eyes and eye color, eyebrows, nose, lips, skin tone and texture, hair and bangs, clothes, jewelry, every step of her walk, the moment she stops, every gesture and hand movement, posture, and every lip and mouth movement exactly in sync with her speech. Keep the original audio. Keep the camera position, angle, framing and focus exactly as in the video.
 
 Change the location and add one person:
 Location: replace the entire apartment — the dining table and chairs, the entrance door, the painting, the dresser, the kitchen cabinets and oven, the ceiling lamps and the wooden floor — with the private underground garage from @image1: polished grey concrete floor with soft reflections, concrete walls and columns, long linear LED ceiling lights. The deep cherry-red Brabus G-Class from @image1 is parked in the left and middle part of the frame, where the dining table was, at a slight diagonal. The woman walks toward the camera from the area near the car, as if she has just stepped away from it.
@@ -326,33 +289,31 @@ Person: add the security guard from @image2 — same face, dark charcoal suit, w
 The guard moves naturally, like a real person on duty: calm breathing, shifting his weight from one foot to the other, slowly turning his head to scan the garage — to the left, to the right, toward the entrance — occasionally glancing at the woman, once lightly touching his earpiece, once adjusting his cuff. His movements are unhurried and restrained. He never poses and never looks into the camera for long.
 
 Real footage look: the woman's reflection and soft shadow move with her on the polished concrete floor; cool-neutral LED light on her skin while her skin tone stays natural and warm; realistic reflections of the lights on the car paint. No other changes, no extra people, no text.</pre>
-          <div class="card__foot">
-            <button class="copy" type="button">Копіювати відео</button>
-          </div>
-        </div>
-      </article>
+</article>
+</section>
 
-      <article class="card" id="gown">
-        <div class="card__top"><span class="card__n">04</span><h3>Я в сукні з кристалами та в кольє</h3></div>
-        <div class="card__tags"><span class="guide-tag">Новий образ</span><span class="guide-tag">Паркінг</span></div>
-        <p class="card__desc">Фото генерувати не треба — лише правильно підготувати референси.</p>
+<section class="scene" id="gown" aria-labelledby="gown-title">
+<p class="kick">Сцена 4 · Новий образ · паркінг</p>
+<h3 id="gown-title">Я в сукні з кристалами та в кольє</h3>
+<p class="sub">Фото генерувати не треба, лише правильно підготувати референси.</p>
 
-        <div class="prompt">
-          <div class="prompt__label"><span class="prompt__step">1</span><span class="prompt__text">Підготуй референси</span><span class="prompt__tool">Без генерації</span></div>
-          <p class="prompt__lead">Тут нічого не генеруємо — Genjutsu переодягне тебе прямо у відео. Твоя тонка цепочка на шиї навіть допоможе: модель замінить її на кольє. Підготуй 4 фото:</p>
-          <ol class="refs">
-            <li><code>@image1</code><span><b>Сукня</b> — обріж обличчя моделі, лиши кадр від шиї донизу</span></li>
-            <li><code>@image2</code><span><b>Паркінг з Brabus</b> — той самий, що в сцені 3</span></li>
-            <li><code>@image3</code><span><b>Кольє</b> в шкатулці, крупно й чітко</span></li>
-            <li><code>@image4</code><span><b>Фото охоронця</b> — той самий чоловік, обличчя видно повністю</span></li>
-          </ol>
-          <div class="tip"><b>Зачіску я не міняла — і тобі не раджу</b>Зміна зачіски міняє контур довкола обличчя, і саме тут AI найчастіше робить тебе «трохи не собою».</div>
-        </div>
+<article class="pbox" aria-labelledby="gown-1">
+<div class="ph"><h4 id="gown-1">1. Підготуй референси</h4><span>Без генерації</span></div>
+<p class="sub">Тут нічого не генеруємо: Genjutsu переодягне тебе прямо у відео. Твоя тонка цепочка на шиї навіть допоможе, модель замінить її на кольє. Підготуй 4 фото:</p>
+<ol class="tl" aria-label="Референси">
+<li><span class="t">@image1</span><span><b>Сукня</b> — обріж обличчя моделі, лиши кадр від шиї донизу</span></li>
+<li><span class="t">@image2</span><span><b>Паркінг з Brabus</b> — той самий, що в сцені 3</span></li>
+<li><span class="t">@image3</span><span><b>Кольє</b> в шкатулці, крупно й чітко</span></li>
+<li><span class="t">@image4</span><span><b>Фото охоронця</b> — той самий чоловік, обличчя видно повністю</span></li>
+</ol>
+<p class="tip"><b>Зачіску я не міняла — і тобі не раджу</b>Зміна зачіски міняє контур довкола обличчя, і саме тут AI найчастіше робить тебе «трохи не собою».</p>
+</article>
 
-        <div class="prompt">
-          <div class="prompt__label"><span class="prompt__step">2</span><span class="prompt__text">Відео: сукня, кольє, паркінг і охоронець</span><span class="prompt__tool">Genjutsu</span></div>
-          <p class="prompt__lead">Higgsfield Genjutsu → <b>Objects swap</b>, референси в порядку вище.</p>
-<pre class="design design--long">Keep the woman's identity 100% as filmed: same face, facial features, eyes and eye color, eyebrows, nose, lips, teeth, smile, skin tone and texture, freckles, long brown hair and bangs, expressions, every gesture and hand movement, rings, bracelet, posture, and every lip and mouth movement exactly in sync with her speech. Keep the original audio. Keep the camera position, angle, framing and focus exactly as in the video.
+<article class="pbox" aria-labelledby="gown-2">
+<div class="ph"><h4 id="gown-2">2. Відео: сукня, кольє, паркінг і охоронець</h4><span>Genjutsu</span></div>
+<p class="sub">Higgsfield Genjutsu → <b>Objects swap</b>, референси в порядку вище.</p>
+<div class="pact"><button type="button" class="btn btn--go" data-copy="p-gown-video">Копіювати відео</button></div>
+<pre class="prompt" id="p-gown-video">Keep the woman's identity 100% as filmed: same face, facial features, eyes and eye color, eyebrows, nose, lips, teeth, smile, skin tone and texture, freckles, long brown hair and bangs, expressions, every gesture and hand movement, rings, bracelet, posture, and every lip and mouth movement exactly in sync with her speech. Keep the original audio. Keep the camera position, angle, framing and focus exactly as in the video.
 
 Change these things:
 Outfit: replace her top and trousers with the gown from @image1 — a strapless pale-pink gown densely embellished with sparkling crystals, sheer embroidered bodice, soft pink tulle ruffles, fitted naturally to her own body shape and proportions, bare shoulders. The crystals sparkle realistically as she moves.
@@ -362,93 +323,88 @@ Location: replace the room with the private underground garage from @image2 — 
 Person: in the background, next to the car, the security guard from @image4 — same face, dark charcoal suit, white shirt, no tie, discreet earpiece — fully visible beside her, never hidden behind her. He moves naturally, like a real person on duty: calm breathing, shifting his weight, slowly turning his head to scan the garage left and right, once lightly touching his earpiece. He stays by the car, does not walk, and never looks into the camera for long.
 
 Real footage look: cool-neutral LED light on her skin, the gown and the necklace while her skin tone stays natural and warm; soft background blur like a real phone camera; realistic reflections on the car paint. No other changes, no extra people, no text.</pre>
-          <div class="card__foot">
-            <button class="copy" type="button">Копіювати відео</button>
-          </div>
-          <div class="tip"><b>Якщо обличчя змінилось</b>Розділи на два проходи: спершу сукня, кольє й петличка (кімнату лиши), потім результат знову в Genjutsu вже для паркінгу й охоронця.</div>
-        </div>
-      </article>
+<p class="tip"><b>Якщо обличчя змінилось</b>Розділи на два проходи: спершу сукня, кольє й петличка (кімнату лиши), потім результат знову в Genjutsu вже для паркінгу й охоронця.</p>
+</article>
+</section>
 
-    </div>
-  </section>
+<h2 id="faq" class="gsec">Часті питання</h2>
+<details><summary>Чому Objects swap, а не Motion transfer?</summary><p>Motion transfer перебудовує все, включно з тобою. Objects swap бере тебе з відео, а кімнату, машину й сукню з фото.</p></details>
+<details><summary>Чи додавати свої фото в референси?</summary><p>Ні. Ти вже є у відео, зайве фото збиває модель.</p></details>
+<details><summary>Охоронець не зʼявився у відео. Що робити?</summary><p>Genjutsu створений для заміни, а не для додавання людей, тож охоронець може зʼявитися не з першого разу. Надійніше попросити когось постояти позаду тебе під час зйомки: тоді модель просто замінить цю людину на охоронця.</p></details>
+<details><summary>Що робити, якщо обличчя змінилось?</summary><p>Розділи на два проходи: спершу сукня, кольє й петличка (кімнату лиши), потім результат знову в Genjutsu вже для паркінгу й охоронця. Якщо AI щось змінив у тобі, у CapCut можна накласти оригінальне обличчя маскою.</p></details>
+<details><summary>У якій якості генерувати?</summary><p>Спершу тест на 720p, фінал на 1080p. Так не спалиш кредити на невдалу спробу.</p></details>
+</div>
 
-  <section>
-    <div class="sect-head">
-      <span class="sect-num">Профіль</span>
-      <h2>Автор промптів</h2>
-    </div>
+<aside class="aside" aria-labelledby="need-title">
+<h2 id="need-title">Що знадобиться</h2>
+<ul>
+<li><b>Телефон на штативі.</b> Будь-яка кімната, камера не рухається.</li>
+<li><b>Фото прикраси й сукні.</b> Сукня лише від шиї донизу, без чужого обличчя.</li>
+<li><b>Nano Banana Pro</b> для фото-референсів локації.</li>
+<li><b>Higgsfield Genjutsu</b> у режимі Objects swap, для відео.</li>
+<li><b>CapCut</b> для склейок і звуку.</li>
+</ul>
+</aside>
+</div>
+</div>
 
-    <div class="profile">
-      <div class="profile__avatar">
-        <img src="../../assets/me.png" alt="Diana Tsiolkovska" width="100" height="100" loading="lazy">
-      </div>
-      <div class="profile__body">
-        <h3 class="profile__name">Diana | UGC &amp; AI Creator</h3>
-        <p class="profile__handle">@diana.tsiolkovska</p>
-        <ul class="profile__stats">
-          <li><b>569</b><i>дописів</i></li>
-          <li><b>5&nbsp;220</b><i>підписників</i></li>
-          <li><b>663</b><i>підписки</i></li>
-        </ul>
-        <p class="profile__bio">
-          <span>Твій UGC креатор з баченням майбутнього</span>
-          <span>Туторіали по AI | Зйомка | Монтаж</span>
-          <span>Portfolio &amp; Collab ⤵️</span>
-        </p>
-        <a class="profile__link" href="../../">diana-creator.site</a>
-      </div>
-    </div>
+<section class="related" aria-labelledby="related-title">
+<div class="wrap">
+<h2 id="related-title">Схожі гайди</h2>
+<ul class="rows">
+<li><a class="row" href="../genjutsu/"><div class="th th--type" aria-hidden="true"><b>Монако</b></div><div class="ct"><span class="kick">AI-відео</span><h3>Опинись будь-де, не виходячи з дому</h3><p data-truncates="2 рядки на телефоні, повний опис у гайді">Одне відео у квартирі, і ти на подіумі, у Монако чи над Каппадокією.</p><span class="meta">12 промптів · Nano Banana · Genjutsu</span></div></a></li>
+<li><a class="row" href="../insert-yourself/"><div class="th"><img src="../insert-yourself/videos/card-320.webp" width="320" height="568" alt="Кадр із жовтим ліфтом з галереї гайду" loading="lazy" decoding="async"></div><div class="ct"><span class="kick">AI-відео</span><h3>Встав себе в будь-яке відео</h3><p data-truncates="2 рядки на телефоні, повний опис у гайді">Береш ролик, додаєш своє фото, і за хвилину ти в головній ролі.</p><span class="meta">1 промпт · 10 відео · Higgsfield Genjutsu</span></div></a></li>
+</ul>
+</div>
+</section>
 
-    <div class="cta-stack">
-      <a class="btn-cta" href="https://www.instagram.com/diana.tsiolkovska/" target="_blank" rel="noopener noreferrer">Підписатись @diana.tsiolkovska</a>
-      <a class="btn-primary" href="https://ig.me/m/diana.tsiolkovska" target="_blank" rel="noopener noreferrer">Написати мені</a>
-      <a class="btn-guides" href="../">Безкоштовні гайди</a>
-    </div>
-  </section>
-
+<section class="band authorband" aria-label="Автор гайду">
+<div class="wrap">
+<div class="sig">
+<img src="../../assets/me-480.webp" width="480" height="640" alt="Діана Ціолковська" loading="lazy" decoding="async">
+<div><p class="who-line">Промпти від @diana.tsiolkovska</p><p class="sub" style="margin-top:6px">Туторіали з AI, зйомка, монтаж. Більше промптів в Instagram.</p></div>
+<div class="stack"><a class="btn btn--go" href="https://www.instagram.com/diana.tsiolkovska/" target="_blank" rel="noopener noreferrer">Підписатись @diana.tsiolkovska</a><a class="btn btn--line" href="https://ig.me/m/diana.tsiolkovska" target="_blank" rel="noopener noreferrer">Написати в Direct</a></div>
+</div>
+</div>
+</section>
 </main>
 
-<footer>
-  <div class="wrap">
-    <p class="sign">Гайд від <a href="https://www.instagram.com/diana.tsiolkovska/" target="_blank" rel="noopener noreferrer">@diana.tsiolkovska</a></p>
-    <p class="foot-note">Більше промптів — в Instagram @diana.tsiolkovska</p>
-    <div class="foot-links">
-      <a href="../">Інші гайди</a>
-      <a href="../../">diana-creator.site</a>
-    </div>
-  </div>
+<footer class="wrap">
+<div class="foot">
+<span>© Diana Tsiolkovska</span>
+<a href="../">Інші гайди</a>
+<a href="../../">Знімаю UGC- і AI-відео для брендів</a>
+</div>
 </footer>
 
 <script>
 (function(){
+  // Prompts are static text in the <pre> blocks; each button copies the block named in data-copy
   function fallback(text, done){
     var ta = document.createElement('textarea');
     ta.value = text;
-    ta.setAttribute('readonly','');
+    ta.setAttribute('readonly', '');
     ta.style.cssText = 'position:absolute;left:-9999px;top:0';
     document.body.appendChild(ta);
     ta.select(); ta.setSelectionRange(0, ta.value.length);
-    try{ document.execCommand('copy'); done(); }catch(e){}
+    try { document.execCommand('copy'); done(); } catch (e) {}
     document.body.removeChild(ta);
   }
   function copyText(text, btn){
     var done = function(){
-      btn.dataset.label = btn.dataset.label || btn.textContent;
+      btn.setAttribute('data-label', btn.getAttribute('data-label') || btn.textContent);
       btn.textContent = 'Скопійовано ✓';
-      btn.classList.add('done');
       clearTimeout(btn._t);
-      btn._t = setTimeout(function(){ btn.textContent = btn.dataset.label; btn.classList.remove('done'); }, 1800);
+      btn._t = setTimeout(function(){ btn.textContent = btn.getAttribute('data-label'); }, 1800);
     };
-    if(navigator.clipboard && window.isSecureContext){
+    if (navigator.clipboard && window.isSecureContext) {
       navigator.clipboard.writeText(text).then(done, function(){ fallback(text, done); });
     } else { fallback(text, done); }
   }
-  // A step can hold a prompt and a negative prompt — each button copies the block right above it
-  document.querySelectorAll('.prompt .copy').forEach(function(btn){
-    btn.addEventListener('click', function(){
-      var pre = btn.closest('.card__foot').previousElementSibling;
-      copyText(pre.textContent.trim(), btn);
-    });
+  var copies = document.querySelectorAll('[data-copy]');
+  for (var c = 0; c < copies.length; c++) copies[c].addEventListener('click', function(){
+    var pre = document.getElementById(this.getAttribute('data-copy'));
+    if (pre) copyText(pre.textContent.replace(/^\s+|\s+$/g, ''), this);
   });
 })();
 </script>

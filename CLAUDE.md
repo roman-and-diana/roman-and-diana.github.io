@@ -4,17 +4,21 @@ Portfolio of Diana Tsiolkovska (UGC & AI creator) plus free AI guides that bring
 Static HTML/CSS/vanilla JS on GitHub Pages (`CNAME` → diana-creator.site). No build step, no framework, no npm deps on the site.
 
 ## Map
-- `index.html` — homepage (portfolio, reviews, services, FAQ); JS modules in `src/js/`, data in `src/data/*.json`.
+- `index.html` — homepage in design B (static HTML: 23 video cards, reviews, brands, services, FAQ); styles
+  `src/css/site.css` (tokens, shared components) + `src/css/home.css`; behaviour `src/js/home.js` (classic script: video
+  player, tabs). `src/data/*.json` is the source of truth for brands, videos and reviews — copy is checked against it.
 - `guides/index.html` — guides hub: one `.guide-card` per guide + JSON-LD `ItemList`.
 - `guides/<slug>/index.html` — one guide per folder, media next to it (`images/`, `videos/`). Styles: `src/css/guide.css`
   → `components/guide-page.css` (the guide design system). Page JS is inline at the end of the page.
 - `sitemap.xml`, `robots.txt`, `404.html` (root-absolute paths only here: it is served at any depth).
-- `.claude/` — skills and local tools (`.claude/tools`: checks on Playwright). Not deployed: Jekyll skips dot-folders.
+- `.claude/` — skills, local tools (`.claude/tools`: checks on Playwright) and `.claude/notes/backlog.md` (postponed ideas, e.g. video hosting on Cloudflare R2). Not deployed: Jekyll skips dot-folders.
 
 ## Rules
 - **Paths are relative** (`../../src/css/guide.css`, `../`). Roman opens pages straight from disk; a leading `/` breaks there.
 - Ukrainian copy for readers; prompts inside guides stay in English. Typography: «лапки», apostrophe ’ or ʼ as on the page.
-- Dark theme only. Mobile first: most visitors come from Instagram on a phone (390 px, in-app browser).
+- Design «B · Глянцевий розворот» (redesign in progress on branch `redesign-b`): light — white + light lilac, accent
+  «Баклажан» #45204F (links/kickers #7A3A86), Prata + Source Serif 4 + Onest. Guides not yet migrated keep the old dark
+  design until they are. Approved design: https://claude.ai/artifact/6UwR8rpTfm1H1KksPG1dR1. Mobile first: most visitors come from Instagram on a phone (390 px, in-app browser).
 - Reuse `guide-page.css` components; a new rule must be generic and must not change existing guides.
 - Deploy = push to `main` (GitHub Pages builds in ~1 min). Commit/push only when asked.
 

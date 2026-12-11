@@ -51,7 +51,9 @@
     var link = fig.querySelector('.vplay');
     var label = link.getAttribute('aria-label').replace(/^[^:]+:\s*/, '');
     var c = { fig: fig, frame: fig.querySelector('.vid'), link: link, label: label, dur: link.getAttribute('data-dur'),
-              src: link.getAttribute('href'), preview: fig.hasAttribute('data-preview'), video: null };
+              src: link.getAttribute('href'), preview: fig.hasAttribute('data-preview'),
+              // A short muted clip (~330 KB) for the silent loop, so a phone doesn't stream the full mp4 just by scrolling past
+              previewSrc: fig.getAttribute('data-preview') || '', video: null };
     fig.setAttribute('data-state', 'idle');
     return c;
   });
@@ -83,7 +85,7 @@
     v.setAttribute('webkit-playsinline', '');
     v.preload = 'none';
     v.poster = img.currentSrc || img.src;
-    v.src = c.src;
+    v.src = c.previewSrc || c.src;
     c.frame.insertBefore(v, c.link);
     c.video = v;
 
@@ -137,6 +139,8 @@
   function playSound(c) {
     stopOthers(c);
     var v = ensureVideo(c);
+    // Coming from the light preview clip: switch to the full video with sound, from the start
+    if (c.previewSrc && v.getAttribute('src') !== c.src) v.src = c.src;
     v.muted = false;
     v.loop = false;
     v.preload = 'auto';
@@ -158,6 +162,7 @@
     var busy = cards.some(function (o) { return o.fig.getAttribute('data-state') === 'playing'; });
     if (busy) return;
     var v = ensureVideo(c);
+    if (c.previewSrc && v.getAttribute('src') !== c.previewSrc) v.src = c.previewSrc;
     v.muted = true;
     v.loop = true;
     v.preload = 'auto';

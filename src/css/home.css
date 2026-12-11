@@ -27,6 +27,26 @@
 .B .lgrid li:nth-child(4n+1) { border-left: 0; }
 .B .lgrid li:nth-child(n+5) { border-top: 1px solid var(--rule); }
 .B .lgrid img { display: block; height: calc(var(--lg) * var(--k)); width: auto; max-width: 100%; object-fit: contain; }
+.B .lgrid--dup { display: none; }
+
+/* Running line (motion allowed): the list and its aria-hidden copy sit in one track that moves left by exactly one
+   copy per loop, so the seam never shows. Equal cells with hairlines, soft fade at both edges. Stops while the
+   pointer is over it or a finger holds it. With prefers-reduced-motion the 4×2 grid above stays as it is. */
+@media (prefers-reduced-motion: no-preference) {
+  .B .marq { overflow: hidden; margin-top: 8px; -webkit-mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent); mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent); }
+  .B .mtrack { display: flex; width: max-content; animation: marq 44s linear infinite; will-change: transform; }
+  .B .marq .lgrid { display: flex; flex: none; margin: 0; --lg: 108px; }
+  .B .marq .lgrid li { flex: none; width: 220px; height: 136px; padding: 0 22px; border: 0; border-left: 1px solid var(--rule); }
+  .B .marq img { -webkit-user-drag: none; user-select: none; -webkit-touch-callout: none; }
+  .B .marq:active .mtrack, .B .marq:focus-within .mtrack { animation-play-state: paused; }
+  @media (hover: hover) { .B .marq:hover .mtrack { animation-play-state: paused; } }
+  @keyframes marq { to { transform: translate3d(-50%, 0, 0); } }
+}
+@media (prefers-reduced-motion: no-preference) and (max-width: 760px) {
+  .B .marq .lgrid { --lg: 74px; }
+  .B .marq .lgrid li { width: 124px; height: 100px; padding: 0 10px; }
+  .B .mtrack { animation-duration: 36s; }
+}
 
 /* reviews: four verbatim excerpts with the DM screenshot as proof; rows line up across cards */
 .B .revband { background: var(--lilac); margin-top: 72px; }

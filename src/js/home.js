@@ -22,6 +22,19 @@
     var a = e.target.closest && e.target.closest('a[data-cta]');
     if (a) track('contact_click', a.getAttribute('data-cta'));
   });
+  // iOS Safari applies :active only when a touch listener exists; the logo line pauses on :active (a finger holds it)
+  document.addEventListener('touchstart', function () {}, { passive: true });
+  // Logos in the running line are clipped sideways, and lazy loading would fetch each one only as it slides in:
+  // load all eight once the line comes near the screen.
+  var marq = document.querySelector('.marq');
+  if (marq && 'IntersectionObserver' in window) {
+    var lio = new IntersectionObserver(function (es) {
+      if (!es[0].isIntersecting) return;
+      [].forEach.call(marq.querySelectorAll('img'), function (i) { i.loading = 'eager'; });
+      lio.disconnect();
+    }, { rootMargin: '600px 0px' });
+    lio.observe(marq);
+  }
 
   var svg = function (body, box, stroke) {
     return '<svg viewBox="0 0 ' + box + ' ' + box + '"' + (stroke ? ' fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"' : '') + ' aria-hidden="true">' + body + '</svg>';

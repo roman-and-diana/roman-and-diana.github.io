@@ -119,7 +119,7 @@
 <h1 id="title"><span class="kick">Автоворонка в Instagram через HooksBy</span>Слово в коментарях — гайд у директ</h1>
 <p class="lede">Людина пише кодове слово під твоїм рілсом і одразу отримує в директ кнопку на твій гайд, прайс чи запис. <b>Налаштовуєш один раз, далі воронка працює сама.</b></p>
 <div class="hb">
-<div><b>HooksBy</b><p class="sub">Реєстрація безкоштовна, без картки.</p></div>
+<div><b>HooksBy</b><p class="sub">Реєстрація в HooksBy · без картки</p></div>
 <a class="btn btn--go btn--block" href="https://hooksby.com/register?utm_source=diana-creator&amp;utm_medium=guide&amp;utm_campaign=avtovoronka&amp;utm_content=hero" target="_blank" rel="noopener">Почати безкоштовно</a>
 </div>
 <ul class="facts-line facts-line--3"><li>8 кроків</li><li>Скріни з телефона</li><li>Без програміста</li></ul>
@@ -132,8 +132,25 @@
 <div>
 <p class="def"><b>Автоворонка в Instagram</b> — це автовідповідь у директ на коментар із кодовим словом, яку один раз налаштовуєш у сервісі автоматизації на кшталт HooksBy (hooksby.com, український інтерфейс, Instagram і Telegram-боти).</p>
 
-<h2 id="steps">Як налаштувати автоворонку в Instagram: 8 кроків</h2>
-<p class="sub">Скріни з телефона. На компʼютері все те саме, просто меню зліва, а не внизу.</p>
+<h2 id="flow">Як це бачить людина</h2>
+<ol class="flow">
+<li><b>Пише слово під рілсом.</b> Наприклад, ВОРОНКА. Під коментарем зʼявляється твоя публічна відповідь.</li>
+<li><b>Отримує директ з кнопкою.</b> Тексти вже є в шаблоні, ти міняєш лише слово й посилання.</li>
+<li><b>Тапає й забирає гайд.</b> Або прайс, запис, промокод. За бажанням, лише якщо підписаний на тебе.</li>
+</ol>
+
+<h2 id="steps" class="gsec">Як налаштувати автоворонку в Instagram: 8 кроків</h2>
+<p class="sub">Скріни з телефона. На компʼютері все те саме, просто меню зліва, а не внизу. Тапни на крок, щоб перейти до нього.</p>
+<ol class="jump" aria-label="Увесь шлях">
+<li><a href="#step-2"><span>1</span>Створи акаунт</a></li>
+<li><a href="#step-3"><span>2</span>Підключи Instagram</a></li>
+<li><a href="#step-4"><span>3</span>Візьми шаблон</a></li>
+<li><a href="#step-5"><span>4</span>Впиши своє слово</a></li>
+<li><a href="#step-6"><span>5</span>Встав посилання</a></li>
+<li><a href="#step-7"><span>6</span>Гайд лише підписникам · Pro</a></li>
+<li><a href="#step-8"><span>7</span>Подивись прев’ю</a></li>
+<li><a href="#step-9"><span>8</span>Запусти й перевір</a></li>
+</ol>
 <ol class="gsteps">
 <li class="step step--shot" id="step-2"><span class="n" aria-hidden="true">1</span><div><span id="step-1"></span><h3>Створи акаунт</h3><p>Впиши пошту й пароль (від 12 символів, можна фразою), постав галочку з умовами і натисни «Зареєструватись». Потім введи код із листа: без підтвердженої пошти Instagram не підключиться.</p><a class="btn btn--go" href="https://hooksby.com/register?utm_source=diana-creator&amp;utm_medium=guide&amp;utm_campaign=avtovoronka&amp;utm_content=step-1" target="_blank" rel="noopener">Зареєструватись</a><p>Акаунт уже є? <a href="https://hooksby.com/login" target="_blank" rel="noopener">Увійди</a>.</p></div><figure class="shot"><img src="images/register-520.webp" width="520" height="700" alt="Форма реєстрації: пошта, пароль, згода з умовами" loading="lazy" decoding="async"></figure></li>
 <li class="step step--shot" id="step-3"><span class="n" aria-hidden="true">2</span><div><h3>Підключи Instagram</h3><p class="path">Акаунти → Підключити… → Instagram</p><p>Відкрий «Акаунти», натисни «Підключити…» → «Підключити Instagram». Instagram попросить увійти: це офіційний вхід, пароль HooksBy не бачить. Дозволь доступ, і акаунт зʼявиться зі статусом «Активний».</p></div><figure class="shot"><img src="images/connect-520.webp" width="520" height="654" alt="Сторінка «Акаунти»: меню «Підключити Instagram»" loading="lazy" decoding="async"></figure></li>
@@ -218,6 +235,8 @@
 </div>
 </footer>
 
+<a class="btn btn--go btn--sm float" href="https://hooksby.com/register?utm_source=diana-creator&amp;utm_medium=guide&amp;utm_campaign=avtovoronka&amp;utm_content=floating" target="_blank" rel="noopener" data-off>Спробувати HooksBy</a>
+
 <script>
 (function(){
   // HooksBy promo (Creator Pro −50% for 3 months) runs until the end of 31 Dec 2026, Kyiv time.
@@ -229,7 +248,21 @@
   }
 })();
 (function(){
-  // Every HooksBy link carries utm_content (hero / step-1 / price / price-pro / final): send which one was tapped
+  // Floating «Спробувати HooksBy»: shown only after the cover's sign-up box scrolled away and while no other
+  // HooksBy button (prices, final band) or the author band is on screen. Without JS it stays hidden.
+  var f = document.querySelector('.float'), hb = document.querySelector('.hb');
+  if (!f || !hb || !('IntersectionObserver' in window)) return;
+  var watch = document.querySelectorAll('.hb, .after, .finale, .authorband');
+  var io = new IntersectionObserver(function(entries){
+    for (var i = 0; i < entries.length; i++) entries[i].target._in = entries[i].isIntersecting;
+    var any = false;
+    for (var j = 0; j < watch.length; j++) if (watch[j]._in) any = true;
+    if (!any && hb.getBoundingClientRect().bottom < 0) f.removeAttribute('data-off'); else f.setAttribute('data-off', '');
+  });
+  for (var k = 0; k < watch.length; k++) io.observe(watch[k]);
+})();
+(function(){
+  // Every HooksBy link carries utm_content (hero / step-1 / price / price-pro / final / floating): send which one was tapped
   var links = document.querySelectorAll('a[href^="https://hooksby.com"]');
   for (var i = 0; i < links.length; i++) {
     links[i].addEventListener('click', function(){

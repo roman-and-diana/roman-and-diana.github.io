@@ -149,3 +149,24 @@
 @media (max-width: 380px) {
   .B .mast--guide .logo { font-size: 18px; }
 }
+
+/* short numbered flow and a jump list of steps (app tutorials) */
+.B .flow { margin: 20px 0 0; padding-left: 22px; max-width: 40em; }
+.B .flow li { margin: 0 0 10px; }
+.B .flow li::marker { font: 400 18px Prata, Georgia, serif; color: var(--acctext); }
+.B .flow b { font-weight: 600; }
+.B .jump { list-style: none; margin: 20px 0 8px; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 32px; border-top: 1px solid var(--ink); }
+.B .jump li { font-family: Onest, system-ui, sans-serif; border-bottom: 1px solid var(--rule); }
+.B .jump a { display: flex; align-items: center; gap: 12px; min-height: 48px; color: var(--ink); text-decoration: none; font-size: 16px; font-weight: 500; }
+.B .jump a span { font: 400 20px/1 Prata, Georgia, serif; color: var(--acctext); min-width: 18px; }
+@media (hover: hover) { .B .jump a:hover { text-decoration: underline; text-decoration-color: var(--acc); } }
+
+/* floating sign-up pill (guides with a product CTA); JS removes data-off once the cover button is gone */
+.B .float { position: fixed; right: 16px; bottom: calc(16px + env(safe-area-inset-bottom, 0px)); z-index: 20; box-shadow: 0 8px 24px rgba(18, 16, 20, .22); }
+.B .float[data-off] { opacity: 0; visibility: hidden; transform: translateY(12px); pointer-events: none; }
+@media (prefers-reduced-motion: no-preference) {
+  .B .float { transition: opacity .2s, transform .2s, visibility .2s; }
+}
+@media (max-width: 760px) {
+  .B .jump { grid-template-columns: minmax(0, 1fr); }
+}

@@ -121,8 +121,10 @@ body { margin: 0; }
 .B .rows { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 48px; }
 .B .rows > li { font-family: Onest, system-ui, sans-serif; }
 .B .row { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px; padding: 24px 0; border-bottom: 1px solid var(--rule); text-decoration: none; color: var(--ink); align-items: start; height: 100%; }
-.B .row:hover { color: var(--ink); }
-.B .row:hover :is(h2, h3) { text-decoration: underline; text-decoration-color: var(--acc); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+@media (hover: hover) {
+  .B .row:hover { color: var(--ink); }
+  .B .row:hover :is(h2, h3) { text-decoration: underline; text-decoration-color: var(--acc); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+}
 .B .row .ct { display: flex; flex-direction: column; gap: 6px; align-items: flex-start; }
 .B .row :is(h2, h3) { font-size: 25px; line-height: 1.1; }
 .B .row p { font-size: 15px; color: var(--sub); line-height: 1.5; }

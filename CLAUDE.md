@@ -26,6 +26,7 @@ Static HTML/CSS/vanilla JS on GitHub Pages (`CNAME` → diana-creator.site). No 
 | Task | Skill |
 |---|---|
 | New guide or a change to one | `new-guide` (structure, hub, sitemap, meta) + `guide-ui` (look) |
+| Any guide that mentions HooksBy | `hooksby-guide` (links to sign-up with UTM, prices/promos, structure) |
 | Any visual change | `guide-ui`, then `site-check` |
 | "перевір", before a commit | `site-check` |
 | After a push / "задеплой" | `deploy-check` |

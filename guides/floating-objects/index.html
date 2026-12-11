@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Промпт для AI-відео: предмети злітають у повітря | Diana Tsiolkovska</title>
-<meta name="description" content="Готовий AI-промпт для Seedance 2.0: піднімаєш руку — і всі предмети зі столу злітають у повітря. Твоє відео, твоє обличчя, твій звук.">
+<title>Предмети злітають у повітря: промпт для Seedance 2.0</title>
+<meta name="description" content="Готовий AI-промпт для Seedance 2.0: піднімаєш руку, і всі предмети зі столу злітають у повітря. Твоє відео, твоє обличчя, твій звук. Два поля, одна кнопка.">
 <link rel="canonical" href="https://diana-creator.site/guides/floating-objects/">
-<meta name="theme-color" content="#03000a">
+<meta name="theme-color" content="#ffffff">
 
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://diana-creator.site/guides/floating-objects/">
@@ -15,6 +15,8 @@
 <meta property="og:image" content="https://diana-creator.site/assets/me.png">
 <meta property="og:locale" content="uk_UA">
 <meta property="og:site_name" content="Diana Tsiolkovska">
+<meta property="article:published_time" content="2026-08-25">
+<meta property="article:modified_time" content="2026-12-11">
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Промпт для AI-відео: предмети злітають у повітря">
@@ -27,20 +29,62 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;500;700;900&family=Manrope:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-
-<!-- Relative path so the page also renders when opened straight from disk -->
-<link rel="stylesheet" href="../../src/css/guide.css">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;family=Onest:wght@400;500;600&amp;family=Prata&amp;family=Source+Serif+4:opsz,wght@18,400;18,600&amp;display=swap" rel="stylesheet">
+<!-- Relative paths so the page also renders when opened straight from disk -->
+<link rel="stylesheet" href="../../src/css/site.css">
+<link rel="stylesheet" href="../../src/css/guide-b.css">
+<style>
+/* Page-scoped, candidates for guide-b.css: cover without a photo (.feature--type), text fields that fill a prompt, inline code */
+.pg-float .feature--type .pic { background: var(--lilac); display: flex; align-items: flex-end; padding: 48px clamp(16px, 4vw, 64px); }
+.pg-float .feature--type .pic > b { position: relative; font: 400 clamp(48px, 5.6vw, 80px)/1 Prata, Georgia, serif; letter-spacing: -.02em; }
+.pg-float .stage { position: absolute; left: clamp(16px, 4vw, 64px); right: clamp(16px, 4vw, 64px); top: 64px; height: 400px; border-bottom: 2px solid var(--ink); }
+.pg-float .stage span { position: absolute; font: 500 14px/1 'JetBrains Mono', monospace; background: #fff; border: 1px solid var(--ink); padding: 8px 12px; white-space: nowrap; }
+.pg-float .stage em { position: absolute; right: 0; top: calc(100% + 10px); font: 500 13px 'JetBrains Mono', monospace; font-style: normal; color: var(--sub); }
+.pg-float .s1 { left: 56%; top: 0; }
+.pg-float .s2 { left: 10%; top: 9%; }
+.pg-float .s3 { left: 62%; top: 30%; }
+.pg-float .s4 { left: 30%; top: 32%; }
+.pg-float .s5 { left: 2%; top: 50%; }
+.pg-float .s6 { left: 46%; top: 64%; }
+.pg-float .s7 { left: 10%; top: 80%; }
+@media (prefers-reduced-motion: no-preference) {
+  .pg-float .stage span { animation: pg-float-bob 3.6s ease-in-out infinite alternate; }
+  .pg-float .stage span:nth-child(2n) { animation-delay: -1.2s; }
+  .pg-float .stage span:nth-child(3n) { animation-delay: -2.4s; }
+  @keyframes pg-float-bob { from { transform: translateY(0) rotate(-2deg); } to { transform: translateY(-6px) rotate(2deg); } }
+}
+.pg-float .inp { display: grid; gap: 18px; }
+.pg-float .inp label { display: block; font: 600 15px/1.4 Onest, sans-serif; }
+.pg-float .inp .hint { display: block; font: 400 15px/1.5 Onest, sans-serif; color: var(--sub); margin: 4px 0 8px; }
+.pg-float .inp .hint b { color: var(--ink); font-weight: 600; }
+.pg-float .inp input, .pg-float .inp textarea { display: block; width: 100%; font: 400 16px/1.6 'JetBrains Mono', monospace; color: var(--ink); background: #fff; border: 1px solid var(--ink); border-radius: 0; padding: 10px 14px; margin: 0; }
+.pg-float .inp input { min-height: 48px; }
+.pg-float .inp textarea { min-height: 300px; resize: vertical; }
+.pg-float code { font: 500 14px 'JetBrains Mono', monospace; background: var(--soft); padding: 1px 6px; }
+@media (max-width: 760px) {
+  .pg-float .feature--type .pic { aspect-ratio: auto; height: 210px; padding: 20px var(--side); }
+  .pg-float .feature--type .pic > b { font-size: 36px; }
+  .pg-float .stage { left: var(--side); right: var(--side); top: 16px; height: 112px; border-bottom-width: 1px; }
+  .pg-float .stage span { font-size: 11px; padding: 5px 7px; }
+  .pg-float .stage em { display: none; }
+  .pg-float .s3 { left: 58%; }
+  .pg-float .s6 { left: 44%; top: 56%; }
+  .pg-float .s5 { top: 38%; }
+  .pg-float .s7 { top: 72%; }
+}
+</style>
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Промпт для AI-відео: предмети злітають у повітря",
+  "headline": "Предмети злітають у повітря: промпт для Seedance 2.0",
   "description": "Готовий промпт англійською для Seedance 2.0: піднімаєш руку — і всі предмети зі столу злітають у повітря, а твоє відео лишається незмінним.",
   "url": "https://diana-creator.site/guides/floating-objects/",
   "inLanguage": "uk",
   "image": "https://diana-creator.site/assets/me.png",
+  "datePublished": "2026-08-25",
+  "dateModified": "2026-12-11",
   "author": {
     "@type": "Person",
     "name": "Diana Tsiolkovska",
@@ -59,104 +103,80 @@
   }
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "Можна знімати з рук?", "acceptedAnswer": { "@type": "Answer", "text": "Ні. Камера стоїть на штативі, жодного руху камери. Промпт редагує твоє власне відео, тому якість зйомки вирішує все." } },
+    { "@type": "Question", "name": "Яку тривалість ставити в Seedance 2.0?", "acceptedAnswer": { "@type": "Answer", "text": "Ту саму, що й у твоєму відео." } },
+    { "@type": "Question", "name": "Треба виділяти предмети на відео?", "acceptedAnswer": { "@type": "Answer", "text": "Ні. Відкриваєш режим редагування відео й завантажуєш свій файл. Які предмети злітають, промпт бере з поля [OBJECTS]." } },
+    { "@type": "Question", "name": "Предмети можуть злітати не зі столу?", "acceptedAnswer": { "@type": "Answer", "text": "Так. У поле [SURFACE] напиши свою поверхню англійською: bed, table, floor, shelf, kitchen counter." } },
+    { "@type": "Question", "name": "Звук у відео зміниться?", "acceptedAnswer": { "@type": "Answer", "text": "Ні. Промпт просить лишити оригінальне аудіо без змін." } }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Головна", "item": "https://diana-creator.site/" },
+    { "@type": "ListItem", "position": 2, "name": "Гайди", "item": "https://diana-creator.site/guides/" },
+    { "@type": "ListItem", "position": 3, "name": "Предмети злітають у повітря", "item": "https://diana-creator.site/guides/floating-objects/" }
+  ]
+}
+</script>
 </head>
-<body>
+<body class="B pg-float">
+<a class="skip" href="#main">Перейти до змісту</a>
 
-<div class="global-background">
-  <div class="gradient-orb orb-1"></div>
-  <div class="gradient-orb orb-2"></div>
-  <div class="gradient-orb orb-3"></div>
-  <div class="grid-overlay"></div>
+<div class="wrap">
+<header class="mast mast--guide">
+<nav class="crumbs" aria-label="Шлях до сторінки"><ol><li><a href="../../">Головна</a></li><li><a href="../">Гайди</a></li><li aria-current="page">Предмети злітають у повітря</li></ol></nav>
+<a class="logo" href="../../" aria-label="Diana Tsiolkovska, головна">Diana Tsiolkovska</a>
+</header>
 </div>
 
-<a href="https://ig.me/m/diana.tsiolkovska"
-   target="_blank" rel="noopener noreferrer"
-   class="floating-cta"
-   aria-label="Написати в Instagram Direct">
-  <span>Написати</span>
-  <span aria-hidden="true">✈️</span>
-</a>
+<main id="main">
+<section class="feature feature--type" aria-labelledby="title">
+<div class="pic" aria-hidden="true"><div class="stage"><span class="s1">AirPods case</span><span class="s2">sunglasses</span><span class="s3">glass of water</span><span class="s4">cactus</span><span class="s5">mouse</span><span class="s6">keyboard</span><span class="s7">monitor</span><em>стіл лишається порожнім</em></div><b>Левітація</b></div>
+<div class="txt">
+<h1 id="title"><span class="kick">AI-відео: промпт для Seedance 2.0</span>Предмети злітають у повітря</h1>
+<p class="lede">Сцена для AI-відео: <b>ти піднімаєш руку, і все зі столу злітає в повітря</b>. Твоє відео, твоє обличчя, твій звук. Змінюються тільки предмети.</p>
+<ul class="facts-line"><li>1 промпт · EN</li><li>Seedance 2.0</li><li>Твоє відео</li></ul>
+<div class="acts"><a class="btn btn--go" href="#prompt">Перейти до промпту</a><span class="meta"><a href="../../">Діана Ціолковська</a>, <a href="https://www.instagram.com/diana.tsiolkovska/" target="_blank" rel="noopener noreferrer">@diana.tsiolkovska</a> · Оновлено: <time datetime="2026-12">грудень 2026</time></span></div>
+</div>
+</section>
 
-<header class="hero">
-  <div class="ceiling"><div class="ceiling__glow"></div><div class="ceiling__grid"></div></div>
-  <div class="wrap hero__inner">
-    <a class="backlink" href="../"><span aria-hidden="true">←</span> Всі гайди</a>
-    <p class="eyebrow">UGC &amp; AI Creator</p>
-    <h1 class="glitch-text" data-text="ПРОМПТ">ПРОМПТ</h1>
-    <p class="lede">
-      Сцена для AI-відео: <strong>ти піднімаєш руку — і все зі столу злітає в повітря</strong>.
-      Твоє відео, твоє обличчя, твій звук. Змінюються тільки предмети.
-    </p>
-    <ul class="chips">
-      <li>Промпт англійською</li>
-      <li>Seedance 2.0</li>
-      <li>Твоє відео</li>
-    </ul>
+<div class="wrap">
+<div class="gbody">
+<div>
+<p class="def"><b>«Предмети злітають»</b> — це промпт англійською для режиму редагування відео в Seedance 2.0. Він анімує лише ті предмети, які ти перелічиш, а тебе, стілець, кімнату й звук лишає такими, як на твоєму відео.</p>
 
-    <div class="stage" aria-hidden="true">
-      <span class="stage__chip">monitor</span>
-      <span class="stage__chip">keyboard</span>
-      <span class="stage__chip">glass of water</span>
-      <span class="stage__chip">mouse</span>
-      <span class="stage__chip">sunglasses</span>
-      <span class="stage__chip">cactus</span>
-      <span class="stage__chip">AirPods case</span>
-      <span class="stage__note">стіл лишається порожнім</span>
-    </div>
-  </div>
-</header>
+<h2 id="how">Як зняти відео, де предмети злітають у повітря</h2>
+<p class="sub">Промпт нічого не вигадує з нуля. Він редагує твоє власне відео, тому якість зйомки вирішує все.</p>
+<ol class="gsteps">
+<li class="step"><span class="n" aria-hidden="true">1</span><div><h3>Зніми відео</h3><p>Камера на штативі, <b>жодного руху камери</b>. Ти сидиш спиною до столу, предмети на столі стоять як стоять. Піднімаєш руку вгору: цей жест і буде тригером. Знімай 5–10 секунд.</p></div></li>
+<li class="step"><span class="n" aria-hidden="true">2</span><div><h3>Завантаж у Seedance 2.0</h3><p>Відкриваєш <b>режим редагування відео</b> і завантажуєш свій файл. Нічого виділяти не треба. Головне — <b>виставити ту саму тривалість, що й у твоєму відео</b>.</p></div></li>
+<li class="step"><span class="n" aria-hidden="true">3</span><div><h3>Встав промпт</h3><p>Заповнюєш <a href="#prompt">два поля нижче</a>, тиснеш <b>«Копіювати промпт»</b>, вставляєш у модель і генеруєш.</p></div></li>
+</ol>
 
-<main class="wrap">
+<h2 id="prompt" class="gsec">Промпт для Seedance 2.0 з твоїми предметами</h2>
+<p class="sub">Заповни два поля, і промпт нижче підставить твої слова сам. Одна кнопка копіює весь текст цілком.</p>
 
-  <section>
-    <div class="sect-head">
-      <span class="sect-num">Як це працює / 3 кроки</span>
-      <h2>Спочатку знімаєш — потім промпт</h2>
-      <p class="sect-sub">Промпт нічого не вигадує з нуля. Він редагує твоє власне відео, тому якість зйомки вирішує все.</p>
-    </div>
-
-    <div class="steps">
-      <div class="step">
-        <span class="step__n">01</span>
-        <div>
-          <span class="step__t">Знімаєш відео</span>
-          <p>Камера на штативі, <b>жодного руху камери</b>. Ти сидиш спиною до столу, предмети на столі стоять як стоять. Піднімаєш руку вгору — цей жест і буде тригером. Знімай 5–10 секунд.</p>
-        </div>
-      </div>
-      <div class="step">
-        <span class="step__n">02</span>
-        <div>
-          <span class="step__t">Кидаєш у Seedance 2.0</span>
-          <p>Відкриваєш <b>режим редагування відео</b> і завантажуєш свій файл. Нічого виділяти не треба. Головне — <b>виставити ту саму тривалість, що й у твоєму відео</b>.</p>
-        </div>
-      </div>
-      <div class="step">
-        <span class="step__n">03</span>
-        <div>
-          <span class="step__t">Вставляєш промпт</span>
-          <p>Заповнюєш два поля нижче, тиснеш <b>«Копіювати промпт»</b>, вставляєш у модель і генеруєш.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section>
-    <div class="sect-head">
-      <span class="sect-num">Промпт / EN</span>
-      <h2>Готовий промпт</h2>
-      <p class="sect-sub">Заповни два поля — і промпт нижче підставить твої слова сам. Одна кнопка копіює весь текст цілком.</p>
-    </div>
-
-    <div class="fill">
-      <div class="field">
-        <label for="surface">[SURFACE] — звідки злітає</label>
-        <span class="hint">Тут пишемо поверхню, з якої піднімаються предмети. <b>У мене це стіл — desk.</b> У тебе може бути bed, table, floor, shelf, kitchen counter.</span>
-        <input id="surface" type="text" spellcheck="false" placeholder="desk" value="desk">
-      </div>
-      <div class="field">
-        <label for="objects">[OBJECTS] — що саме злітає</label>
-        <span class="hint">Тут перелічуємо всі свої предмети, англійською, кожен з нового рядка. <b>У мене було так:</b></span>
-        <textarea id="objects" spellcheck="false">the monitor
+<article class="pbox" aria-labelledby="prompt-title">
+<div class="ph"><h3 id="prompt-title">Промпт / EN</h3><span>Seedance 2.0 · редагування відео</span></div>
+<div class="inp">
+<div>
+<label for="surface">[SURFACE] — звідки злітає</label>
+<span class="hint">Тут пишемо поверхню, з якої піднімаються предмети. <b>У мене це стіл — desk.</b> У тебе може бути bed, table, floor, shelf, kitchen counter.</span>
+<input id="surface" type="text" spellcheck="false" autocapitalize="off" placeholder="desk" value="desk">
+</div>
+<div>
+<label for="objects">[OBJECTS] — що саме злітає</label>
+<span class="hint">Тут перелічуємо всі свої предмети, англійською, кожен з нового рядка. <b>У мене було так:</b></span>
+<textarea id="objects" spellcheck="false" autocapitalize="off">the monitor
 the MacBook on its laptop stand (they float together as one unit)
 the glass of water (the water stays inside, no spilling)
 the black sunglasses
@@ -167,75 +187,13 @@ the small cactus in a small white pot
 the white charger
 the lamp
 the small pink Apple AirPods case</textarea>
-      </div>
-    </div>
+</div>
+</div>
+<div class="pact"><button type="button" class="btn btn--go" id="copyBtn">Копіювати промпт</button><span class="meta">з твоїми словами з полів</span></div>
+<pre class="prompt" id="promptView">Edit my uploaded video by adding ONLY a floating effect to the objects lying on the <span class="tc">desk</span> behind the girl.
 
-    <div class="base base--flush">
-      <div class="base__bar">
-        <p class="base__label">Промпт / EN</p>
-        <button class="copy" id="copyBtn" type="button">Копіювати промпт</button>
-      </div>
-      <pre class="code code--prompt" id="promptView"></pre>
-    </div>
-
-    <div class="note-card">
-      <h3>Якщо предмети злітають із запізненням</h3>
-      <p>Не пиши таймкоди на кшталт <code>00:00.30</code> — модель їх не читає. Усе тримається на блоці <code>TIMING</code>, де злет прив'язаний до руху твоєї руки. Якщо затримка лишилась — просто обріж перші кадри в CapCut.</p>
-    </div>
-  </section>
-
-  <section>
-    <div class="sect-head">
-      <span class="sect-num">Профіль</span>
-      <h2>Автор промпта</h2>
-    </div>
-
-    <div class="profile">
-      <div class="profile__avatar">
-        <img src="../../assets/me.png" alt="Diana Tsiolkovska" width="100" height="100" loading="lazy">
-      </div>
-      <div class="profile__body">
-        <h3 class="profile__name">Diana | UGC &amp; AI Creator</h3>
-        <p class="profile__handle">@diana.tsiolkovska</p>
-        <ul class="profile__stats">
-          <li><b>569</b><i>дописів</i></li>
-          <li><b>5&nbsp;220</b><i>підписників</i></li>
-          <li><b>662</b><i>підписки</i></li>
-        </ul>
-        <p class="profile__bio">
-          <span>Твій UGC креатор з баченням майбутнього</span>
-          <span>Туторіали по AI | Зйомка | Монтаж</span>
-          <span>Portfolio &amp; Collab ⤵️</span>
-        </p>
-        <a class="profile__link" href="../../">diana-creator.site</a>
-      </div>
-    </div>
-
-    <div class="cta-stack">
-      <a class="btn-cta" href="https://www.instagram.com/diana.tsiolkovska/" target="_blank" rel="noopener noreferrer">Підписатись @diana.tsiolkovska</a>
-      <a class="btn-primary" href="https://ig.me/m/diana.tsiolkovska" target="_blank" rel="noopener noreferrer">Написати мені</a>
-      <a class="btn-guides" href="../">Безкоштовні гайди</a>
-    </div>
-  </section>
-
-</main>
-
-<footer>
-  <div class="wrap">
-    <p class="sign">Промпт від <a href="https://www.instagram.com/diana.tsiolkovska/" target="_blank" rel="noopener noreferrer">@diana.tsiolkovska</a></p>
-    <p class="foot-note">Більше промптів — в Instagram @diana.tsiolkovska</p>
-    <div class="foot-links">
-      <a href="../">Інші гайди</a>
-      <a href="../../">diana-creator.site</a>
-    </div>
-  </div>
-</footer>
-
-<script>
-const TEMPLATE = `Edit my uploaded video by adding ONLY a floating effect to the objects lying on the {{S}} behind the girl.
-
-HIGHEST PRIORITY - THE GIRL MUST STAY 100% UNCHANGED:
-The girl sitting in front of the {{S}} MUST remain visible and completely unchanged for the entire video.
+<span class="tc2">HIGHEST PRIORITY - THE GIRL MUST STAY 100% UNCHANGED:</span>
+The girl sitting in front of the <span class="tc">desk</span> MUST remain visible and completely unchanged for the entire video.
 DO NOT remove, hide, replace, regenerate, repaint, reposition, re-time or alter the girl in ANY way.
 Keep her face, facial features, eyes, skin tone, hair, hairstyle, body, body proportions, clothing, hands, fingers, pose and ALL her movements EXACTLY as in the original footage, frame by frame.
 She is MOVING in the original video - reproduce her original motion exactly, do not smooth it, do not slow it down, do not speed it up, do not delay it, do not re-animate or re-render her.
@@ -245,119 +203,231 @@ Do not turn her into a different person. Do not crop her out. Do not generate a 
 Treat the girl and her chair as a LOCKED, UNEDITABLE layer copied directly from the original video.
 If any part of the edit risks affecting the girl, prioritize keeping her untouched over the floating effect.
 
-PRESERVE EVERYTHING ELSE:
-Keep the original {{S}}, chair, room, walls, background, lighting, shadows, camera movement, framing, perspective and composition unchanged.
-The {{S}} itself must stay completely static.
+<span class="tc2">PRESERVE EVERYTHING ELSE:</span>
+Keep the original <span class="tc">desk</span>, chair, room, walls, background, lighting, shadows, camera movement, framing, perspective and composition unchanged.
+The <span class="tc">desk</span> itself must stay completely static.
 Preserve the original audio 100% unchanged.
 Do not add any new objects. Do not remove any objects.
 
 OBJECTS TO ANIMATE (these and ONLY these):
-{{O}}
+<span class="tc">the monitor
+the MacBook on its laptop stand (they float together as one unit)
+the glass of water (the water stays inside, no spilling)
+the black sunglasses
+the DJI microphone case
+the keyboard
+the computer mouse
+the small cactus in a small white pot
+the white charger
+the lamp
+the small pink Apple AirPods case</span>
 Nothing else in the frame may move.
 
-TIMING - SYNCHRONIZED WITH HER HAND (CRITICAL):
+<span class="tc2">TIMING - SYNCHRONIZED WITH HER HAND (CRITICAL):</span>
 The objects must launch upward at the EXACT SAME INSTANT her hand starts to rise - perfectly synchronized with her gesture, never after it.
 There must be NO delay whatsoever between her hand movement and the objects lifting off.
 The launch begins in the FIRST FRAMES of the video and completes within the first few frames.
 By the time her hand is only halfway up, ALL objects are ALREADY suspended at their final floating height.
 Do NOT create a slow levitation. Do NOT let the objects lag behind her gesture.
-Motion looks like: original position -> instantaneous upward launch -> immediately locked in mid-air.
+Motion looks like: original position -&gt; instantaneous upward launch -&gt; immediately locked in mid-air.
 The rise is so fast it reads as a snap, not as a movement.
 
 FLOATING HEIGHTS (staggered, not one flat layer):
-Small light objects float highest. Medium objects float at a middle height. Large heavy objects float lowest, just above the {{S}}.
+Small light objects float highest. Medium objects float at a middle height. Large heavy objects float lowest, just above the <span class="tc">desk</span>.
 Each object keeps roughly its original horizontal position - they rise straight up, they do not swap places or cluster together.
 Objects must not collide, overlap or intersect each other.
 
 CABLES:
 Any visible cables must NOT float and must NOT stretch upward with the objects.
-As each object lifts off, its cable detaches cleanly and stays lying on the {{S}}.
+As each object lifts off, its cable detaches cleanly and stays lying on the <span class="tc">desk</span>.
 Do not stretch, extend, rubber-band, distort or duplicate any cable. Do not delete them.
 
-THE {{S}} MUST BE EMPTY:
-Once the objects have lifted off, the {{S}} is completely empty and clean, apart from the cables left behind.
-Show the plain bare {{S}} with nothing on it.
+<span class="tc2">THE <span class="tc">desk</span> MUST BE EMPTY:</span>
+Once the objects have lifted off, the <span class="tc">desk</span> is completely empty and clean, apart from the cables left behind.
+Show the plain bare <span class="tc">desk</span> with nothing on it.
 No ghosting, no duplicated objects, no smeared or leftover imprints.
 
-AFTER THE LAUNCH, FOR THE REST OF THE CLIP:
+<span class="tc2">AFTER THE LAUNCH, FOR THE REST OF THE CLIP:</span>
 Keep the objects locked at the same height and spatial positions.
 Do not let them continue rising. Do not let them fall back down.
 Do not let them drift sideways. Do not move them toward or away from the camera.
 The floating objects stay BEHIND the girl and must never overlap, cover or pass in front of her face or body.
 Add only a very subtle floating wobble and a very slow gentle rotation.
 
-FINAL RULE:
+<span class="tc2">FINAL RULE:</span>
 The girl, her chair and the entire original video must remain intact and recognizable.
 ONLY the listed objects may be animated.
 Do not alter the girl under any circumstances.
 Do not alter the original audio under any circumstances.
-The objects and her hand move as ONE single simultaneous action.`;
+The objects and her hand move as ONE single simultaneous action.</pre>
+</article>
 
-const surfaceEl = document.getElementById('surface');
-const objectsEl = document.getElementById('objects');
-const view = document.getElementById('promptView');
-const btn = document.getElementById('copyBtn');
+<h2 id="fixes" class="gsec">Якщо предмети злітають із запізненням</h2>
+<p class="sub" style="margin-top:12px;max-width:40em">Не пиши таймкоди на кшталт <code>00:00.30</code>, модель їх не читає. Усе тримається на блоці <code>TIMING</code>, де злет привʼязаний до руху твоєї руки. Якщо затримка лишилась, просто обріж перші кадри в CapCut.</p>
 
-const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+<h2 id="faq" class="gsec">Часті питання</h2>
+<details><summary>Можна знімати з рук?</summary><p>Ні. Камера стоїть на штативі, жодного руху камери. Промпт редагує твоє власне відео, тому якість зйомки вирішує все.</p></details>
+<details><summary>Яку тривалість ставити в Seedance 2.0?</summary><p>Ту саму, що й у твоєму відео.</p></details>
+<details><summary>Треба виділяти предмети на відео?</summary><p>Ні. Відкриваєш режим редагування відео й завантажуєш свій файл. Які предмети злітають, промпт бере з поля [OBJECTS].</p></details>
+<details><summary>Предмети можуть злітати не зі столу?</summary><p>Так. У поле [SURFACE] напиши свою поверхню англійською: bed, table, floor, shelf, kitchen counter.</p></details>
+<details><summary>Звук у відео зміниться?</summary><p>Ні. Промпт просить лишити оригінальне аудіо без змін.</p></details>
+</div>
 
-function values(){
-  const s = surfaceEl.value.trim();
-  const o = objectsEl.value.trim();
-  return {
-    s: s || '[SURFACE]',
-    o: o || '[OBJECTS]',
-    sFilled: !!s,
-    oFilled: !!o
-  };
-}
+<aside class="aside" aria-labelledby="need-title">
+<h2 id="need-title">Що знадобиться</h2>
+<ul>
+<li><b>Штатив.</b> Камера весь час стоїть на місці.</li>
+<li><b>Відео на 5–10 секунд:</b> ти сидиш спиною до столу й піднімаєш руку.</li>
+<li><b>Seedance 2.0</b> в режимі редагування відео.</li>
+</ul>
+</aside>
+</div>
+</div>
 
-function plain(){
-  const v = values();
-  return TEMPLATE.split('{{S}}').join(v.s).split('{{O}}').join(v.o);
-}
+<section class="related" aria-labelledby="related-title">
+<div class="wrap">
+<h2 id="related-title">Схожі гайди</h2>
+<ul class="rows">
+<li><a class="row" href="../phone-screen/"><div class="th th--type" aria-hidden="true"><b>Матча з екрана</b></div><div class="ct"><span class="kick">AI-відео</span><h3>Витягни що завгодно з екрана телефона</h3><p data-truncates="2 рядки на телефоні, повний опис у гайді">Кава, матча, піна чи стрази виливаються з екрана або переходять на шкіру.</p><span class="meta">5 промптів · Seedance 2.0</span></div></a></li>
+<li><a class="row" href="../ceiling-fall/"><div class="th th--type" aria-hidden="true"><b>Крізь стелю</b></div><div class="ct"><span class="kick">AI-відео</span><h3>Жінка провалюється крізь стелю</h3><p data-truncates="2 рядки на телефоні, повний опис у гайді">Один безперервний кадр, статична камера і стеля, що лишається розбитою.</p><span class="meta">1 промпт · Veo · Sora · Kling</span></div></a></li>
+</ul>
+</div>
+</section>
 
-function render(){
-  const v = values();
-  const cls = f => f ? 'filled' : 'tok';
-  // one pass, so text typed into a field can never be re-scanned as a placeholder
-  let html = esc(TEMPLATE).replace(/\{\{([SO])\}\}/g, function(_, key){
-    const filled = key === 'S' ? v.sFilled : v.oFilled;
-    const value  = key === 'S' ? v.s : v.o;
-    return '<span class="' + cls(filled) + '">' + esc(value) + '</span>';
-  });
+<section class="band authorband" aria-label="Автор гайду">
+<div class="wrap">
+<div class="sig">
+<img src="../../assets/me-480.webp" width="480" height="640" alt="Діана Ціолковська" loading="lazy" decoding="async">
+<div><p class="who-line">Промпт від @diana.tsiolkovska</p><p class="sub" style="margin-top:6px">Туторіали з AI, зйомка, монтаж. Більше промптів в Instagram.</p></div>
+<div class="stack"><a class="btn btn--go" href="https://www.instagram.com/diana.tsiolkovska/" target="_blank" rel="noopener noreferrer">Підписатись @diana.tsiolkovska</a><a class="btn btn--line" href="https://ig.me/m/diana.tsiolkovska" target="_blank" rel="noopener noreferrer">Написати в Direct</a></div>
+</div>
+</div>
+</section>
+</main>
 
-  // highlight the block headings
-  html = html.replace(/^([A-Z][A-Z0-9 ,()\-\/%]{6,}:)$/gm, '<span class="h">$1</span>');
-  view.innerHTML = html;
-}
+<footer class="wrap">
+<div class="foot">
+<span>© Diana Tsiolkovska</span>
+<a href="../">Інші гайди</a>
+<a href="../../">Знімаю UGC- і AI-відео для брендів</a>
+</div>
+</footer>
 
-surfaceEl.addEventListener('input', render);
-objectsEl.addEventListener('input', render);
-render();
+<script>
+(function(){
+  // {{S}} = [SURFACE], {{O}} = [OBJECTS]. The page HTML already carries the prompt filled with the default fields
+  // (search engines and no-JS readers see it); JS rebuilds it as the fields change. Edit the text here only,
+  // then regenerate the <pre> by running render() with the default field values.
+  var TEMPLATE = [
+    'Edit my uploaded video by adding ONLY a floating effect to the objects lying on the {{S}} behind the girl.',
+    '',
+    'HIGHEST PRIORITY - THE GIRL MUST STAY 100% UNCHANGED:',
+    'The girl sitting in front of the {{S}} MUST remain visible and completely unchanged for the entire video.',
+    'DO NOT remove, hide, replace, regenerate, repaint, reposition, re-time or alter the girl in ANY way.',
+    'Keep her face, facial features, eyes, skin tone, hair, hairstyle, body, body proportions, clothing, hands, fingers, pose and ALL her movements EXACTLY as in the original footage, frame by frame.',
+    'She is MOVING in the original video - reproduce her original motion exactly, do not smooth it, do not slow it down, do not speed it up, do not delay it, do not re-animate or re-render her.',
+    'Her hand movement must start IMMEDIATELY, in the very first frame, exactly as in the original footage - do not add any pause or hesitation before she starts moving.',
+    'Do not change her lighting, shadows, skin texture, sharpness or color grading.',
+    'Do not turn her into a different person. Do not crop her out. Do not generate a new scene.',
+    'Treat the girl and her chair as a LOCKED, UNEDITABLE layer copied directly from the original video.',
+    'If any part of the edit risks affecting the girl, prioritize keeping her untouched over the floating effect.',
+    '',
+    'PRESERVE EVERYTHING ELSE:',
+    'Keep the original {{S}}, chair, room, walls, background, lighting, shadows, camera movement, framing, perspective and composition unchanged.',
+    'The {{S}} itself must stay completely static.',
+    'Preserve the original audio 100% unchanged.',
+    'Do not add any new objects. Do not remove any objects.',
+    '',
+    'OBJECTS TO ANIMATE (these and ONLY these):',
+    '{{O}}',
+    'Nothing else in the frame may move.',
+    '',
+    'TIMING - SYNCHRONIZED WITH HER HAND (CRITICAL):',
+    'The objects must launch upward at the EXACT SAME INSTANT her hand starts to rise - perfectly synchronized with her gesture, never after it.',
+    'There must be NO delay whatsoever between her hand movement and the objects lifting off.',
+    'The launch begins in the FIRST FRAMES of the video and completes within the first few frames.',
+    'By the time her hand is only halfway up, ALL objects are ALREADY suspended at their final floating height.',
+    'Do NOT create a slow levitation. Do NOT let the objects lag behind her gesture.',
+    'Motion looks like: original position -> instantaneous upward launch -> immediately locked in mid-air.',
+    'The rise is so fast it reads as a snap, not as a movement.',
+    '',
+    'FLOATING HEIGHTS (staggered, not one flat layer):',
+    'Small light objects float highest. Medium objects float at a middle height. Large heavy objects float lowest, just above the {{S}}.',
+    'Each object keeps roughly its original horizontal position - they rise straight up, they do not swap places or cluster together.',
+    'Objects must not collide, overlap or intersect each other.',
+    '',
+    'CABLES:',
+    'Any visible cables must NOT float and must NOT stretch upward with the objects.',
+    'As each object lifts off, its cable detaches cleanly and stays lying on the {{S}}.',
+    'Do not stretch, extend, rubber-band, distort or duplicate any cable. Do not delete them.',
+    '',
+    'THE {{S}} MUST BE EMPTY:',
+    'Once the objects have lifted off, the {{S}} is completely empty and clean, apart from the cables left behind.',
+    'Show the plain bare {{S}} with nothing on it.',
+    'No ghosting, no duplicated objects, no smeared or leftover imprints.',
+    '',
+    'AFTER THE LAUNCH, FOR THE REST OF THE CLIP:',
+    'Keep the objects locked at the same height and spatial positions.',
+    'Do not let them continue rising. Do not let them fall back down.',
+    'Do not let them drift sideways. Do not move them toward or away from the camera.',
+    'The floating objects stay BEHIND the girl and must never overlap, cover or pass in front of her face or body.',
+    'Add only a very subtle floating wobble and a very slow gentle rotation.',
+    '',
+    'FINAL RULE:',
+    'The girl, her chair and the entire original video must remain intact and recognizable.',
+    'ONLY the listed objects may be animated.',
+    'Do not alter the girl under any circumstances.',
+    'Do not alter the original audio under any circumstances.',
+    'The objects and her hand move as ONE single simultaneous action.'
+  ].join('\n');
 
-btn.addEventListener('click', async () => {
-  const text = plain();
-  try{
-    await navigator.clipboard.writeText(text);
-  }catch(e){
-    const ta = document.createElement('textarea');
+  var surfaceEl = document.getElementById('surface');
+  var objectsEl = document.getElementById('objects');
+  var view = document.getElementById('promptView');
+  var btn = document.getElementById('copyBtn');
+
+  function esc(s){ return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+  function values(){
+    var s = surfaceEl.value.trim(), o = objectsEl.value.trim();
+    return { S: s || '[SURFACE]', O: o || '[OBJECTS]' };
+  }
+  function plain(){
+    var v = values();
+    return TEMPLATE.split('{{S}}').join(v.S).split('{{O}}').join(v.O);
+  }
+  function render(){
+    var v = values();
+    // Block headings first (on the template), then one pass for both fields, so typed text is never re-scanned
+    view.innerHTML = esc(TEMPLATE)
+      .replace(/^([A-Z][A-Z0-9 ,()\-\/%{}]{6,}:)$/gm, '<span class="tc2">$1</span>')
+      .replace(/\{\{([SO])\}\}/g, function(_, k){ return '<span class="tc">' + esc(v[k]) + '</span>'; });
+  }
+  surfaceEl.addEventListener('input', render);
+  objectsEl.addEventListener('input', render);
+  render();
+
+  function fallback(text, done){
+    var ta = document.createElement('textarea');
     ta.value = text;
     ta.setAttribute('readonly', '');
-    ta.style.cssText = 'position:fixed;left:-9999px;top:0';
+    ta.style.cssText = 'position:absolute;left:-9999px;top:0';
     document.body.appendChild(ta);
-    ta.select();
-    ta.setSelectionRange(0, ta.value.length);
-    try{ document.execCommand('copy'); }catch(_){}
+    ta.select(); ta.setSelectionRange(0, ta.value.length);
+    try { document.execCommand('copy'); done(); } catch (e) {}
     document.body.removeChild(ta);
   }
-  btn.textContent = 'Скопійовано ✓';
-  btn.classList.add('done');
-  clearTimeout(btn._t);
-  btn._t = setTimeout(() => {
-    btn.textContent = 'Копіювати промпт';
-    btn.classList.remove('done');
-  }, 2000);
-});
+  function copyText(text){
+    var done = function(){
+      btn.textContent = 'Скопійовано ✓';
+      clearTimeout(btn._t);
+      btn._t = setTimeout(function(){ btn.textContent = 'Копіювати промпт'; }, 1800);
+    };
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(done, function(){ fallback(text, done); });
+    } else { fallback(text, done); }
+  }
+  btn.addEventListener('click', function(){ copyText(plain()); });
+})();
 </script>
 </body>
 </html>

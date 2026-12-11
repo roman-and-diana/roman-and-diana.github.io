@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Happy Birthday з люка G-Class: промпт для Seedance 2.0 | Diana Tsiolkovska</title>
+<title>Happy Birthday з люка G-Class: промпт для Seedance 2.0</title>
 <meta name="description" content="Готовий промпт англійською для Seedance 2.0: 15-секундне привітання з люка Mercedes G-Class. Змінюєш лише себе, свій образ і того, хто за кермом.">
 <link rel="canonical" href="https://diana-creator.site/guides/gclass-birthday/">
-<meta name="theme-color" content="#03000a">
+<meta name="theme-color" content="#ffffff">
 
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://diana-creator.site/guides/gclass-birthday/">
@@ -15,6 +15,8 @@
 <meta property="og:image" content="https://diana-creator.site/assets/me.png">
 <meta property="og:locale" content="uk_UA">
 <meta property="og:site_name" content="Diana Tsiolkovska">
+<meta property="article:published_time" content="2026-11-18">
+<meta property="article:modified_time" content="2026-12-11">
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Happy Birthday з люка G-Class">
@@ -27,10 +29,25 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;500;700;900&family=Manrope:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-
-<!-- Relative path so the page also renders when opened straight from disk -->
-<link rel="stylesheet" href="../../src/css/guide.css">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;family=Onest:wght@400;500;600&amp;family=Prata&amp;family=Source+Serif+4:opsz,wght@18,400;18,600&amp;display=swap" rel="stylesheet">
+<!-- Relative paths so the page also renders when opened straight from disk -->
+<link rel="stylesheet" href="../../src/css/site.css">
+<link rel="stylesheet" href="../../src/css/guide-b.css">
+<style>
+/* Page-scoped: type cover (the guide has no photo yet), fields with a hint, [placeholders] inside the prompt */
+.pg-gclass .feature--type { min-height: 520px; }
+.pg-gclass .feature--type .pic { background: var(--lilac); display: flex; align-items: flex-end; padding: 40px clamp(16px, 4vw, 64px); }
+.pg-gclass .feature--type .pic b { font: 400 clamp(56px, 8vw, 120px)/.95 Prata, Georgia, serif; color: var(--acc); letter-spacing: -.02em; }
+.pg-gclass .field { display: grid; gap: 8px; justify-items: start; }
+.pg-gclass .field .sub { font-size: 15px; }
+.pg-gclass .slot { background: var(--mark); color: var(--ink); font-weight: 500; }
+.pg-gclass .fixes i { color: var(--ink); }
+@media (max-width: 760px) {
+  .pg-gclass .feature--type .pic { aspect-ratio: auto; padding: 20px var(--side); }
+  .pg-gclass .feature--type .pic b { font-size: 44px; }
+  .pg-gclass .seg button { flex: 1 1 auto; padding: 0 14px; }
+}
+</style>
 
 <script type="application/ld+json">
 {
@@ -41,6 +58,8 @@
   "url": "https://diana-creator.site/guides/gclass-birthday/",
   "inLanguage": "uk",
   "image": "https://diana-creator.site/assets/me.png",
+  "datePublished": "2026-11-18",
+  "dateModified": "2026-12-11",
   "author": {
     "@type": "Person",
     "name": "Diana Tsiolkovska",
@@ -59,256 +78,176 @@
   }
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "Скільки фото потрібно?", "acceptedAnswer": { "@type": "Answer", "text": "Мінімум два: твоє обличчя анфас і обличчя чоловіка за кермом. Можна додати ще одне-два фото себе і фото образу, промпт під них підлаштується." } },
+    { "@type": "Question", "name": "У якому порядку завантажувати фото?", "acceptedAnswer": { "@type": "Answer", "text": "Строго як у списку на сторінці: першим твоє обличчя анфас, далі інші фото тебе, потім образ, останнім чоловік за кермом. Номер фото в Seedance — це номер @image у промпті." } },
+    { "@type": "Question", "name": "Якою мовою писати в дужках?", "acceptedAnswer": { "@type": "Answer", "text": "Англійською, можна через перекладач. Самі дужки прибери." } },
+    { "@type": "Question", "name": "Яке фото обличчя не підійде?", "acceptedAnswer": { "@type": "Answer", "text": "Повний зріст, де обличчя дрібне; фото знизу або з нахилом голови; окуляри, маски чи інтерфейс на фото. І без чужих облич, інакше модель змішає риси." } },
+    { "@type": "Question", "name": "Яке відео вийде?", "acceptedAnswer": { "@type": "Answer", "text": "15 секунд, вертикальне 9:16, 720p або 1080p, зі звуком." } }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Головна", "item": "https://diana-creator.site/" },
+    { "@type": "ListItem", "position": 2, "name": "Гайди", "item": "https://diana-creator.site/guides/" },
+    { "@type": "ListItem", "position": 3, "name": "Happy Birthday з люка G-Class", "item": "https://diana-creator.site/guides/gclass-birthday/" }
+  ]
+}
+</script>
 </head>
-<body>
+<body class="B pg-gclass">
+<a class="skip" href="#main">Перейти до змісту</a>
 
-<div class="global-background">
-  <div class="gradient-orb orb-1"></div>
-  <div class="gradient-orb orb-2"></div>
-  <div class="gradient-orb orb-3"></div>
-  <div class="grid-overlay"></div>
+<div class="wrap">
+<header class="mast mast--guide">
+<nav class="crumbs" aria-label="Шлях до сторінки"><ol><li><a href="../../">Головна</a></li><li><a href="../">Гайди</a></li><li aria-current="page">Happy Birthday з люка G-Class</li></ol></nav>
+<a class="logo" href="../../" aria-label="Diana Tsiolkovska, головна">Diana Tsiolkovska</a>
+</header>
 </div>
 
-<a href="https://ig.me/m/diana.tsiolkovska"
-   target="_blank" rel="noopener noreferrer"
-   class="floating-cta"
-   aria-label="Написати в Instagram Direct">
-  <span>Написати</span>
-  <span aria-hidden="true">✈️</span>
-</a>
+<main id="main">
+<section class="feature feature--type" aria-labelledby="title">
+<div class="pic" aria-hidden="true"><b>G-Class</b></div>
+<div class="txt">
+<h1 id="title"><span class="kick">Привітання з днем народження: промпт для Seedance 2.0</span>Happy Birthday з люка G-Class</h1>
+<p class="lede">Промпт для Seedance 2.0 на 15 секунд. <b>Змінюєш лише себе, свій образ і того, хто за кермом.</b> Усе інше лишається як у мене.</p>
+<ul class="facts-line"><li>1 промпт · EN</li><li>Seedance 2.0</li><li>9:16 · 15 с</li></ul>
+<div class="acts"><a class="btn btn--go" href="#prompt">Перейти до промпту</a><span class="meta"><a href="../../">Діана Ціолковська</a>, <a href="https://www.instagram.com/diana.tsiolkovska/" target="_blank" rel="noopener noreferrer">@diana.tsiolkovska</a> · Оновлено: <time datetime="2026-12">грудень 2026</time></span></div>
+</div>
+</section>
 
-<header class="hero">
-  <div class="ceiling"><div class="ceiling__glow"></div><div class="ceiling__grid"></div></div>
-  <div class="wrap hero__inner">
-    <a class="backlink" href="../"><span aria-hidden="true">←</span> Всі гайди</a>
-    <p class="eyebrow">AI · Відео · Seedance 2.0</p>
-    <h1>Happy Birthday<br>з люка <span class="accent">G-Class</span></h1>
-    <p class="lede">
-      Промпт для Seedance 2.0 на 15 секунд.
-      <strong>Змінюєш лише себе, свій образ і того, хто за кермом.</strong>
-      Усе інше лишається як у мене.
-    </p>
-    <ul class="chips">
-      <li>1 промпт · EN</li>
-      <li>Seedance 2.0</li>
-      <li>9:16 · 15 с</li>
-    </ul>
+<div class="wrap">
+<div class="gbody">
+<div>
+<p class="def"><b>«Happy Birthday з люка G-Class»</b> — це один промпт англійською для Seedance 2.0, який із 2–5 фото робить вертикальне відео-привітання: нічне шосе, бордовий G-Class, шампанське й напис Happy Birthday у фіналі.</p>
 
-    <div class="author">
-      <img src="../../assets/me.png" alt="Diana Tsiolkovska" width="52" height="52" loading="lazy">
-      <div>
-        <div class="author__name">@diana.tsiolkovska</div>
-        <div class="author__role">UGC &amp; AI Creator · твій гайд від Діани</div>
-      </div>
-    </div>
-  </div>
-</header>
+<h2 id="how">Як зробити привітання з люка G-Class у Seedance 2.0</h2>
+<p class="sub">Три кроки: фото, заповнений промпт і генерація. Усе інше вже прописано.</p>
+<ol class="gsteps">
+<li class="step"><span class="n" aria-hidden="true">1</span><div><h3>Підбери фото</h3><p>Твоє і того, хто за кермом. Які саме підійдуть, дивись <a href="#photos">нижче</a>.</p></div></li>
+<li class="step"><span class="n" aria-hidden="true">2</span><div><h3>Заповни промпт</h3><p>Заміни все в <a href="#legend">квадратних дужках</a> на свій опис.</p></div></li>
+<li class="step"><span class="n" aria-hidden="true">3</span><div><h3>Завантаж у Seedance 2.0</h3><p class="path">Higgsfield → Create Video → Seedance 2.0</p><p>Фото <b>строго в порядку</b> зі <a href="#order">списку нижче</a>.</p></div></li>
+</ol>
 
-<main class="wrap">
+<h2 id="photos" class="gsec">Які фото завантажити</h2>
+<p class="sub">Мінімум два: твоє обличчя і обличчя чоловіка. Обери, що в тебе є, і промпт підлаштується сам.</p>
 
-  <section>
-    <div class="sect-head">
-      <span class="sect-num">Крок за кроком</span>
-      <h2>Як це працює</h2>
-      <p class="sect-sub">Три кроки: фото, заповнений промпт і генерація. Усе інше вже прописано.</p>
-    </div>
+<article class="pbox" aria-labelledby="order-title">
+<div class="ph"><h3 id="order-title">Порядок завантаження</h3><span>під твої фото</span></div>
+<div class="field"><span id="extra-label">Скільки ще фото себе?</span><p class="sub">Крім головного анфас: усмішка, інший ракурс, довге волосся.</p><div class="seg" role="group" aria-labelledby="extra-label" data-key="extra"><button type="button" data-val="0" aria-pressed="false">0</button><button type="button" data-val="1" aria-pressed="false">1</button><button type="button" data-val="2" aria-pressed="true">2 · раджу</button></div></div>
+<div class="field"><span id="outfit-label">Є фото образу?</span><p class="sub">Сукня чи одяг для відео. Краще без обличчя.</p><div class="seg" role="group" aria-labelledby="outfit-label" data-key="outfit"><button type="button" data-val="1" aria-pressed="true">Так</button><button type="button" data-val="0" aria-pressed="false">Ні, опишу словами</button></div></div>
+<p class="meta">Вантаж саме в такому порядку.</p>
+<ol class="tl" id="order" aria-label="Порядок фото"><li><span class="t">@image1</span><span><b>Твоє обличчя анфас</b> <span class="kick">обовʼязково</span><br>Головне фото, крупно.</span></li><li><span class="t">@image2</span><span><b>Ще одне фото тебе</b><br>Усмішка або інший ракурс.</span></li><li><span class="t">@image3</span><span><b>Ще одне фото тебе</b><br>Збоку або з довгим волоссям.</span></li><li><span class="t">@image4</span><span><b>Твій образ</b><br>Краще без обличчя.</span></li><li><span class="t">@image5</span><span><b>Чоловік за кермом</b> <span class="kick">обовʼязково</span><br>Обличчя добре видно.</span></li></ol>
+</article>
 
-    <div class="steps">
-      <div class="step">
-        <span class="step__n">01</span>
-        <div>
-          <span class="step__t">Підбери фото</span>
-          <p>Твоє і того, хто за кермом.</p>
-        </div>
-      </div>
-      <div class="step">
-        <span class="step__n">02</span>
-        <div>
-          <span class="step__t">Заповни промпт</span>
-          <p>Заміни все в <b>жовтих дужках</b> на свій опис.</p>
-        </div>
-      </div>
-      <div class="step">
-        <span class="step__n">03</span>
-        <div>
-          <span class="step__t">Завантаж у Seedance 2.0</span>
-          <p>Higgsfield → Create Video → Seedance 2.0. Фото <b>строго в порядку</b> зі списку нижче.</p>
-        </div>
-      </div>
-    </div>
+<div class="fixes">
+<div><b>Добре фото обличчя</b><p>Анфас, голова рівно. Крупно, від грудей і вище. Рівне світло, без фільтрів.</p></div>
+<div><b>Не підійде</b><p>Повний зріст, де обличчя дрібне. Фото знизу або з нахилом голови. Окуляри, маски, інтерфейс на фото.</p></div>
+</div>
+<p class="sub"><b>Без чужих облич.</b> Інакше модель змішає риси.</p>
 
-    <ul class="chips">
-      <li>Модель · Seedance 2.0</li>
-      <li>Формат · 9:16</li>
-      <li>Тривалість · 15 с</li>
-      <li>Якість · 720p або 1080p</li>
-      <li>Звук · увімкнений</li>
-    </ul>
-  </section>
+<h2 id="prompt" class="gsec">Промпт Happy Birthday для Seedance 2.0</h2>
+<p class="sub">Скопіюй і заміни все в квадратних дужках.</p>
 
-  <section id="photos">
-    <div class="sect-head">
-      <span class="sect-num">Фото</span>
-      <h2>Які фото завантажити</h2>
-      <p class="sect-sub">Мінімум два: <b>твоє обличчя і обличчя чоловіка</b>. Обери, що в тебе є, і промпт підлаштується сам.</p>
-    </div>
+<article class="pbox" id="main-prompt" aria-labelledby="main-title">
+<div class="ph"><h3 id="main-title">Happy Birthday з люка G-Class</h3><span>Seedance 2.0 · 15 с · 9:16</span></div>
+<p class="sub">Нічне шосе, бордовий G-Class з відкритим люком, кулі-серця на даху, шампанське, один постріл по пляшці та напис Happy Birthday у фіналі.</p>
+<p class="meta" id="state">Під твої фото: <b>5 фото</b> · <a href="#photos">змінити</a></p>
+<div class="pact"><button type="button" class="btn btn--go" data-copy="main">Копіювати промпт</button><span class="meta">не забудь замінити всі дужки</span></div>
+<pre class="prompt" id="p-main">Create a photorealistic cinematic birthday video, vertical 9:16, 15 seconds.
 
-    <div class="base base--flush">
-      <div class="fill">
-        <div class="field">
-          <label>Скільки ще фото себе?</label>
-          <span class="hint">Крім головного анфас: усмішка, інший ракурс, довге волосся.</span>
-          <div class="seg" role="group" aria-label="Додаткові фото себе" data-key="extra">
-            <button type="button" data-val="0" aria-pressed="false">0</button>
-            <button type="button" data-val="1" aria-pressed="false">1</button>
-            <button type="button" class="is-on" data-val="2" aria-pressed="true">2 · раджу</button>
-          </div>
-        </div>
-        <div class="field">
-          <label>Є фото образу?</label>
-          <span class="hint">Сукня чи одяг для відео. Краще без обличчя.</span>
-          <div class="seg" role="group" aria-label="Фото образу" data-key="outfit">
-            <button type="button" class="is-on" data-val="1" aria-pressed="true">Так</button>
-            <button type="button" data-val="0" aria-pressed="false">Ні, опишу словами</button>
-          </div>
-        </div>
-      </div>
+<span class="tc2">REFERENCES:</span> <span class="tc">@image1</span>, <span class="tc">@image2</span> and <span class="tc">@image3</span> = the SAME woman, her exact identity. <span class="tc">@image1</span> is the main frontal face reference, <span class="tc">@image2</span> and <span class="tc">@image3</span> show her from other angles and expressions. Preserve her face, facial proportions, <span class="slot">[КОЛІР ОЧЕЙ]</span> eyes, skin tone and smile exactly. Ignore the clothing and backgrounds in the photos of her face.
 
-      <p class="base__label">Порядок завантаження</p>
-      <p class="note" style="margin:0 0 14px">Вантаж саме в такому порядку.</p>
-      <ol class="refs" id="order"></ol>
-    </div>
+Her look: <span class="slot">[ТВОЄ ВОЛОССЯ]</span>. <span class="slot">[МАКІЯЖ І ДЕТАЛІ]</span>.
 
-    <div class="tips tips--split">
-      <div class="tip">
-        <b>Добре фото обличчя</b>
-        <ul>
-          <li>Анфас, голова рівно</li>
-          <li>Крупно, від грудей і вище</li>
-          <li>Рівне світло, без фільтрів</li>
-        </ul>
-      </div>
-      <div class="tip tip--bad">
-        <b>Не підійде</b>
-        <ul>
-          <li>Повний зріст, обличчя дрібне</li>
-          <li>Знизу або з нахилом голови</li>
-          <li>Окуляри, маски, інтерфейс на фото</li>
-        </ul>
-      </div>
-    </div>
+<span class="tc">@image4</span> = her outfit: <span class="slot">[ТВІЙ ОБРАЗ]</span>. No veil, no other accessories.
 
-    <div class="warn"><b>Без чужих облич.</b> Інакше модель змішає риси.</div>
-  </section>
+<span class="tc">@image5</span> = the male driver's exact identity. Preserve his face, <span class="slot">[ЙОГО ВОЛОССЯ І БОРОДА]</span>. He wears <span class="slot">[ЙОГО ОДЯГ]</span>. Ignore the background in his photo. Never blend or swap identities between the woman and the man. Ignore screenshot interfaces.
 
-  <section id="prompt">
-    <div class="sect-head">
-      <span class="sect-num">Промпт / EN</span>
-      <h2>Промпт</h2>
-      <p class="sect-sub">Скопіюй і заміни все в <b>жовтих дужках</b>.</p>
-    </div>
+<span class="tc2">SCENE:</span> Nighttime highway, wet asphalt reflecting streetlights. Burgundy Mercedes-Benz G-Class with an open sunroof. The woman stands waist-up through the sunroof; the lower part of her outfit stays inside the cabin. The man remains seated behind the wheel, recognizable through the side window, softly illuminated by dashboard light. Red metallic heart balloons are securely tied to the rear roof, ribbons fluttering.
 
-    <div class="cards">
-      <article class="card card--feature">
-        <div class="card__top"><span class="card__n">01</span><h3>Happy Birthday з люка G-Class</h3></div>
-        <code class="cmd">SEEDANCE 2.0 · 15 С · 9:16</code>
-        <p class="card__desc">Нічне шосе, бордовий G-Class з відкритим люком, кулі-серця на даху, шампанське, один постріл по пляшці та напис <b>Happy Birthday</b> у фіналі.</p>
+<span class="tc">0–4s</span>: Side tracking shot from another car traveling alongside. She vigorously shakes ONE green champagne bottle with both hands. Pressure from shaking makes the cork pop, releasing a powerful fountain of champagne and white foam. The glass bottle remains intact. She laughs and joyfully cheers “Woo!” Her hair streams back in the wind and her outfit ripples naturally, while her face stays clearly visible.
 
-        <div class="seg-row" id="state"></div>
+<span class="tc">4–8s</span>: She throws the SAME bottle high above the car. It rotates along one believable arc, trailing droplets. Camera tilts up to keep it visible. AFTER releasing it, she picks up a pistol resting beside the sunroof, raises it toward the airborne bottle and fires ONE shot. Brief muzzle flash and natural recoil. The bottle shatters ONLY at impact into glass fragments and sparkling champagne mist. Brief slow motion, then normal speed. No fireball or duplicate bottle.
 
-        <div class="prompt">
-          <div class="prompt__label"><span class="prompt__text">Повний промпт</span><span class="prompt__tool">Seedance 2.0</span></div>
-          <pre class="design design--long" id="p-main"></pre>
-          <div class="card__foot">
-            <button class="copy" type="button" data-copy="main">Копіювати промпт</button>
-            <span class="hint">не забудь замінити всі жовті дужки</span>
-          </div>
-        </div>
+<span class="tc">8–12s</span>: Camera returns to her. She places the pistol inside the cabin, looks toward the filming camera, smiles and blows ONE kiss: fingertips touch her lips, then her hand extends toward the viewer. The G-Class accelerates FORWARD in its lane, overtaking the filming car. View naturally changes from side to rear three-quarter as it pulls ahead. No reversing or sideways sliding.
 
-        <div class="legend">
-          <h4>Що писати в дужках</h4>
-          <p class="sect-sub">Пиши англійською, можна через перекладач. Самі дужки прибери.</p>
-          <dl>
-            <div class="row">
-              <dt>[КОЛІР ОЧЕЙ]</dt>
-              <dd>Колір очей. <i>bright light blue</i></dd>
-            </div>
-            <div class="row">
-              <dt>[ТВОЄ ВОЛОССЯ]</dt>
-              <dd>Колір, довжина, хвилі, чолка. <i>very long, thick dark chestnut-brown hair with soft loose waves, reaching almost to her lower back, with full wispy curtain bangs falling to her eyebrows</i></dd>
-            </div>
-            <div class="row">
-              <dt>[МАКІЯЖ І ДЕТАЛІ]</dt>
-              <dd>Макіяж, манікюр, прикраси. <i>soft natural glam makeup, defined lashes, glossy nude-pink lips, red manicure, thin delicate gold necklace</i></dd>
-            </div>
-            <div class="row">
-              <dt>[ТВІЙ ОБРАЗ]</dt>
-              <dd>Колір, тканина, фасон, рукави, довжина. <i>floor-length deep olive-green liquid satin evening gown with a strong glossy sheen, asymmetric one-shoulder neckline, a single long puffed sleeve on her right arm, a twisted knot at the front waist, fitted figure-hugging silhouette, high thigh slit</i></dd>
-            </div>
-            <div class="row">
-              <dt>[ЙОГО ВОЛОССЯ І БОРОДА]</dt>
-              <dd>Зачіска, борода. <i>short dark brown hair, full well-groomed dark beard</i></dd>
-            </div>
-            <div class="row">
-              <dt>[ЙОГО ОДЯГ]</dt>
-              <dd>У чому він за кермом. <i>a white short-sleeved polo shirt with a vertical ribbed texture and a soft collar, light sage-grey trousers</i></dd>
-            </div>
-          </dl>
-        </div>
-      </article>
-    </div>
-  </section>
+<span class="tc">12–15s</span>: She bends her knees and smoothly lowers herself fully through the SAME sunroof into the cabin, her hair and outfit following naturally. No teleporting. Rear view of the SUV receding along the wet highway, red taillight reflections and balloons still attached. Thin elegant white cursive text fades in across the upper-middle frame, exactly: “Happy Birthday”. Hold it readable until the end.
 
-  <section>
-    <div class="sect-head">
-      <span class="sect-num">Профіль</span>
-      <h2>Автор промпта</h2>
-    </div>
+Maintain consistent faces, eye color, hair length, outfits, outfit details, realistic anatomy, hands, gravity and object continuity. No extra limbs, face drift, clothing changes, morphing car or disappearing balloons. Sound: wind, road noise, cork pop, champagne spray, joyful cheer, one gunshot and glass breaking. Realistic cinematic night lighting and subtle motion blur.</pre>
+</article>
 
-    <div class="profile">
-      <div class="profile__avatar">
-        <img src="../../assets/me.png" alt="Diana Tsiolkovska" width="100" height="100" loading="lazy">
-      </div>
-      <div class="profile__body">
-        <h3 class="profile__name">Diana | UGC &amp; AI Creator</h3>
-        <p class="profile__handle">@diana.tsiolkovska</p>
-        <ul class="profile__stats">
-          <li><b>569</b><i>дописів</i></li>
-          <li><b>5&nbsp;220</b><i>підписників</i></li>
-          <li><b>663</b><i>підписки</i></li>
-        </ul>
-        <p class="profile__bio">
-          <span>Твій UGC креатор з баченням майбутнього</span>
-          <span>Туторіали по AI | Зйомка | Монтаж</span>
-          <span>Portfolio &amp; Collab ⤵️</span>
-        </p>
-        <a class="profile__link" href="../../">diana-creator.site</a>
-      </div>
-    </div>
+<h2 id="legend" class="gsec">Що писати в дужках</h2>
+<p class="sub">Пиши англійською, можна через перекладач. Самі дужки прибери.</p>
+<div class="fixes">
+<div><b><span class="slot">[КОЛІР ОЧЕЙ]</span></b><p>Колір очей. <i>bright light blue</i></p></div>
+<div><b><span class="slot">[ТВОЄ ВОЛОССЯ]</span></b><p>Колір, довжина, хвилі, чолка. <i>very long, thick dark chestnut-brown hair with soft loose waves, reaching almost to her lower back, with full wispy curtain bangs falling to her eyebrows</i></p></div>
+<div><b><span class="slot">[МАКІЯЖ І ДЕТАЛІ]</span></b><p>Макіяж, манікюр, прикраси. <i>soft natural glam makeup, defined lashes, glossy nude-pink lips, red manicure, thin delicate gold necklace</i></p></div>
+<div><b><span class="slot">[ТВІЙ ОБРАЗ]</span></b><p>Колір, тканина, фасон, рукави, довжина. <i>floor-length deep olive-green liquid satin evening gown with a strong glossy sheen, asymmetric one-shoulder neckline, a single long puffed sleeve on her right arm, a twisted knot at the front waist, fitted figure-hugging silhouette, high thigh slit</i></p></div>
+<div><b><span class="slot">[ЙОГО ВОЛОССЯ І БОРОДА]</span></b><p>Зачіска, борода. <i>short dark brown hair, full well-groomed dark beard</i></p></div>
+<div><b><span class="slot">[ЙОГО ОДЯГ]</span></b><p>У чому він за кермом. <i>a white short-sleeved polo shirt with a vertical ribbed texture and a soft collar, light sage-grey trousers</i></p></div>
+</div>
 
-    <div class="cta-stack">
-      <a class="btn-cta" href="https://www.instagram.com/diana.tsiolkovska/" target="_blank" rel="noopener noreferrer">Підписатись @diana.tsiolkovska</a>
-      <a class="btn-primary" href="https://ig.me/m/diana.tsiolkovska" target="_blank" rel="noopener noreferrer">Написати мені</a>
-      <a class="btn-guides" href="../">Безкоштовні гайди</a>
-    </div>
-  </section>
+<h2 id="faq" class="gsec">Часті питання</h2>
+<details><summary>Скільки фото потрібно?</summary><p>Мінімум два: твоє обличчя анфас і обличчя чоловіка за кермом. Можна додати ще одне-два фото себе і фото образу, промпт під них підлаштується.</p></details>
+<details><summary>У якому порядку завантажувати фото?</summary><p>Строго як у списку на сторінці: першим твоє обличчя анфас, далі інші фото тебе, потім образ, останнім чоловік за кермом. Номер фото в Seedance — це номер @image у промпті.</p></details>
+<details><summary>Якою мовою писати в дужках?</summary><p>Англійською, можна через перекладач. Самі дужки прибери.</p></details>
+<details><summary>Яке фото обличчя не підійде?</summary><p>Повний зріст, де обличчя дрібне; фото знизу або з нахилом голови; окуляри, маски чи інтерфейс на фото. І без чужих облич, інакше модель змішає риси.</p></details>
+<details><summary>Яке відео вийде?</summary><p>15 секунд, вертикальне 9:16, 720p або 1080p, зі звуком.</p></details>
+</div>
 
+<aside class="aside" aria-labelledby="need-title">
+<h2 id="need-title">Що знадобиться</h2>
+<ul>
+<li><b>2–5 фото.</b> Твоє обличчя анфас і обличчя того, хто за кермом.</li>
+<li><b>Seedance 2.0</b> у Higgsfield, Create Video.</li>
+<li><b>Налаштування:</b> 9:16, 15 с, 720p або 1080p, звук увімкнений.</li>
+</ul>
+</aside>
+</div>
+</div>
+
+<section class="related" aria-labelledby="related-title">
+<div class="wrap">
+<h2 id="related-title">Схожі гайди</h2>
+<ul class="rows">
+<li><a class="row" href="../kino-z-konem/"><div class="th"><img src="../kino-z-konem/images/card-320.webp" width="320" height="574" alt="Дівчина з білою парасолькою в кріслі на піску" loading="lazy" decoding="async"></div><div class="ct"><span class="kick">AI-відео</span><h3>Одне фото — кіно з конем</h3><p data-truncates="2 рядки на телефоні, повний опис у гайді">Чорний кінь вбігає за спиною, стає на дибки в сповільненні й збиває камеру.</p><span class="meta">2 промпти · Nano Banana Pro · Seedance 2.0</span></div></a></li>
+<li><a class="row" href="../phone-screen/"><div class="th th--type" aria-hidden="true"><b>Матча з екрана</b></div><div class="ct"><span class="kick">AI-відео</span><h3>Витягни що завгодно з екрана телефона</h3><p data-truncates="2 рядки на телефоні, повний опис у гайді">Кава, матча, піна чи стрази виливаються з екрана або переходять на шкіру.</p><span class="meta">5 промптів · Seedance 2.0</span></div></a></li>
+</ul>
+</div>
+</section>
+
+<section class="band authorband" aria-label="Автор гайду">
+<div class="wrap">
+<div class="sig">
+<img src="../../assets/me-480.webp" width="480" height="640" alt="Діана Ціолковська" loading="lazy" decoding="async">
+<div><p class="who-line">Промпт від @diana.tsiolkovska</p><p class="sub" style="margin-top:6px">Туторіали з AI, зйомка, монтаж. Більше промптів в Instagram.</p></div>
+<div class="stack"><a class="btn btn--go" href="https://www.instagram.com/diana.tsiolkovska/" target="_blank" rel="noopener noreferrer">Підписатись @diana.tsiolkovska</a><a class="btn btn--line" href="https://ig.me/m/diana.tsiolkovska" target="_blank" rel="noopener noreferrer">Написати в Direct</a></div>
+</div>
+</div>
+</section>
 </main>
 
-<footer>
-  <div class="wrap">
-    <p class="sign">Гайд від <a href="https://www.instagram.com/diana.tsiolkovska/" target="_blank" rel="noopener noreferrer">@diana.tsiolkovska</a></p>
-    <p class="foot-note">Твій UGC креатор з баченням майбутнього · Туторіали по AI · Зйомка · Монтаж</p>
-    <div class="foot-links">
-      <a href="../">Інші гайди</a>
-      <a href="../../">diana-creator.site</a>
-    </div>
-  </div>
+<footer class="wrap">
+<div class="foot">
+<span>© Diana Tsiolkovska</span>
+<a href="../">Інші гайди</a>
+<a href="../../">Знімаю UGC- і AI-відео для брендів</a>
+</div>
 </footer>
 
 <script>
 (function(){
-  // How many photos the viewer has: the prompt and the upload order follow it
+  // How many photos the viewer has: the prompt and the upload order follow it.
+  // The page HTML already carries the default state (2 extra photos, outfit photo); JS only rebuilds it on a switch.
   var state = { extra: 2, outfit: 1 };
 
   function numbers(){
@@ -359,15 +298,15 @@
   // Placeholders, photo references and time codes stand out inside the prompt
   function hl(s){
     return esc(s)
-      .replace(/\[([^\]]+)\]/g, '<span class="ph">[$1]</span>')
-      .replace(/@image(\d+)/g, '<span class="tok tok--ref">@image$1</span>')
+      .replace(/\[([^\]]+)\]/g, '<span class="slot">[$1]</span>')
+      .replace(/@image(\d+)/g, '<span class="tc">@image$1</span>')
       .replace(/(^|\n)(\d+–\d+s)/g, '$1<span class="tc">$2</span>')
       .replace(/(^|\n)(REFERENCES:|SCENE:)/g, '$1<span class="tc2">$2</span>');
   }
 
   function item(n, what, why, must){
-    return '<li><code>@image' + n + '</code><span><b>' + what + '</b>' +
-      (must ? ' <span class="must">обов\'язково</span>' : '') +
+    return '<li><span class="t">@image' + n + '</span><span><b>' + what + '</b>' +
+      (must ? ' <span class="kick">обовʼязково</span>' : '') +
       '<br>' + why + '</span></li>';
   }
 
@@ -384,53 +323,45 @@
     document.getElementById('p-main').innerHTML = hl(buildPrompt());
     var o = buildOrder();
     document.getElementById('order').innerHTML = o.html;
-    document.getElementById('state').innerHTML =
-      '<span>Під твої фото: <b>' + o.total + ' фото</b></span> <a href="#photos">змінити</a>';
+    document.getElementById('state').innerHTML = 'Під твої фото: <b>' + o.total + ' фото</b> · <a href="#photos">змінити</a>';
   }
 
-  document.querySelectorAll('.seg').forEach(function(seg){
-    seg.querySelectorAll('button').forEach(function(btn){
-      btn.addEventListener('click', function(){
-        state[seg.dataset.key] = parseInt(btn.dataset.val, 10);
-        seg.querySelectorAll('button').forEach(function(b){
-          var on = b === btn;
-          b.classList.toggle('is-on', on);
-          b.setAttribute('aria-pressed', on);
-        });
-        render();
-      });
+  var segs = document.querySelectorAll('.seg');
+  for (var s = 0; s < segs.length; s++) (function(seg){
+    var btns = seg.querySelectorAll('button');
+    for (var i = 0; i < btns.length; i++) btns[i].addEventListener('click', function(){
+      var b = this;
+      state[seg.getAttribute('data-key')] = parseInt(b.getAttribute('data-val'), 10);
+      for (var j = 0; j < btns.length; j++) btns[j].setAttribute('aria-pressed', btns[j] === b ? 'true' : 'false');
+      render();
     });
-  });
+  })(segs[s]);
 
   render();
 
   function fallback(text, done){
     var ta = document.createElement('textarea');
     ta.value = text;
-    ta.setAttribute('readonly','');
+    ta.setAttribute('readonly', '');
     ta.style.cssText = 'position:absolute;left:-9999px;top:0';
     document.body.appendChild(ta);
     ta.select(); ta.setSelectionRange(0, ta.value.length);
-    try{ document.execCommand('copy'); done(); }catch(e){}
+    try { document.execCommand('copy'); done(); } catch (e) {}
     document.body.removeChild(ta);
   }
-
   function copyText(text, btn){
     var done = function(){
-      btn.dataset.label = btn.dataset.label || btn.textContent;
+      btn.setAttribute('data-label', btn.getAttribute('data-label') || btn.textContent);
       btn.textContent = 'Скопійовано ✓';
-      btn.classList.add('done');
       clearTimeout(btn._t);
-      btn._t = setTimeout(function(){ btn.textContent = btn.dataset.label; btn.classList.remove('done'); }, 1800);
+      btn._t = setTimeout(function(){ btn.textContent = btn.getAttribute('data-label'); }, 1800);
     };
     if (navigator.clipboard && window.isSecureContext) {
       navigator.clipboard.writeText(text).then(done, function(){ fallback(text, done); });
     } else { fallback(text, done); }
   }
-
-  document.querySelectorAll('[data-copy]').forEach(function(btn){
-    btn.addEventListener('click', function(){ copyText(buildPrompt(), btn); });
-  });
+  var copies = document.querySelectorAll('[data-copy]');
+  for (var c = 0; c < copies.length; c++) copies[c].addEventListener('click', function(){ copyText(buildPrompt(), this); });
 })();
 </script>
 </body>

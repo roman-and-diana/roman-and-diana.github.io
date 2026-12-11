@@ -7,3 +7,8 @@
 
 # Logs
 *.log
+
+# Claude local tools
+.claude/tools/node_modules/
+.claude/tools/shots/
+.claude/settings.local.json

@@ -1,0 +1,9 @@
+{
+  "name": "diana-site-tools",
+  "private": true,
+  "description": "Local checks for the static site (not deployed: Jekyll skips dot-folders). Install: npm ci in .claude/tools",
+  "type": "module",
+  "devDependencies": {
+    "playwright": "1.65.1"
+  }
+}

@@ -1,596 +1,259 @@
 <!DOCTYPE html>
 <html lang="uk">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <meta name="theme-color" content="#03000a">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
 
-    <!-- Google Analytics 4 (Measurement ID G-055CLTDZQ2) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-055CLTDZQ2"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'G-055CLTDZQ2');
-    </script>
-
-    <title>Безкоштовні AI-гайди | Diana Tsiolkovska</title>
-    <meta name="description"
-          content="Безкоштовні гайди по AI від Diana Tsiolkovska: готові промпти для генерації та редагування фото. Копіюй і використовуй.">
-    <link rel="canonical" href="https://diana-creator.site/guides/">
-
-    <!-- Open Graph / Facebook -->
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://diana-creator.site/guides/">
-    <meta property="og:title" content="Безкоштовні AI-гайди | Diana Tsiolkovska">
-    <meta property="og:description" content="Готові промпти для генерації та редагування фото. Копіюй в один клік і використовуй.">
-    <meta property="og:image" content="https://diana-creator.site/assets/me.png">
-    <meta property="og:locale" content="uk_UA">
-
-    <!-- Twitter -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Безкоштовні AI-гайди | Diana Tsiolkovska">
-    <meta name="twitter:description" content="Готові промпти для генерації та редагування фото. Копіюй в один клік і використовуй.">
-    <meta name="twitter:image" content="https://diana-creator.site/assets/me.png">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;600&family=Unbounded:wght@300;600;900&display=swap"
-          rel="stylesheet">
-
-    <!-- Relative paths so the page also renders when opened straight from disk -->
-    <link rel="stylesheet" href="../src/css/main.css">
-
-    <link rel="icon" href="../assets/favicon.ico" type="image/x-icon">
-    <link rel="icon" href="../assets/me.png" type="image/png" sizes="32x32">
-    <link rel="apple-touch-icon" href="../assets/me.png">
-
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "CollectionPage",
-      "name": "Безкоштовні AI-гайди",
-      "description": "Гайди з готовими промптами для генерації та редагування фото.",
-      "url": "https://diana-creator.site/guides/",
-      "author": {
-        "@type": "Person",
-        "name": "Diana Tsiolkovska",
-        "jobTitle": "UGC & AI Creator",
-        "url": "https://diana-creator.site/"
-      },
-      "hasPart": [
-        {
-          "@type": "Article",
-          "headline": "Зміни стелю однією командою",
-          "description": "16 готових промптів для редагування фото інтер'єру: змінюється тільки стеля.",
-          "url": "https://diana-creator.site/guides/ceiling/"
-        },
-        {
-          "@type": "Article",
-          "headline": "Промпт для AI-відео: жінка провалюється крізь стелю",
-          "description": "Готовий промпт англійською для генерації відео: один безперервний кадр, статична камера, справжня гравітація.",
-          "url": "https://diana-creator.site/guides/ceiling-fall/"
-        },
-        {
-          "@type": "Article",
-          "headline": "Промпт для AI-відео: предмети злітають у повітря",
-          "description": "Готовий промпт англійською для Seedance 2.0: піднімаєш руку — і всі предмети зі столу злітають у повітря, а твоє відео лишається незмінним.",
-          "url": "https://diana-creator.site/guides/floating-objects/"
-        },
-        {
-          "@type": "Article",
-          "headline": "Промпти для AI-відео: витягни що завгодно з екрана телефона",
-          "description": "5 готових промптів англійською для Seedance 2.0: те, що на екрані телефона, виливається, вибухає або переходить на шкіру.",
-          "url": "https://diana-creator.site/guides/phone-screen/"
-        },
-        {
-          "@type": "Article",
-          "headline": "Опинись будь-де, не виходячи з дому: AI-відео в Higgsfield Genjutsu",
-          "description": "Покроковий гайд і 12 готових промптів англійською для Nano Banana та Higgsfield Genjutsu: одне відео вдома — і ти на подіумі, у Монако чи над Каппадокією.",
-          "url": "https://diana-creator.site/guides/genjutsu/"
-        },
-        {
-          "@type": "Article",
-          "headline": "Зміни все навколо, крім себе: AI-відео в Higgsfield Genjutsu",
-          "description": "4 сцени і 7 готових промптів англійською для Nano Banana Pro та Higgsfield Genjutsu: сейф з кольє, паркінг з Brabus, охоронець і новий образ.",
-          "url": "https://diana-creator.site/guides/perlyna/"
-        },
-        {
-          "@type": "Article",
-          "headline": "Встав себе в будь-яке відео: промпт для Higgsfield Genjutsu",
-          "description": "Один готовий промпт англійською для Higgsfield Genjutsu і 10 відео для повторення: ти в головній ролі за хвилину.",
-          "url": "https://diana-creator.site/guides/insert-yourself/"
-        },
-        {
-          "@type": "Article",
-          "headline": "Одне фото — 20 ракурсів: промпти для Nano Banana Pro і ChatGPT",
-          "description": "20 готових промптів англійською, щоб перезняти одне своє фото з іншого ракурсу: з дрона, із землі, крупним планом чи в русі.",
-          "url": "https://diana-creator.site/guides/rakursy/"
-        },
-        {
-          "@type": "Article",
-          "headline": "Одне фото — кіно з конем: промпти для Nano Banana Pro і Seedance 2.0",
-          "description": "Стартовий кадр у Nano Banana Pro і 15-секундне кінематографічне відео з конем у Seedance 2.0: два готові промпти англійською.",
-          "url": "https://diana-creator.site/guides/kino-z-konem/"
-        },
-        {
-          "@type": "Article",
-          "headline": "Машина мрії через AI: промпти для Nano Banana, Gemini Omni і Higgsfield Genjutsu",
-          "description": "6 кроків і 22 готові промпти англійською: рожевий кузов, біла шкіра, косметика в перемикачах і гардероб у багажнику.",
-          "url": "https://diana-creator.site/guides/mashyna-mrii/"
-        },
-        {
-          "@type": "Article",
-          "headline": "Happy Birthday з люка G-Class: промпт для Seedance 2.0",
-          "description": "Готовий промпт англійською для Seedance 2.0: 15-секундне привітання з люка Mercedes G-Class, у якому змінюються лише обличчя, образ і водій.",
-          "url": "https://diana-creator.site/guides/gclass-birthday/"
-        },
-        {
-          "@type": "Article",
-          "headline": "Автоворонка в Instagram: слово в коментарях — гайд у директ",
-          "description": "Вісім кроків у HooksBy зі скрінами: людина пише слово під рілсом і сама отримує гайд у директ, за бажання — лише після підписки.",
-          "url": "https://diana-creator.site/guides/avtovoronka/"
-        }
-      ]
-    }
-    </script>
-</head>
-<body>
-
-<div class="global-background">
-    <div class="gradient-orb orb-1"></div>
-    <div class="gradient-orb orb-2"></div>
-    <div class="gradient-orb orb-3"></div>
-    <div class="grid-overlay"></div>
-</div>
-
-<a href="https://ig.me/m/diana.tsiolkovska"
-   target="_blank"
-   rel="noopener noreferrer"
-   class="floating-cta"
-   aria-label="Написати в Instagram Direct">
-    <span>Написати</span>
-    <span aria-hidden="true">✈️</span>
-</a>
-
-<header class="guides-hero">
-    <div class="container">
-        <a href="../" class="crumb">
-            <span class="arrow-icon" aria-hidden="true">←</span> На головну
-        </a>
-        <p class="subtitle">Безкоштовно</p>
-        <h1>AI-ГАЙДИ</h1>
-        <p class="hero-desc">
-            Промпти, якими я користуюсь у роботі. <strong>Копіюєш — вставляєш — маєш результат.</strong>
-        </p>
-    </div>
-</header>
-
-<main>
-    <section class="section guides-section">
-        <div class="container">
-            <div class="guides-grid">
-
-                <a class="guide-card" href="ceiling/">
-                    <div class="guide-icon-bg" aria-hidden="true">
-                        <svg viewBox="0 0 24 24"><path d="M12,3L2,12H5V20H19V12H22L12,3M12,8.75A2.25,2.25 0 0,1 14.25,11A2.25,2.25 0 0,1 12,13.25A2.25,2.25 0 0,1 9.75,11A2.25,2.25 0 0,1 12,8.75Z" /></svg>
-                    </div>
-                    <div class="guide-tags">
-                        <span class="guide-tag">AI</span>
-                        <span class="guide-tag">Інтер'єр</span>
-                    </div>
-                    <h2 class="guide-title">Зміни стелю однією командою</h2>
-                    <p class="guide-desc">
-                        Готові промпти для фото інтер'єру: кімната лишається та ж, змінюється тільки стеля.
-                        Від кесонів і дерев'яних рейок — до космосу.
-                    </p>
-                    <div class="guide-meta">
-                        <span>
-                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19,3H5C3.89,3 3,3.89 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V5C21,3.89 20.1,3 19,3M19,19H5V5H19V19M17,17H7V15H17V17M17,13H7V11H17V13M17,9H7V7H17V9Z" /></svg>
-                            16 промптів
-                        </span>
-                        <span>
-                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12,2A2,2 0 0,1 14,4C14,4.74 13.6,5.39 13,5.73V7H14A7,7 0 0,1 21,14H22A1,1 0 0,1 23,15V18A1,1 0 0,1 22,19H21V20A2,2 0 0,1 19,22H5A2,2 0 0,1 3,20V19H2A1,1 0 0,1 1,18V15A1,1 0 0,1 2,14H3A7,7 0 0,1 10,7H11V5.73C10.4,5.39 10,4.74 10,4A2,2 0 0,1 12,2M7.5,13A2.5,2.5 0 0,0 5,15.5A2.5,2.5 0 0,0 7.5,18A2.5,2.5 0 0,0 10,15.5A2.5,2.5 0 0,0 7.5,13M16.5,13A2.5,2.5 0 0,0 14,15.5A2.5,2.5 0 0,0 16.5,18A2.5,2.5 0 0,0 19,15.5A2.5,2.5 0 0,0 16.5,13Z" /></svg>
-                            Gemini · ChatGPT · Grok
-                        </span>
-                        <span>
-                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19,21H8V7H19M19,5H8A2,2 0 0,0 6,7V21A2,2 0 0,0 8,23H19A2,2 0 0,0 21,21V7A2,2 0 0,0 19,5M16,1H4A2,2 0 0,0 2,3V17H4V3H16V1Z" /></svg>
-                            Копіювання в клік
-                        </span>
-                    </div>
-                    <span class="guide-btn">
-                        Відкрити гайд <span class="arrow-icon" aria-hidden="true">→</span>
-                    </span>
-                </a>
-
-                <a class="guide-card" href="ceiling-fall/">
-                    <div class="guide-icon-bg" aria-hidden="true">
-                        <svg viewBox="0 0 24 24"><path d="M17,10.5V7A1,1 0 0,0 16,6H4A1,1 0 0,0 3,7V17A1,1 0 0,0 4,18H16A1,1 0 0,0 17,17V13.5L21,17.5V6.5L17,10.5Z" /></svg>
-                    </div>
-                    <div class="guide-tags">
-                        <span class="guide-tag">AI-відео</span>
-                        <span class="guide-tag">Промпт</span>
-                    </div>
-                    <h2 class="guide-title">Жінка провалюється крізь стелю</h2>
-                    <p class="guide-desc">
-                        Готовий промпт для AI-відео: один безперервний кадр, статична камера,
-                        справжня гравітація — і стеля, що лишається розбитою до кінця сцени.
-                    </p>
-                    <div class="guide-meta">
-                        <span>
-                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19,3H5C3.89,3 3,3.89 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V5C21,3.89 20.1,3 19,3M19,19H5V5H19V19M17,17H7V15H17V17M17,13H7V11H17V13M17,9H7V7H17V9Z" /></svg>
-                            1 промпт · EN
-                        </span>
-                        <span>
-                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12,2A2,2 0 0,1 14,4C14,4.74 13.6,5.39 13,5.73V7H14A7,7 0 0,1 21,14H22A1,1 0 0,1 23,15V18A1,1 0 0,1 22,19H21V20A2,2 0 0,1 19,22H5A2,2 0 0,1 3,20V19H2A1,1 0 0,1 1,18V15A1,1 0 0,1 2,14H3A7,7 0 0,1 10,7H11V5.73C10.4,5.39 10,4.74 10,4A2,2 0 0,1 12,2M7.5,13A2.5,2.5 0 0,0 5,15.5A2.5,2.5 0 0,0 7.5,18A2.5,2.5 0 0,0 10,15.5A2.5,2.5 0 0,0 7.5,13M16.5,13A2.5,2.5 0 0,0 14,15.5A2.5,2.5 0 0,0 16.5,18A2.5,2.5 0 0,0 19,15.5A2.5,2.5 0 0,0 16.5,13Z" /></svg>
-                            Veo · Sora · Kling
-                        </span>
-                        <span>
-                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19,21H8V7H19M19,5H8A2,2 0 0,0 6,7V21A2,2 0 0,0 8,23H19A2,2 0 0,0 21,21V7A2,2 0 0,0 19,5M16,1H4A2,2 0 0,0 2,3V17H4V3H16V1Z" /></svg>
-                            Копіювання в клік
-                        </span>
-                    </div>
-                    <span class="guide-btn">
-                        Відкрити промпт <span class="arrow-icon" aria-hidden="true">→</span>
-                    </span>
-                </a>
-
-                <a class="guide-card" href="floating-objects/">
-                    <div class="guide-icon-bg" aria-hidden="true">
-                        <svg viewBox="0 0 24 24"><path d="M13,20H11V8L5.5,13.5L4.08,12.08L12,4.16L19.92,12.08L18.5,13.5L13,8V20Z" /></svg>
-                    </div>
-                    <div class="guide-tags">
-                        <span class="guide-tag">AI-відео</span>
-                        <span class="guide-tag">Промпт</span>
-                    </div>
-                    <h2 class="guide-title">Предмети злітають у повітря</h2>
-                    <p class="guide-desc">
-                        Промпт, що редагує твоє власне відео: піднімаєш руку — і все зі столу зависає в повітрі.
-                        Твоє обличчя, твій звук і кімната лишаються незмінними.
-                    </p>
-                    <div class="guide-meta">
-                        <span>
-                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19,3H5C3.89,3 3,3.89 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V5C21,3.89 20.1,3 19,3M19,19H5V5H19V19M17,17H7V15H17V17M17,13H7V11H17V13M17,9H7V7H17V9Z" /></svg>
-                            1 промпт · EN
-                        </span>
-                        <span>
-                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12,2A2,2 0 0,1 14,4C14,4.74 13.6,5.39 13,5.73V7H14A7,7 0 0,1 21,14H22A1,1 0 0,1 23,15V18A1,1 0 0,1 22,19H21V20A2,2 0 0,1 19,22H5A2,2 0 0,1 3,20V19H2A1,1 0 0,1 1,18V15A1,1 0 0,1 2,14H3A7,7 0 0,1 10,7H11V5.73C10.4,5.39 10,4.74 10,4A2,2 0 0,1 12,2M7.5,13A2.5,2.5 0 0,0 5,15.5A2.5,2.5 0 0,0 7.5,18A2.5,2.5 0 0,0 10,15.5A2.5,2.5 0 0,0 7.5,13M16.5,13A2.5,2.5 0 0,0 14,15.5A2.5,2.5 0 0,0 16.5,18A2.5,2.5 0 0,0 19,15.5A2.5,2.5 0 0,0 16.5,13Z" /></svg>
-                            Seedance 2.0
-                        </span>
-                        <span>
-                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19,21H8V7H19M19,5H8A2,2 0 0,0 6,7V21A2,2 0 0,0 8,23H19A2,2 0 0,0 21,21V7A2,2 0 0,0 19,5M16,1H4A2,2 0 0,0 2,3V17H4V3H16V1Z" /></svg>
-                            Підставляє твої предмети
-                        </span>
-                    </div>
-                    <span class="guide-btn">
-                        Відкрити промпт <span class="arrow-icon" aria-hidden="true">→</span>
-                    </span>
-                </a>
-
-                <a class="guide-card" href="phone-screen/">
-                    <div class="guide-icon-bg" aria-hidden="true">
-                        <svg viewBox="0 0 24 24"><path d="M17,19H7V5H17M17,1H7C5.89,1 5,1.89 5,3V21A2,2 0 0,0 7,23H17A2,2 0 0,0 19,21V3C19,1.89 18.1,1 17,1Z" /></svg>
-                    </div>
-                    <div class="guide-tags">
-                        <span class="guide-tag">AI-відео</span>
-                        <span class="guide-tag">5 промптів</span>
-                    </div>
-                    <h2 class="guide-title">Витягни що завгодно з екрана телефона</h2>
-                    <p class="guide-desc">
-                        Те, що на екрані телефона, виливається, вибухає або переходить на шкіру.
-                        Кава, матча, піна, стрази — плюс універсальний промпт під будь-що своє.
-                    </p>
-                    <div class="guide-meta">
-                        <span>
-                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19,3H5C3.89,3 3,3.89 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V5C21,3.89 20.1,3 19,3M19,19H5V5H19V19M17,17H7V15H17V17M17,13H7V11H17V13M17,9H7V7H17V9Z" /></svg>
-                            5 промптів · EN
-                        </span>
-                        <span>
-                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12,2A2,2 0 0,1 14,4C14,4.74 13.6,5.39 13,5.73V7H14A7,7 0 0,1 21,14H22A1,1 0 0,1 23,15V18A1,1 0 0,1 22,19H21V20A2,2 0 0,1 19,22H5A2,2 0 0,1 3,20V19H2A1,1 0 0,1 1,18V15A1,1 0 0,1 2,14H3A7,7 0 0,1 10,7H11V5.73C10.4,5.39 10,4.74 10,4A2,2 0 0,1 12,2M7.5,13A2.5,2.5 0 0,0 5,15.5A2.5,2.5 0 0,0 7.5,18A2.5,2.5 0 0,0 10,15.5A2.5,2.5 0 0,0 7.5,13M16.5,13A2.5,2.5 0 0,0 14,15.5A2.5,2.5 0 0,0 16.5,18A2.5,2.5 0 0,0 19,15.5A2.5,2.5 0 0,0 16.5,13Z" /></svg>
-                            Seedance 2.0
-                        </span>
-                        <span>
-                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19,21H8V7H19M19,5H8A2,2 0 0,0 6,7V21A2,2 0 0,0 8,23H19A2,2 0 0,0 21,21V7A2,2 0 0,0 19,5M16,1H4A2,2 0 0,0 2,3V17H4V3H16V1Z" /></svg>
-                            Копіювання в клік
-                        </span>
-                    </div>
-                    <span class="guide-btn">
-                        Відкрити гайд <span class="arrow-icon" aria-hidden="true">→</span>
-                    </span>
-                </a>
-
-                <a class="guide-card" href="genjutsu/">
-                    <div class="guide-icon-bg" aria-hidden="true">
-                        <svg viewBox="0 0 24 24"><path d="M12,11.5A2.5,2.5 0 0,1 9.5,9A2.5,2.5 0 0,1 12,6.5A2.5,2.5 0 0,1 14.5,9A2.5,2.5 0 0,1 12,11.5M12,2A7,7 0 0,0 5,9C5,14.25 12,22 12,22C12,22 19,14.25 19,9A7,7 0 0,0 12,2Z" /></svg>
-                    </div>
-                    <div class="guide-tags">
-                        <span class="guide-tag">AI-відео</span>
-                        <span class="guide-tag">12 промптів</span>
-                    </div>
-                    <h2 class="guide-title">Опинись будь-де, не виходячи з дому</h2>
-                    <p class="guide-desc">
-                        Одне відео у твоїй квартирі — і ти на подіумі, у Монако чи над Каппадокією.
-                        Шість локацій, фон і відео для кожної, плюс бонус із переодяганням.
-                    </p>
-                    <div class="guide-meta">
-                        <span>
-                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19,3H5C3.89,3 3,3.89 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V5C21,3.89 20.1,3 19,3M19,19H5V5H19V19M17,17H7V15H17V17M17,13H7V11H17V13M17,9H7V7H17V9Z" /></svg>
-                            12 промптів · EN
-                        </span>
-                        <span>
-                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12,2A2,2 0 0,1 14,4C14,4.74 13.6,5.39 13,5.73V7H14A7,7 0 0,1 21,14H22A1,1 0 0,1 23,15V18A1,1 0 0,1 22,19H21V20A2,2 0 0,1 19,22H5A2,2 0 0,1 3,20V19H2A1,1 0 0,1 1,18V15A1,1 0 0,1 2,14H3A7,7 0 0,1 10,7H11V5.73C10.4,5.39 10,4.74 10,4A2,2 0 0,1 12,2M7.5,13A2.5,2.5 0 0,0 5,15.5A2.5,2.5 0 0,0 7.5,18A2.5,2.5 0 0,0 10,15.5A2.5,2.5 0 0,0 7.5,13M16.5,13A2.5,2.5 0 0,0 14,15.5A2.5,2.5 0 0,0 16.5,18A2.5,2.5 0 0,0 19,15.5A2.5,2.5 0 0,0 16.5,13Z" /></svg>
-                            Nano Banana + Genjutsu
-                        </span>
-                        <span>
-                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19,21H8V7H19M19,5H8A2,2 0 0,0 6,7V21A2,2 0 0,0 8,23H19A2,2 0 0,0 21,21V7A2,2 0 0,0 19,5M16,1H4A2,2 0 0,0 2,3V17H4V3H16V1Z" /></svg>
-                            Копіювання в клік
-                        </span>
-                    </div>
-                    <span class="guide-btn">
-                        Відкрити гайд <span class="arrow-icon" aria-hidden="true">→</span>
-                    </span>
-                </a>
-
-                <a class="guide-card" href="perlyna/">
-                    <div class="guide-icon-bg" aria-hidden="true">
-                        <svg viewBox="0 0 24 24"><path d="M16,9H19L14,16M10,9H14L12,17M5,9H8L10,16M15,4H17L19,7H16M11,4H13L14,7H10M7,4H9L8,7H5M6,2L2,8L12,22L22,8L18,2H6Z" /></svg>
-                    </div>
-                    <div class="guide-tags">
-                        <span class="guide-tag">AI-відео</span>
-                        <span class="guide-tag">4 сцени</span>
-                    </div>
-                    <h2 class="guide-title">Зміни все навколо, крім себе</h2>
-                    <p class="guide-desc">
-                        Сейфова кімната з кольє, паркінг з вишневим Brabus, охоронець і сукня з кристалами.
-                        Обличчя, голос і рухи — з твого відео, решту змінює AI.
-                    </p>
-                    <div class="guide-meta">
-                        <span>
-                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19,3H5C3.89,3 3,3.89 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V5C21,3.89 20.1,3 19,3M19,19H5V5H19V19M17,17H7V15H17V17M17,13H7V11H17V13M17,9H7V7H17V9Z" /></svg>
-                            7 промптів · EN
-                        </span>
-                        <span>
-                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12,2A2,2 0 0,1 14,4C14,4.74 13.6,5.39 13,5.73V7H14A7,7 0 0,1 21,14H22A1,1 0 0,1 23,15V18A1,1 0 0,1 22,19H21V20A2,2 0 0,1 19,22H5A2,2 0 0,1 3,20V19H2A1,1 0 0,1 1,18V15A1,1 0 0,1 2,14H3A7,7 0 0,1 10,7H11V5.73C10.4,5.39 10,4.74 10,4A2,2 0 0,1 12,2M7.5,13A2.5,2.5 0 0,0 5,15.5A2.5,2.5 0 0,0 7.5,18A2.5,2.5 0 0,0 10,15.5A2.5,2.5 0 0,0 7.5,13M16.5,13A2.5,2.5 0 0,0 14,15.5A2.5,2.5 0 0,0 16.5,18A2.5,2.5 0 0,0 19,15.5A2.5,2.5 0 0,0 16.5,13Z" /></svg>
-                            Nano Banana Pro + Genjutsu
-                        </span>
-                        <span>
-                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19,21H8V7H19M19,5H8A2,2 0 0,0 6,7V21A2,2 0 0,0 8,23H19A2,2 0 0,0 21,21V7A2,2 0 0,0 19,5M16,1H4A2,2 0 0,0 2,3V17H4V3H16V1Z" /></svg>
-                            Копіювання в клік
-                        </span>
-                    </div>
-                    <span class="guide-btn">
-                        Відкрити гайд <span class="arrow-icon" aria-hidden="true">→</span>
-                    </span>
-                </a>
-
-                <a class="guide-card" href="insert-yourself/">
-                    <div class="guide-icon-bg" aria-hidden="true">
-                        <svg viewBox="0 0 24 24"><path d="M18,4L20,8H17L15,4H13L15,8H12L10,4H8L10,8H7L5,4H4A2,2 0 0,0 2,6V18A2,2 0 0,0 4,20H20A2,2 0 0,0 22,18V4H18Z" /></svg>
-                    </div>
-                    <div class="guide-tags">
-                        <span class="guide-tag">AI-відео</span>
-                        <span class="guide-tag">10 відео</span>
-                    </div>
-                    <h2 class="guide-title">Встав себе в будь&#8209;яке відео</h2>
-                    <p class="guide-desc">
-                        Береш ролик, додаєш своє фото — і за хвилину ти в головній ролі.
-                        Один промпт на все плюс галерея з 10 відео, які можна скачати й повторити.
-                    </p>
-                    <div class="guide-meta">
-                        <span>
-                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19,3H5C3.89,3 3,3.89 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V5C21,3.89 20.1,3 19,3M19,19H5V5H19V19M17,17H7V15H17V17M17,13H7V11H17V13M17,9H7V7H17V9Z" /></svg>
-                            1 промпт · EN
-                        </span>
-                        <span>
-                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12,2A2,2 0 0,1 14,4C14,4.74 13.6,5.39 13,5.73V7H14A7,7 0 0,1 21,14H22A1,1 0 0,1 23,15V18A1,1 0 0,1 22,19H21V20A2,2 0 0,1 19,22H5A2,2 0 0,1 3,20V19H2A1,1 0 0,1 1,18V15A1,1 0 0,1 2,14H3A7,7 0 0,1 10,7H11V5.73C10.4,5.39 10,4.74 10,4A2,2 0 0,1 12,2M7.5,13A2.5,2.5 0 0,0 5,15.5A2.5,2.5 0 0,0 7.5,18A2.5,2.5 0 0,0 10,15.5A2.5,2.5 0 0,0 7.5,13M16.5,13A2.5,2.5 0 0,0 14,15.5A2.5,2.5 0 0,0 16.5,18A2.5,2.5 0 0,0 19,15.5A2.5,2.5 0 0,0 16.5,13Z" /></svg>
-                            Higgsfield Genjutsu
-                        </span>
-                        <span>
-                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5,20H19V18H5M19,9H15V3H9V9H5L12,16L19,9Z" /></svg>
-                            Відео для скачування
-                        </span>
-                    </div>
-                    <span class="guide-btn">
-                        Відкрити гайд <span class="arrow-icon" aria-hidden="true">→</span>
-                    </span>
-                </a>
-
-                <a class="guide-card" href="rakursy/">
-                    <div class="guide-icon-bg" aria-hidden="true">
-                        <svg viewBox="0 0 24 24"><path d="M4,4H7L9,2H15L17,4H20A2,2 0 0,1 22,6V18A2,2 0 0,1 20,20H4A2,2 0 0,1 2,18V6A2,2 0 0,1 4,4M12,7A5,5 0 0,0 7,12A5,5 0 0,0 12,17A5,5 0 0,0 17,12A5,5 0 0,0 12,7M12,9A3,3 0 0,1 15,12A3,3 0 0,1 12,15A3,3 0 0,1 9,12A3,3 0 0,1 12,9Z" /></svg>
-                    </div>
-                    <div class="guide-tags">
-                        <span class="guide-tag">AI-фото</span>
-                        <span class="guide-tag">20 ракурсів</span>
-                    </div>
-                    <h2 class="guide-title">Одне фото — 20 ракурсів</h2>
-                    <p class="guide-desc">
-                        Перезніми своє фото з дрона, із землі, крупним планом чи в русі.
-                        Обличчя, одяг і локація лишаються твоїми — і для кожного ракурсу є приклад.
-                    </p>
-                    <div class="guide-meta">
-                        <span>
-                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19,3H5C3.89,3 3,3.89 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V5C21,3.89 20.1,3 19,3M19,19H5V5H19V19M17,17H7V15H17V17M17,13H7V11H17V13M17,9H7V7H17V9Z" /></svg>
-                            20 промптів · EN
-                        </span>
-                        <span>
-                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12,2A2,2 0 0,1 14,4C14,4.74 13.6,5.39 13,5.73V7H14A7,7 0 0,1 21,14H22A1,1 0 0,1 23,15V18A1,1 0 0,1 22,19H21V20A2,2 0 0,1 19,22H5A2,2 0 0,1 3,20V19H2A1,1 0 0,1 1,18V15A1,1 0 0,1 2,14H3A7,7 0 0,1 10,7H11V5.73C10.4,5.39 10,4.74 10,4A2,2 0 0,1 12,2M7.5,13A2.5,2.5 0 0,0 5,15.5A2.5,2.5 0 0,0 7.5,18A2.5,2.5 0 0,0 10,15.5A2.5,2.5 0 0,0 7.5,13M16.5,13A2.5,2.5 0 0,0 14,15.5A2.5,2.5 0 0,0 16.5,18A2.5,2.5 0 0,0 19,15.5A2.5,2.5 0 0,0 16.5,13Z" /></svg>
-                            Nano Banana Pro · ChatGPT
-                        </span>
-                        <span>
-                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19,21H8V7H19M19,5H8A2,2 0 0,0 6,7V21A2,2 0 0,0 8,23H19A2,2 0 0,0 21,21V7A2,2 0 0,0 19,5M16,1H4A2,2 0 0,0 2,3V17H4V3H16V1Z" /></svg>
-                            Копіювання в клік
-                        </span>
-                    </div>
-                    <span class="guide-btn">
-                        Відкрити гайд <span class="arrow-icon" aria-hidden="true">→</span>
-                    </span>
-                </a>
-
-                <a class="guide-card" href="kino-z-konem/">
-                    <div class="guide-icon-bg" aria-hidden="true">
-                        <svg viewBox="0 0 24 24"><path d="M18,9H16V7H18M18,13H16V11H18M18,17H16V15H18M8,9H6V7H8M8,13H6V11H8M8,17H6V15H8M18,3V5H16V3H8V5H6V3H4V21H6V19H8V21H16V19H18V21H20V3H18Z" /></svg>
-                    </div>
-                    <div class="guide-tags">
-                        <span class="guide-tag">AI-відео</span>
-                        <span class="guide-tag">Slow-mo</span>
-                    </div>
-                    <h2 class="guide-title">Одне фото — кіно з конем</h2>
-                    <p class="guide-desc">
-                        Твоє фото стає 15-секундним рілсом: чорний кінь вбігає за спиною, стає на дибки
-                        у сповільненні й збиває камеру. Стартовий кадр, відео і таймлайн по секундах.
-                    </p>
-                    <div class="guide-meta">
-                        <span>
-                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19,3H5C3.89,3 3,3.89 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V5C21,3.89 20.1,3 19,3M19,19H5V5H19V19M17,17H7V15H17V17M17,13H7V11H17V13M17,9H7V7H17V9Z" /></svg>
-                            2 промпти · EN
-                        </span>
-                        <span>
-                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12,2A2,2 0 0,1 14,4C14,4.74 13.6,5.39 13,5.73V7H14A7,7 0 0,1 21,14H22A1,1 0 0,1 23,15V18A1,1 0 0,1 22,19H21V20A2,2 0 0,1 19,22H5A2,2 0 0,1 3,20V19H2A1,1 0 0,1 1,18V15A1,1 0 0,1 2,14H3A7,7 0 0,1 10,7H11V5.73C10.4,5.39 10,4.74 10,4A2,2 0 0,1 12,2M7.5,13A2.5,2.5 0 0,0 5,15.5A2.5,2.5 0 0,0 7.5,18A2.5,2.5 0 0,0 10,15.5A2.5,2.5 0 0,0 7.5,13M16.5,13A2.5,2.5 0 0,0 14,15.5A2.5,2.5 0 0,0 16.5,18A2.5,2.5 0 0,0 19,15.5A2.5,2.5 0 0,0 16.5,13Z" /></svg>
-                            Nano Banana Pro · Seedance 2.0
-                        </span>
-                        <span>
-                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19,21H8V7H19M19,5H8A2,2 0 0,0 6,7V21A2,2 0 0,0 8,23H19A2,2 0 0,0 21,21V7A2,2 0 0,0 19,5M16,1H4A2,2 0 0,0 2,3V17H4V3H16V1Z" /></svg>
-                            Копіювання в клік
-                        </span>
-                    </div>
-                    <span class="guide-btn">
-                        Відкрити гайд <span class="arrow-icon" aria-hidden="true">→</span>
-                    </span>
-                </a>
-
-                <a class="guide-card" href="mashyna-mrii/">
-                    <div class="guide-icon-bg" aria-hidden="true">
-                        <svg viewBox="0 0 24 24"><path d="M5,11L6.5,6.5H17.5L19,11M17.5,16A1.5,1.5 0 0,1 16,14.5A1.5,1.5 0 0,1 17.5,13A1.5,1.5 0 0,1 19,14.5A1.5,1.5 0 0,1 17.5,16M6.5,16A1.5,1.5 0 0,1 5,14.5A1.5,1.5 0 0,1 6.5,13A1.5,1.5 0 0,1 8,14.5A1.5,1.5 0 0,1 6.5,16M18.92,6C18.72,5.42 18.16,5 17.5,5H6.5C5.84,5 5.28,5.42 5.08,6L3,12V20A1,1 0 0,0 4,21H5A1,1 0 0,0 6,20V19H18V20A1,1 0 0,0 19,21H20A1,1 0 0,0 21,20V12L18.92,6Z" /></svg>
-                    </div>
-                    <div class="guide-tags">
-                        <span class="guide-tag">AI-фото + відео</span>
-                        <span class="guide-tag">6 кроків</span>
-                    </div>
-                    <h2 class="guide-title">Машина мрії через AI</h2>
-                    <p class="guide-desc">
-                        Сіра машина стає рожевою: біла шкіра, туш у перемикачі дворників, помада в перемикачі світла
-                        і гардероб у багажнику. Промпти для фото й відео на кожен крок.
-                    </p>
-                    <div class="guide-meta">
-                        <span>
-                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19,3H5C3.89,3 3,3.89 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V5C21,3.89 20.1,3 19,3M19,19H5V5H19V19M17,17H7V15H17V17M17,13H7V11H17V13M17,9H7V7H17V9Z" /></svg>
-                            22 промпти · EN
-                        </span>
-                        <span>
-                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12,2A2,2 0 0,1 14,4C14,4.74 13.6,5.39 13,5.73V7H14A7,7 0 0,1 21,14H22A1,1 0 0,1 23,15V18A1,1 0 0,1 22,19H21V20A2,2 0 0,1 19,22H5A2,2 0 0,1 3,20V19H2A1,1 0 0,1 1,18V15A1,1 0 0,1 2,14H3A7,7 0 0,1 10,7H11V5.73C10.4,5.39 10,4.74 10,4A2,2 0 0,1 12,2M7.5,13A2.5,2.5 0 0,0 5,15.5A2.5,2.5 0 0,0 7.5,18A2.5,2.5 0 0,0 10,15.5A2.5,2.5 0 0,0 7.5,13M16.5,13A2.5,2.5 0 0,0 14,15.5A2.5,2.5 0 0,0 16.5,18A2.5,2.5 0 0,0 19,15.5A2.5,2.5 0 0,0 16.5,13Z" /></svg>
-                            Nano Banana · Gemini Omni · Genjutsu
-                        </span>
-                        <span>
-                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19,21H8V7H19M19,5H8A2,2 0 0,0 6,7V21A2,2 0 0,0 8,23H19A2,2 0 0,0 21,21V7A2,2 0 0,0 19,5M16,1H4A2,2 0 0,0 2,3V17H4V3H16V1Z" /></svg>
-                            Копіювання в клік
-                        </span>
-                    </div>
-                    <span class="guide-btn">
-                        Відкрити гайд <span class="arrow-icon" aria-hidden="true">→</span>
-                    </span>
-                </a>
-
-                <a class="guide-card" href="gclass-birthday/">
-                    <div class="guide-icon-bg" aria-hidden="true">
-                        <svg viewBox="0 0 24 24"><path d="M5,22V12H3V10H21V12H19V22H5M7,20H17V12H7V20M12,9A3,3 0 0,1 9,6C9,4.5 10.5,2.5 12,1C13.5,2.5 15,4.5 15,6A3,3 0 0,1 12,9M12,7A1,1 0 0,0 13,6C13,5.5 12.6,4.7 12,3.9C11.4,4.7 11,5.5 11,6A1,1 0 0,0 12,7Z" /></svg>
-                    </div>
-                    <div class="guide-tags">
-                        <span class="guide-tag">AI-відео</span>
-                        <span class="guide-tag">Промпт</span>
-                    </div>
-                    <h2 class="guide-title">Happy Birthday з люка G-Class</h2>
-                    <p class="guide-desc">
-                        Нічне шосе, бордовий G-Class з відкритим люком, шампанське і напис Happy Birthday.
-                        Змінюєш лише себе, свій образ і того, хто за кермом.
-                    </p>
-                    <div class="guide-meta">
-                        <span>
-                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19,3H5C3.89,3 3,3.89 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V5C21,3.89 20.1,3 19,3M19,19H5V5H19V19M17,17H7V15H17V17M17,13H7V11H17V13M17,9H7V7H17V9Z" /></svg>
-                            1 промпт · EN
-                        </span>
-                        <span>
-                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12,2A2,2 0 0,1 14,4C14,4.74 13.6,5.39 13,5.73V7H14A7,7 0 0,1 21,14H22A1,1 0 0,1 23,15V18A1,1 0 0,1 22,19H21V20A2,2 0 0,1 19,22H5A2,2 0 0,1 3,20V19H2A1,1 0 0,1 1,18V15A1,1 0 0,1 2,14H3A7,7 0 0,1 10,7H11V5.73C10.4,5.39 10,4.74 10,4A2,2 0 0,1 12,2M7.5,13A2.5,2.5 0 0,0 5,15.5A2.5,2.5 0 0,0 7.5,18A2.5,2.5 0 0,0 10,15.5A2.5,2.5 0 0,0 7.5,13M16.5,13A2.5,2.5 0 0,0 14,15.5A2.5,2.5 0 0,0 16.5,18A2.5,2.5 0 0,0 19,15.5A2.5,2.5 0 0,0 16.5,13Z" /></svg>
-                            Seedance 2.0
-                        </span>
-                        <span>
-                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19,21H8V7H19M19,5H8A2,2 0 0,0 6,7V21A2,2 0 0,0 8,23H19A2,2 0 0,0 21,21V7A2,2 0 0,0 19,5M16,1H4A2,2 0 0,0 2,3V17H4V3H16V1Z" /></svg>
-                            Підлаштовується під твої фото
-                        </span>
-                    </div>
-                    <span class="guide-btn">
-                        Відкрити промпт <span class="arrow-icon" aria-hidden="true">→</span>
-                    </span>
-                </a>
-
-                <a class="guide-card" href="avtovoronka/">
-                    <div class="guide-icon-bg" aria-hidden="true">
-                        <svg viewBox="0 0 24 24"><path d="M3,2H21V4L14,12V20L10,22V12L3,4V2Z" /></svg>
-                    </div>
-                    <div class="guide-tags">
-                        <span class="guide-tag">Instagram</span>
-                        <span class="guide-tag">Автоворонка</span>
-                    </div>
-                    <h2 class="guide-title">Слово в коментарях — гайд у директ</h2>
-                    <p class="guide-desc">
-                        Людина пише слово під рілсом і сама отримує твій гайд у директ.
-                        Вісім кроків у HooksBy зі скрінами: від реєстрації до запуску, гайд можна віддавати лише підписникам.
-                    </p>
-                    <div class="guide-meta">
-                        <span>
-                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19,3H5C3.89,3 3,3.89 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V5C21,3.89 20.1,3 19,3M19,19H5V5H19V19M17,17H7V15H17V17M17,13H7V11H17V13M17,9H7V7H17V9Z" /></svg>
-                            8 кроків · скріни
-                        </span>
-                        <span>
-                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.8,2H16.2C19.4,2 22,4.6 22,7.8V16.2A5.8,5.8 0 0,1 16.2,22H7.8C4.6,22 2,19.4 2,16.2V7.8A5.8,5.8 0 0,1 7.8,2M7.6,4A3.6,3.6 0 0,0 4,7.6V16.4C4,18.39 5.61,20 7.6,20H16.4A3.6,3.6 0 0,0 20,16.4V7.6C20,5.61 18.39,4 16.4,4H7.6M17.25,5.5A1.25,1.25 0 0,1 18.5,6.75A1.25,1.25 0 0,1 17.25,8A1.25,1.25 0 0,1 16,6.75A1.25,1.25 0 0,1 17.25,5.5M12,7A5,5 0 0,1 17,12A5,5 0 0,1 12,17A5,5 0 0,1 7,12A5,5 0 0,1 12,7M12,9A3,3 0 0,0 9,12A3,3 0 0,0 12,15A3,3 0 0,0 15,12A3,3 0 0,0 12,9Z" /></svg>
-                            HooksBy · Instagram
-                        </span>
-                    </div>
-                    <span class="guide-btn">
-                        Відкрити гайд <span class="arrow-icon" aria-hidden="true">→</span>
-                    </span>
-                </a>
-
-                <div class="guide-card is-soon">
-                    <div class="guide-tags">
-                        <span class="guide-tag">Скоро</span>
-                    </div>
-                    <h2 class="guide-title">Наступний гайд у роботі</h2>
-                    <p class="guide-desc">
-                        Стеж за <a href="https://instagram.com/diana.tsiolkovska" target="_blank" rel="noopener noreferrer">Instagram</a> — там анонс.
-                    </p>
-                </div>
-
-            </div>
-        </div>
-    </section>
-</main>
-
-<footer class="footer">
-    <div class="container">
-
-        <div class="footer-cta-card">
-            <h2 class="footer-title">Потрібен контент, а не промпти?</h2>
-            <p class="footer-desc">Зроблю UGC та AI-відео для вашого бренду за 48 годин.</p>
-
-            <div class="hero-actions footer-actions">
-                <a href="https://ig.me/m/diana.tsiolkovska"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   class="btn-cta"
-                   data-cta="guides_message">Написати мені</a>
-                <a href="../#portfolio" class="btn-primary">Дивитись роботи</a>
-            </div>
-        </div>
-
-        <p class="copyright">© 2026 Diana Tsiolkovska | Designed with AI</p>
-    </div>
-</footer>
-
-<script type="module">
-    import { initAnalytics } from '../src/js/analytics.js';
-    initAnalytics();
+<!-- Google Analytics 4 (G-055CLTDZQ2). Contact-link clicks (data-cta) are sent by the script at the end of the page -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-055CLTDZQ2"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-055CLTDZQ2');
 </script>
 
+<title>Безкоштовні AI-гайди | Diana Tsiolkovska</title>
+<meta name="description" content="Безкоштовні AI-гайди від Diana Tsiolkovska: готові промпти англійською для відео й фото в Seedance 2.0, Nano Banana і Genjutsu та автоворонка в Instagram.">
+<link rel="canonical" href="https://diana-creator.site/guides/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Diana Tsiolkovska">
+<meta property="og:url" content="https://diana-creator.site/guides/">
+<meta property="og:title" content="Безкоштовні AI-гайди | Diana Tsiolkovska">
+<meta property="og:description" content="Готові промпти англійською для AI-відео й фото і покрокові інструкції. Копіюєш, вставляєш, маєш результат.">
+<meta property="og:image" content="https://diana-creator.site/assets/me.png">
+<meta property="og:locale" content="uk_UA">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Безкоштовні AI-гайди | Diana Tsiolkovska">
+<meta name="twitter:description" content="Готові промпти англійською для AI-відео й фото і покрокові інструкції. Копіюєш, вставляєш, маєш результат.">
+<meta name="twitter:image" content="https://diana-creator.site/assets/me.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&amp;family=Prata&amp;family=Source+Serif+4:opsz,wght@18,400;18,600&amp;display=swap" rel="stylesheet">
+<!-- Relative paths so the page also renders when opened straight from disk -->
+<link rel="stylesheet" href="../src/css/site.css">
+<link rel="stylesheet" href="../src/css/hub.css">
+
+<link rel="icon" href="../assets/favicon.ico" type="image/x-icon">
+<link rel="icon" href="../assets/me.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../assets/me.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://diana-creator.site/guides/#page",
+      "name": "AI-гайди",
+      "description": "Безкоштовні гайди з готовими промптами англійською для AI-відео й фото та покрокова автоворонка в Instagram.",
+      "url": "https://diana-creator.site/guides/",
+      "inLanguage": "uk",
+      "dateModified": "2026-12-11",
+      "author": { "@type": "Person", "name": "Diana Tsiolkovska", "jobTitle": "UGC & AI Creator", "url": "https://diana-creator.site/" },
+      "isPartOf": { "@type": "WebSite", "name": "Diana Tsiolkovska", "url": "https://diana-creator.site/" },
+      "breadcrumb": { "@id": "https://diana-creator.site/guides/#breadcrumb" },
+      "mainEntity": { "@id": "https://diana-creator.site/guides/#list" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://diana-creator.site/guides/#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Головна", "item": "https://diana-creator.site/" },
+        { "@type": "ListItem", "position": 2, "name": "Гайди", "item": "https://diana-creator.site/guides/" }
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://diana-creator.site/guides/#list",
+      "name": "AI-гайди, нові зверху",
+      "itemListOrder": "https://schema.org/ItemListOrderDescending",
+      "numberOfItems": 12,
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Слово в коментарях — гайд у директ", "url": "https://diana-creator.site/guides/avtovoronka/" },
+        { "@type": "ListItem", "position": 2, "name": "Happy Birthday з люка G-Class", "url": "https://diana-creator.site/guides/gclass-birthday/" },
+        { "@type": "ListItem", "position": 3, "name": "Машина мрії через AI", "url": "https://diana-creator.site/guides/mashyna-mrii/" },
+        { "@type": "ListItem", "position": 4, "name": "Одне фото — кіно з конем", "url": "https://diana-creator.site/guides/kino-z-konem/" },
+        { "@type": "ListItem", "position": 5, "name": "Одне фото — 20 ракурсів", "url": "https://diana-creator.site/guides/rakursy/" },
+        { "@type": "ListItem", "position": 6, "name": "Встав себе в будь-яке відео", "url": "https://diana-creator.site/guides/insert-yourself/" },
+        { "@type": "ListItem", "position": 7, "name": "Зміни все навколо, крім себе", "url": "https://diana-creator.site/guides/perlyna/" },
+        { "@type": "ListItem", "position": 8, "name": "Опинись будь-де, не виходячи з дому", "url": "https://diana-creator.site/guides/genjutsu/" },
+        { "@type": "ListItem", "position": 9, "name": "Витягни що завгодно з екрана телефона", "url": "https://diana-creator.site/guides/phone-screen/" },
+        { "@type": "ListItem", "position": 10, "name": "Предмети злітають у повітря", "url": "https://diana-creator.site/guides/floating-objects/" },
+        { "@type": "ListItem", "position": 11, "name": "Жінка провалюється крізь стелю", "url": "https://diana-creator.site/guides/ceiling-fall/" },
+        { "@type": "ListItem", "position": 12, "name": "Зміни стелю однією командою", "url": "https://diana-creator.site/guides/ceiling/" }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body class="B">
+<a class="skip" href="#main">Перейти до змісту</a>
+
+<div class="wrap">
+<header class="mast">
+<a class="logo" href="../" aria-label="Diana Tsiolkovska, головна">Diana Tsiolkovska</a>
+<nav class="nav" aria-label="Розділи"><a href="../#works">Відео</a><a href="../#services">Послуги</a><a href="./" aria-current="page">Гайди</a></nav>
+<a class="btn btn--line btn--sm" href="https://www.instagram.com/diana.tsiolkovska" target="_blank" rel="noopener" data-cta="hub_header_instagram">Instagram</a>
+</header>
+</div>
+
+<main id="main">
+<div class="wrap">
+<section class="toc" aria-labelledby="hub-title">
+<div>
+<nav class="crumbs" aria-label="Шлях до сторінки"><ol><li><a href="../">Головна</a></li><li aria-current="page">Гайди</li></ol></nav>
+<h1 id="hub-title"><span class="kick">Безкоштовно · промпти англійською</span>AI-гайди</h1>
+<p class="sub">Промпти й покрокові інструкції, якими я користуюсь сама. Копіюєш, вставляєш, маєш результат.</p>
+<p class="meta">Оновлено: <time datetime="2026-12">грудень 2026</time></p>
+</div>
+<a class="by" href="../"><img src="../assets/me-480.webp" width="52" height="52" alt=""><span><b>@diana.tsiolkovska</b>UGC &amp; AI creator</span></a>
+</section>
+
+<div class="hubbar">
+<div class="tabs" role="group" aria-label="Категорія гайдів" data-filter hidden>
+<button type="button" data-cat="all" aria-pressed="true">Всі<small>12</small></button>
+<button type="button" data-cat="video" aria-pressed="false">AI-відео<small>9</small></button>
+<button type="button" data-cat="photo" aria-pressed="false">AI-фото<small>3</small></button>
+<button type="button" data-cat="insta" aria-pressed="false">Instagram<small>1</small></button>
+</div>
+<span class="meta">Нові зверху</span>
+</div>
+
+<ol class="rows" id="guides">
+<li class="is-lead" data-cat="insta">
+<a class="row" href="avtovoronka/">
+<div class="th th--shot"><img src="avtovoronka/images/preview-720.webp" srcset="avtovoronka/images/card-320.webp 320w, avtovoronka/images/preview-720.webp 720w" sizes="(max-width: 760px) calc(100vw - 72px), 340px" width="720" height="1238" alt="Директ очима людини: повідомлення з кнопкою «Забрати гайд»" fetchpriority="high"></div>
+<div class="ct"><span class="tag">Новий гайд</span><span class="kick">Instagram · HooksBy</span><h2>Слово в коментарях — гайд у директ</h2><p data-truncates="2 рядки на телефоні, повний опис у гайді">Людина пише слово під рілсом і сама отримує твій гайд у директ. Гайд можна віддавати лише підписникам.</p><span class="meta">8 кроків · скріни · HooksBy</span><span class="btn btn--go go">Відкрити гайд</span></div>
+</a>
+</li>
+<li data-cat="video">
+<a class="row" href="gclass-birthday/">
+<div class="th th--type" aria-hidden="true"><b>G-Class</b></div>
+<div class="ct"><span class="kick">AI-відео</span><h2>Happy Birthday з люка G-Class</h2><p data-truncates="2 рядки на телефоні, повний опис у гайді">Нічне шосе, бордовий G-Class і шампанське. Змінюєш лише себе й того, хто за кермом.</p><span class="meta">1 промпт · Seedance 2.0</span></div>
+</a>
+</li>
+<li data-cat="photo video">
+<a class="row" href="mashyna-mrii/">
+<div class="th"><img src="mashyna-mrii/images/card-320.webp" srcset="mashyna-mrii/images/card-320.webp 320w, mashyna-mrii/images/card-720.webp 720w" sizes="(max-width: 760px) 92px, 120px" width="320" height="568" alt="Рожева машина з дівчиною в рожевому костюмі" loading="lazy" decoding="async"></div>
+<div class="ct"><span class="kick">AI-фото + відео</span><h2>Машина мрії через AI</h2><p data-truncates="2 рядки на телефоні, повний опис у гайді">Сіра машина стає рожевою: біла шкіра, туш у перемикачі, гардероб у багажнику.</p><span class="meta">22 промпти · Nano Banana · Gemini Omni · Genjutsu</span></div>
+</a>
+</li>
+<li data-cat="video">
+<a class="row" href="kino-z-konem/">
+<div class="th"><img src="kino-z-konem/images/card-320.webp" srcset="kino-z-konem/images/card-320.webp 320w, kino-z-konem/images/start-frame-720.webp 720w" sizes="(max-width: 760px) 92px, 120px" width="320" height="574" alt="Дівчина з білою парасолькою в кріслі на піску" loading="lazy" decoding="async"></div>
+<div class="ct"><span class="kick">AI-відео</span><h2>Одне фото — кіно з конем</h2><p data-truncates="2 рядки на телефоні, повний опис у гайді">Чорний кінь вбігає за спиною, стає на дибки в сповільненні й збиває камеру.</p><span class="meta">2 промпти · Nano Banana Pro · Seedance 2.0</span></div>
+</a>
+</li>
+<li data-cat="photo">
+<a class="row" href="rakursy/">
+<div class="th"><img src="rakursy/images/card-320.webp" srcset="rakursy/images/card-320.webp 320w, rakursy/images/card-720.webp 720w" sizes="(max-width: 760px) 92px, 120px" width="320" height="574" alt="Дівчина в блакитній сукні, ракурс знизу" loading="lazy" decoding="async"></div>
+<div class="ct"><span class="kick">AI-фото</span><h2>Одне фото — 20 ракурсів</h2><p data-truncates="2 рядки на телефоні, повний опис у гайді">Перезніми фото з дрона, із землі чи крупним планом. Обличчя й одяг лишаються твоїми.</p><span class="meta">20 промптів · Nano Banana Pro · ChatGPT</span></div>
+</a>
+</li>
+<li data-cat="video">
+<a class="row" href="insert-yourself/">
+<div class="th"><img src="insert-yourself/videos/card-320.webp" width="320" height="568" alt="Кадр із жовтим ліфтом з галереї гайду" loading="lazy" decoding="async"></div>
+<div class="ct"><span class="kick">AI-відео</span><h2>Встав себе в будь-яке відео</h2><p data-truncates="2 рядки на телефоні, повний опис у гайді">Береш ролик, додаєш своє фото, і за хвилину ти в головній ролі.</p><span class="meta">1 промпт · 10 відео · Higgsfield Genjutsu</span></div>
+</a>
+</li>
+<li data-cat="video">
+<a class="row" href="perlyna/">
+<div class="th th--type" aria-hidden="true"><b>Сейф і Brabus</b></div>
+<div class="ct"><span class="kick">AI-відео</span><h2>Зміни все навколо, крім себе</h2><p data-truncates="2 рядки на телефоні, повний опис у гайді">Сейф із кольє, паркінг з вишневим Brabus і сукня з кристалами. Обличчя, рухи й голос твої.</p><span class="meta">7 промптів · Nano Banana Pro · Genjutsu</span></div>
+</a>
+</li>
+<li data-cat="video">
+<a class="row" href="genjutsu/">
+<div class="th th--type" aria-hidden="true"><b>Монако</b></div>
+<div class="ct"><span class="kick">AI-відео</span><h2>Опинись будь-де, не виходячи з дому</h2><p data-truncates="2 рядки на телефоні, повний опис у гайді">Одне відео у квартирі, і ти на подіумі, у Монако чи над Каппадокією.</p><span class="meta">12 промптів · Nano Banana · Genjutsu</span></div>
+</a>
+</li>
+<li data-cat="video">
+<a class="row" href="phone-screen/">
+<div class="th th--type" aria-hidden="true"><b>Матча з екрана</b></div>
+<div class="ct"><span class="kick">AI-відео</span><h2>Витягни що завгодно з екрана телефона</h2><p data-truncates="2 рядки на телефоні, повний опис у гайді">Кава, матча, піна чи стрази виливаються з екрана або переходять на шкіру.</p><span class="meta">5 промптів · Seedance 2.0</span></div>
+</a>
+</li>
+<li data-cat="video">
+<a class="row" href="floating-objects/">
+<div class="th th--type" aria-hidden="true"><b>Левітація</b></div>
+<div class="ct"><span class="kick">AI-відео</span><h2>Предмети злітають у повітря</h2><p data-truncates="2 рядки на телефоні, повний опис у гайді">Піднімаєш руку, і все зі столу зависає в повітрі. Кімната й звук лишаються твоїми.</p><span class="meta">1 промпт · Seedance 2.0</span></div>
+</a>
+</li>
+<li data-cat="video">
+<a class="row" href="ceiling-fall/">
+<div class="th th--type" aria-hidden="true"><b>Крізь стелю</b></div>
+<div class="ct"><span class="kick">AI-відео</span><h2>Жінка провалюється крізь стелю</h2><p data-truncates="2 рядки на телефоні, повний опис у гайді">Один безперервний кадр, статична камера і стеля, що лишається розбитою.</p><span class="meta">1 промпт · Veo · Sora · Kling</span></div>
+</a>
+</li>
+<li data-cat="photo">
+<a class="row" href="ceiling/">
+<div class="th th--type" aria-hidden="true"><b>Стеля</b></div>
+<div class="ct"><span class="kick">AI-фото</span><h2>Зміни стелю однією командою</h2><p data-truncates="2 рядки на телефоні, повний опис у гайді">Кімната та сама, змінюється тільки стеля: від кесонів до космосу.</p><span class="meta">16 промптів · Gemini · ChatGPT · Grok</span></div>
+</a>
+</li>
+</ol>
+</div>
+
+<section class="finale" aria-labelledby="final-title" style="margin-top:80px">
+<div class="wrap">
+<div><h2 id="final-title">Більше промптів в Instagram</h2><p>Підпишись, щоб не пропустити нові гайди.</p></div>
+<a class="btn btn--light" href="https://www.instagram.com/diana.tsiolkovska" target="_blank" rel="noopener" data-cta="hub_final_instagram">Підписатись @diana.tsiolkovska</a>
+</div>
+</section>
+</main>
+
+<footer class="wrap">
+<div class="foot">
+<span>© Diana Tsiolkovska</span>
+<a href="../">Головна: UGC-відео для брендів</a>
+<a href="https://ig.me/m/diana.tsiolkovska" target="_blank" rel="noopener" data-cta="guides_message">Написати в Direct</a>
+</div>
+</footer>
+
+<script>
+(function(){
+  // Contact-link clicks → GA4 event, the same as on the homepage
+  document.addEventListener('click', function(e){
+    var a = e.target.closest && e.target.closest('a[data-cta]');
+    if (a && typeof window.gtag === 'function') window.gtag('event', 'contact_click', { event_category: 'engagement', event_label: a.getAttribute('data-cta') });
+  });
+
+  // Category filter. Without JS the bar stays hidden and every guide is listed.
+  var bar = document.querySelector('[data-filter]');
+  if (!bar) return;
+  var items = [].slice.call(document.querySelectorAll('#guides > li'));
+  var tag = document.querySelector('#guides .tag'), go = document.querySelector('#guides .go');
+  var buttons = [].slice.call(bar.querySelectorAll('button'));
+  var SMALL = '(max-width: 760px) 92px, 120px', BIG = '(max-width: 760px) calc(100vw - 32px), 50vw';
+  function pick(cat){
+    var first = null;
+    items.forEach(function(li){
+      var on = cat === 'all' || (' ' + li.getAttribute('data-cat') + ' ').indexOf(' ' + cat + ' ') > -1;
+      li.hidden = !on;
+      li.classList.remove('is-lead');
+      var img = li.querySelector('.th:not(.th--shot) img[srcset]');
+      if (img) img.sizes = SMALL;
+      if (on && !first) first = li;
+    });
+    if (first) {
+      first.classList.add('is-lead');
+      var ct = first.querySelector('.ct'), img = first.querySelector('.th:not(.th--shot) img');
+      ct.insertBefore(tag, ct.firstChild);
+      ct.appendChild(go);
+      tag.textContent = first === items[0] ? 'Новий гайд' : 'Найновіший у розділі';
+      if (img) { img.loading = 'eager'; if (img.srcset) img.sizes = BIG; }
+    }
+    buttons.forEach(function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-cat') === cat ? 'true' : 'false'); });
+  }
+  buttons.forEach(function(b){ b.addEventListener('click', function(){ pick(b.getAttribute('data-cat')); }); });
+  bar.hidden = false;
+})();
+</script>
 </body>
 </html>

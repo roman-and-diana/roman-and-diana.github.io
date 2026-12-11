@@ -1,7 +1,8 @@
 /*
   diana-creator.site · design B «Глянцевий розворот», accent «Баклажан» — shared foundation.
-  Tokens, type, header, buttons, section heads, tabs, FAQ, final band, footer.
-  Scoped to <body class="B">; guide pages do not load this file (they keep src/css/guide.css).
+  Tokens, type, header, buttons, section heads, tabs, FAQ, final band, footer, breadcrumbs, guide rows.
+  Scoped to <body class="B">. Loaded by the homepage (+ home.css), the hub (+ hub.css) and guides already moved to
+  design B (+ guide-b.css); guides not migrated yet keep src/css/guide.css and never load this file.
   Fonts (one Google Fonts request in the page head): Prata 400 · Source Serif 4 400/600 · Onest 400/500/600 ·
   JetBrains Mono 500. Phone layout: max-width 760px.
 */
@@ -103,6 +104,35 @@ body { margin: 0; }
 .B .foot { display: flex; flex-wrap: wrap; gap: 8px 28px; align-items: center; padding: 28px 0 44px; font-size: 14px; color: var(--sub); }
 .B .foot a { min-height: 44px; display: inline-flex; align-items: center; }
 
+/* meta line, label tag, full-width button (hub, guides) */
+.B .meta { font: 400 14px/1.5 Onest, system-ui, sans-serif; color: var(--sub); }
+.B .tag { display: inline-block; background: var(--acc); color: var(--onacc); font: 700 13px/1.4 Onest, sans-serif; padding: 5px 10px; white-space: nowrap; }
+.B .btn--block { width: 100%; }
+
+/* breadcrumbs: "Головна / Гайди / …" */
+.B .crumbs { font: 400 14px Onest, system-ui, sans-serif; color: var(--sub); }
+.B .crumbs ol { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; align-items: center; }
+.B .crumbs li { display: inline-flex; align-items: center; font-family: inherit; }
+.B .crumbs li + li::before { content: "/"; margin: 0 10px; color: var(--sub); }
+.B .crumbs a { color: var(--ink); font-weight: 600; min-height: 44px; min-width: 44px; display: inline-flex; align-items: center; justify-content: center; }
+.B .crumbs a:hover { color: var(--acctext); }
+
+/* guide rows: thumbnail + kicker, title, two lines, meta (hub list, related guides) */
+.B .rows { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 48px; }
+.B .rows > li { font-family: Onest, system-ui, sans-serif; }
+.B .row { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px; padding: 24px 0; border-bottom: 1px solid var(--rule); text-decoration: none; color: var(--ink); align-items: start; height: 100%; }
+.B .row:hover { color: var(--ink); }
+.B .row:hover :is(h2, h3) { text-decoration: underline; text-decoration-color: var(--acc); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.B .row .ct { display: flex; flex-direction: column; gap: 6px; align-items: flex-start; }
+.B .row :is(h2, h3) { font-size: 25px; line-height: 1.1; }
+.B .row p { font-size: 15px; color: var(--sub); line-height: 1.5; }
+.B .th { aspect-ratio: 4/5; background: var(--soft); overflow: hidden; }
+.B .th img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.B .th--shot { padding: 8px 8px 0; }
+.B .th--shot img { object-position: top; }
+.B .th--type { display: flex; align-items: flex-end; padding: 10px; background: var(--lilac); }
+.B .th--type b { font: 400 19px/1.05 Prata, Georgia, serif; }
+
 @media (max-width: 760px) {
   .B .nav { display: none; }
   .B .mlink { display: inline-flex; }
@@ -114,6 +144,11 @@ body { margin: 0; }
   .B .faq { grid-template-columns: minmax(0, 1fr); gap: 20px; }
   .B .finale .wrap { grid-template-columns: minmax(0, 1fr); }
   .B .finale .btn { width: 100%; }
+  .B .rows { grid-template-columns: minmax(0, 1fr); }
+  .B .row { grid-template-columns: 92px minmax(0, 1fr); gap: 14px; padding: 18px 0; }
+  .B .row :is(h2, h3) { font-size: 21px; }
+  .B .row p { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .B .th--type b { font-size: 15px; }
 }
 
 @media (prefers-reduced-motion: no-preference) {

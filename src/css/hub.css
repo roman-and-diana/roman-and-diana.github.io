@@ -1,0 +1,41 @@
+/* Guides hub in design B (loaded after site.css, only by guides/index.html): contents page, filter, lead card. */
+
+.B .toc { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 32px; align-items: end; padding: 40px 0 28px; border-bottom: 1px solid var(--ink); }
+.B .toc h1 { font-size: clamp(48px, 8vw, 112px); margin-top: 6px; }
+.B .toc h1 .kick { margin-bottom: 14px; }
+.B .toc .sub { font-size: 19px; max-width: 30em; margin-top: 16px; }
+.B .toc .meta { margin-top: 10px; }
+.B .by { display: flex; gap: 12px; align-items: center; font-size: 14px; color: var(--sub); text-decoration: none; min-height: 44px; }
+.B .by img { width: 52px; height: 52px; border-radius: 50%; object-fit: cover; object-position: top; display: block; }
+.B .by b { display: block; color: var(--ink); font-weight: 600; }
+.B a.by:hover b { text-decoration: underline; }
+
+.B .hubbar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 12px; margin: 28px 0 36px; }
+.B .tabs button small { font-size: 12px; margin-left: 5px; color: var(--sub); font-weight: 500; }
+
+/* lead card: the newest guide (or the newest in the picked category), full width above the two-column list */
+.B .rows > li.is-lead { grid-column: 1 / -1; margin-bottom: 12px; }
+.B .is-lead .row { grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: 48px; align-items: center; padding: 0 0 48px; }
+.B .is-lead .ct { gap: 14px; }
+.B .is-lead h2 { font-size: clamp(32px, 4vw, 54px); line-height: 1.06; }
+.B .is-lead p { font-size: 18px; line-height: 1.6; }
+.B .is-lead .btn { margin-top: 8px; }
+.B .is-lead .th { aspect-ratio: 5/4; }
+.B .is-lead .th--shot { display: flex; justify-content: center; padding: 32px 32px 0; }
+.B .is-lead .th--shot img { width: min(100%, 340px); height: auto; }
+.B .is-lead .th--type { padding: 28px; }
+.B .is-lead .th--type b { font-size: clamp(36px, 5vw, 64px); }
+.B .rows .go { display: none; }
+.B .is-lead .go { display: inline-flex; }
+
+@media (max-width: 760px) {
+  .B .toc { grid-template-columns: minmax(0, 1fr); padding: 24px 0 22px; gap: 20px; }
+  .B .toc .sub { font-size: 17px; }
+  .B .hubbar { margin: 18px 0 24px; }
+  .B .tabs button small { display: none; }
+  .B .is-lead .row { grid-template-columns: minmax(0, 1fr); gap: 20px; padding-bottom: 32px; }
+  .B .is-lead .th { aspect-ratio: auto; height: 190px; }
+  .B .is-lead .th--shot { padding: 20px 20px 0; }
+  .B .is-lead p { font-size: 17px; display: block; -webkit-line-clamp: none; }
+  .B .is-lead .btn { width: 100%; }
+}

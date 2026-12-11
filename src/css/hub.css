@@ -12,6 +12,9 @@
 
 .B .hubbar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 12px; margin: 28px 0 36px; }
 .B .tabs button small { font-size: 12px; margin-left: 5px; color: var(--sub); font-weight: 500; }
+/* The filter needs JS: until the page script shows it, the bar keeps its height but stays invisible, so the list
+   below never jumps when it appears (it did on ~half of desktop loads: CLS 0.28) */
+.B .hubbar .tabs[hidden] { display: flex !important; visibility: hidden; }
 
 /* lead card: the newest guide (or the newest in the picked category), full width above the two-column list */
 .B .rows > li.is-lead { grid-column: 1 / -1; margin-bottom: 12px; }

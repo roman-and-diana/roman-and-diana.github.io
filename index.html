@@ -1,547 +1,436 @@
 <!DOCTYPE html>
 <html lang="uk">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-    <meta name="theme-color" content="#03000a">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
 
-    <!-- Google Analytics 4 (Measurement ID G-055CLTDZQ2).
-         Contact-button clicks are tracked automatically via src/js/analytics.js -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-055CLTDZQ2"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'G-055CLTDZQ2');
-    </script>
+<!-- Google Analytics 4 (G-055CLTDZQ2). Contact-link clicks and video plays are sent from src/js/home.js -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-055CLTDZQ2"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-055CLTDZQ2');
+</script>
 
-    <title>Diana Tsiolkovska | UGC & AI Creator</title>
-    <meta name="description"
-          content="UGC кріейтора та AI спеціаліст. Створення вірусних відео для TikTok/Reels, реклама брендів, моделінг. Готові відео за 48 годин.">
-    <meta name="keywords" content="UGC creator, AI creator, TikTok, Reels, контент, моделінг, відео реклама">
-    <meta name="author" content="Diana Tsiolkovska">
-    <link rel="canonical" href="https://diana-creator.site/">
+<title>UGC і AI-відео для брендів | Diana Tsiolkovska</title>
+<meta name="description" content="Сюжетні UGC-відео й AI-креативи для брендів beauty, fashion і jewelry. Знімала для Gerdan, Bogenia, Neverti. Готове відео за 48 годин після отримання товару.">
+<meta name="keywords" content="UGC creator, AI creator, UGC-відео, AI-відео, Reels, TikTok, відео для брендів, моделінг">
+<meta name="author" content="Diana Tsiolkovska">
+<link rel="canonical" href="https://diana-creator.site/">
 
-    <!-- Open Graph / Facebook -->
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://diana-creator.site/">
-    <meta property="og:title" content="Diana Tsiolkovska | UGC & AI Creator">
-    <meta property="og:description" content="Збільшую продажі брендів beauty, fashion та jewelry через вірусний UGC контент. Готове відео за 48 годин.">
-    <meta property="og:image" content="https://diana-creator.site/assets/me.png">
-    <meta property="og:locale" content="uk_UA">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Diana Tsiolkovska">
+<meta property="og:url" content="https://diana-creator.site/">
+<meta property="og:title" content="UGC і AI-відео для брендів beauty, fashion і jewelry">
+<meta property="og:description" content="Сюжетні UGC-відео й AI-креативи, які виглядають як звичайний рілс у стрічці. Готове відео за 48 годин після отримання товару.">
+<meta property="og:image" content="https://diana-creator.site/assets/me.png">
+<meta property="og:image:width" content="960">
+<meta property="og:image:height" content="1280">
+<meta property="og:image:alt" content="Діана Ціолковська на рожевому тлі">
+<meta property="og:locale" content="uk_UA">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="UGC і AI-відео для брендів beauty, fashion і jewelry">
+<meta name="twitter:description" content="Сюжетні UGC-відео й AI-креативи для брендів. Готове відео за 48 годин після отримання товару.">
+<meta name="twitter:image" content="https://diana-creator.site/assets/me.png">
 
-    <!-- Twitter -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Diana Tsiolkovska | UGC & AI Creator">
-    <meta name="twitter:description" content="Вірусний UGC контент для брендів beauty, fashion, jewelry. Готове відео за 48 годин.">
-    <meta name="twitter:image" content="https://diana-creator.site/assets/me.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="image" href="assets/me-720.webp" imagesrcset="assets/me-480.webp 480w, assets/me-720.webp 720w, assets/me-960.webp 960w" imagesizes="(max-width: 760px) 100vw, (max-width: 1240px) 38vw, 453px" fetchpriority="high">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;family=Onest:wght@400;500;600&amp;family=Prata&amp;family=Source+Serif+4:opsz,wght@18,400;18,600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="src/css/site.css">
+<link rel="stylesheet" href="src/css/home.css">
 
-    <!-- Preconnect for faster font loading -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;600&family=Unbounded:wght@300;600;900&display=swap"
-          rel="stylesheet">
+<link rel="icon" href="assets/favicon.ico" type="image/x-icon">
+<link rel="icon" href="assets/me.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/me.png">
 
-    <link rel="stylesheet" href="src/css/main.css">
-
-    <!-- Preload critical assets -->
-    <link rel="preload" href="assets/me.png" as="image" type="image/png">
-
-    <!-- Favicon and touch icons -->
-    <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
-    <!-- PNG fallback / higher-quality square icon -->
-    <link rel="icon" href="assets/me.png" type="image/png" sizes="32x32">
-    <link rel="apple-touch-icon" href="assets/me.png">
-
-    <!-- Structured data for search engines (rich results) -->
-    <script type="application/ld+json">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": "ProfessionalService",
-          "@id": "https://diana-creator.site/#business",
-          "name": "Diana Tsiolkovska — UGC & AI Creator",
-          "description": "Створення вірусного UGC та AI відео для брендів beauty, fashion та jewelry. Готове відео за 48 годин.",
-          "url": "https://diana-creator.site/",
-          "image": "https://diana-creator.site/assets/me.png",
-          "areaServed": "UA",
-          "founder": {
-            "@type": "Person",
-            "name": "Diana Tsiolkovska",
-            "jobTitle": "UGC & AI Creator"
-          },
-          "sameAs": [
-            "https://www.instagram.com/diana.tsiolkovska",
-            "https://t.me/diana_ugc"
-          ],
-          "makesOffer": [
-            { "@type": "Offer", "name": "UGC огляд на продукт" },
-            { "@type": "Offer", "name": "UGC сюжетне відео" },
-            { "@type": "Offer", "name": "AI Креатив" },
-            { "@type": "Offer", "name": "Контент під ключ" }
-          ]
-        },
-        {
-          "@type": "FAQPage",
-          "@id": "https://diana-creator.site/#faq",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "Скільки коштує одне відео?",
-              "acceptedAnswer": { "@type": "Answer", "text": "Актуальні ціни та точний кошторис я надсилаю в Direct. Напишіть мені — і я підрахую вартість під ваш запит. Вона залежить від складності, тривалості та кількості відео." }
-            },
-            {
-              "@type": "Question",
-              "name": "Чи надаєте ви сценарії?",
-              "acceptedAnswer": { "@type": "Answer", "text": "Так, я розробляю концепт на основі актуальних трендів та вашої ніші. Отримуєте 2-3 варіанти ідей, які узгоджуємо перед зйомкою." }
-            },
-            {
-              "@type": "Question",
-              "name": "Скільки правок включено?",
-              "acceptedAnswer": { "@type": "Answer", "text": "2 раунди правок включені у вартість безкоштовно. Додаткові правки обговорюються окремо." }
-            },
-            {
-              "@type": "Question",
-              "name": "Яка тривалість відео?",
-              "acceptedAnswer": { "@type": "Answer", "text": "Стандартна тривалість 15-60 секунд — оптимально для Reels та TikTok. Інші формати за запитом." }
-            },
-            {
-              "@type": "Question",
-              "name": "Чи обов’язково надсилати фізичний товар?",
-              "acceptedAnswer": { "@type": "Answer", "text": "Для якісного UGC-відео потрібен ваш продукт. Якщо надіслати зразок немає можливості, ми можемо створити AI-контент на основі якісних фото продукту." }
-            },
-            {
-              "@type": "Question",
-              "name": "Які формати відео ви надаєте?",
-              "acceptedAnswer": { "@type": "Answer", "text": "Готові відео у форматі 9:16 (vertical) — Instagram Reels, TikTok, YouTube Shorts. Інші формати за попереднім запитом." }
-            }
-          ]
-        }
+      "@type": "WebSite",
+      "@id": "https://diana-creator.site/#website",
+      "url": "https://diana-creator.site/",
+      "name": "Diana Tsiolkovska",
+      "inLanguage": "uk",
+      "publisher": { "@id": "https://diana-creator.site/#person" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://diana-creator.site/#person",
+      "name": "Diana Tsiolkovska",
+      "alternateName": "Діана Ціолковська",
+      "jobTitle": "UGC- та AI-кріейторка",
+      "description": "UGC- та AI-кріейторка, яка знімає сюжетні й AI-відео для брендів beauty, fashion і jewelry і має 7 років досвіду в моделінгу.",
+      "url": "https://diana-creator.site/",
+      "image": "https://diana-creator.site/assets/me.png",
+      "email": "mailto:tsiolkovskadiana@gmail.com",
+      "sameAs": [
+        "https://www.instagram.com/diana.tsiolkovska",
+        "https://t.me/diana_ugc"
+      ],
+      "knowsAbout": ["UGC-відео", "AI-відео", "Instagram Reels", "TikTok", "відеореклама для брендів", "моделінг"]
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://diana-creator.site/#business",
+      "name": "Diana Tsiolkovska — UGC і AI-відео для брендів",
+      "description": "Сюжетні UGC-відео й AI-креативи для брендів beauty, fashion і jewelry. Готове відео за 48 годин після отримання товару.",
+      "url": "https://diana-creator.site/",
+      "image": "https://diana-creator.site/assets/me.png",
+      "email": "mailto:tsiolkovskadiana@gmail.com",
+      "areaServed": "UA",
+      "founder": { "@id": "https://diana-creator.site/#person" },
+      "sameAs": [
+        "https://www.instagram.com/diana.tsiolkovska",
+        "https://t.me/diana_ugc"
+      ],
+      "makesOffer": [
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "UGC-сюжет", "description": "Сюжетне відео: від розпаковки до емоційного огляду. Сценарій, зйомка, трендовий монтаж." } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "AI-креатив", "description": "Заміна фону, AI-аватари й сцени, які не зняти камерою, як політ над хмарами з прикрасами Gerdan Jewelry." } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Контент під ключ", "description": "Стратегія, серія роликів і 2 раунди правок для кампанії." } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Моделінг", "description": "Робота в кадрі для каталогів і кампейнів." } }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://diana-creator.site/#faq",
+      "mainEntity": [
+        { "@type": "Question", "name": "Скільки коштує одне відео?", "acceptedAnswer": { "@type": "Answer", "text": "Ціна залежить від складності, тривалості й кількості відео, а також від локацій і реквізиту. Напишіть у Direct, і я підрахую вартість під ваш запит." } },
+        { "@type": "Question", "name": "Чи надаєте ви сценарії?", "acceptedAnswer": { "@type": "Answer", "text": "Так. Пропоную 2–3 ідеї на основі трендів і вашої ніші, узгоджуємо до зйомки." } },
+        { "@type": "Question", "name": "Скільки правок включено?", "acceptedAnswer": { "@type": "Answer", "text": "2 раунди правок входять у вартість. Додаткові обговорюємо окремо." } },
+        { "@type": "Question", "name": "Яка тривалість відео?", "acceptedAnswer": { "@type": "Answer", "text": "Стандартна тривалість 15–60 секунд, оптимально для Reels і TikTok. Інші формати за запитом." } },
+        { "@type": "Question", "name": "Чи обовʼязково надсилати товар?", "acceptedAnswer": { "@type": "Answer", "text": "Для UGC потрібен продукт. Якщо надіслати зразок не вийде, можна зробити AI-контент за якісними фото продукту." } },
+        { "@type": "Question", "name": "Які формати відео ви надаєте?", "acceptedAnswer": { "@type": "Answer", "text": "9:16, вертикальні: Instagram Reels, TikTok, YouTube Shorts. Інші формати за попереднім запитом." } }
       ]
     }
-    </script>
+  ]
+}
+</script>
 </head>
-<body>
+<body class="B">
+<a class="skip" href="#main">Перейти до змісту</a>
 
-<div class="global-background">
-    <div class="gradient-orb orb-1"></div>
-    <div class="gradient-orb orb-2"></div>
-    <div class="gradient-orb orb-3"></div>
-    <div class="grid-overlay"></div>
-</div>
-
-<a href="https://ig.me/m/diana.tsiolkovska"
-   target="_blank"
-   rel="noopener noreferrer"
-   class="floating-cta"
-   aria-label="Написати в Instagram Direct">
-    <span>Написати</span>
-    <span aria-hidden="true">✈️</span>
-</a>
-
-<header class="hero-section">
-    <div class="hero-container">
-        <div class="hero-text">
-            <p class="subtitle">UGC & AI CREATOR</p>
-            <h1 class="glitch-text" data-text="DIANA TSIOLKOVSKA">DIANA<br>TSIOLKOVSKA</h1>
-            <p class="hero-desc">
-                <strong>Збільшую продажі</strong> через вірусний UGC контент.<br>
-                Працюю з брендами beauty, fashion, jewelry. Готове відео за 48 годин.
-            </p>
-            <div class="hero-actions">
-                <a href="https://ig.me/m/diana.tsiolkovska"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   class="btn-cta"
-                   data-cta="hero_message">Написати мені</a>
-                <a href="#portfolio" class="btn-primary">Дивитись роботи</a>
-                <a href="guides/" class="btn-guides" data-cta="hero_guides">
-                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12,3L1,9L12,15L21,10.09V17H23V9M5,13.18V17.18L12,21L19,17.18V13.18L12,17L5,13.18Z" /></svg>
-                    Безкоштовні гайди
-                </a>
-            </div>
-        </div>
-        <div class="hero-image-wrapper">
-            <img src="assets/me.png"
-                 alt="Diana Tsiolkovska - UGC & AI Creator"
-                 class="hero-img"
-                 fetchpriority="high"
-                 width="600"
-                 height="800">
-        </div>
-    </div>
+<div class="wrap">
+<header class="mast">
+<a class="logo" href="./" aria-label="Diana Tsiolkovska, головна">Diana Tsiolkovska</a>
+<nav class="nav" aria-label="Розділи"><a href="#works">Відео</a><a href="#reviews">Відгуки</a><a href="#services">Послуги</a><a href="guides/">Гайди</a></nav>
+<a class="mlink" href="guides/">Гайди</a>
+<a class="btn btn--go btn--sm hide-m" href="https://ig.me/m/diana.tsiolkovska" target="_blank" rel="noopener" data-cta="header_direct">Написати в Direct</a>
 </header>
-
-<div class="marquee-section">
-    <div class="marquee-content">
-    </div>
 </div>
 
-<section id="why-me" class="section">
-    <div class="container">
-        <h2 class="section-title">Чому обирають мене?</h2>
-        <div class="features-grid">
-            <div class="feature-card">
-                <div class="feature-icon-bg">
-                    <svg viewBox="0 0 24 24"><path d="M4,4H7L9,2H15L17,4H20A2,2 0 0,1 22,6V18A2,2 0 0,1 20,20H4A2,2 0 0,1 2,18V6A2,2 0 0,1 4,4M12,7A5,5 0 0,0 7,12A5,5 0 0,0 12,17A5,5 0 0,0 17,12A5,5 0 0,0 12,7M12,9A3,3 0 0,1 15,12A3,3 0 0,1 12,15A3,3 0 0,1 9,12A3,3 0 0,1 12,9Z" /></svg>
-                </div>
-                <div class="feature-number">7</div>
-                <h3>Років моделінгу</h3>
-                <p>Знаю свої ракурси та як подати ваш продукт ідеально.</p>
-            </div>
-
-            <div class="feature-card">
-                <div class="feature-icon-bg">
-                    <svg viewBox="0 0 24 24"><path d="M11 15H6L13 1V9H18L11 23V15Z" /></svg>
-                </div>
-                <div class="feature-number">48h</div>
-                <h3>Ready-to-post за 48h</h3>
-                <p>Готове відео вже за 48 годин після отримання товару.</p>
-            </div>
-
-            <div class="feature-card">
-                <div class="feature-icon-bg">
-                    <svg viewBox="0 0 24 24"><path d="M12,2A2,2 0 0,1 14,4C14,4.74 13.6,5.39 13,5.73V7H14A7,7 0 0,1 21,14H22A1,1 0 0,1 23,15V18A1,1 0 0,1 22,19H21V20A2,2 0 0,1 19,22H5A2,2 0 0,1 3,20V19H2A1,1 0 0,1 1,18V15A1,1 0 0,1 2,14H3A7,7 0 0,1 10,7H11V5.73C10.4,5.39 10,4.74 10,4A2,2 0 0,1 12,2M7.5,13A2.5,2.5 0 0,0 5,15.5A2.5,2.5 0 0,0 7.5,18A2.5,2.5 0 0,0 10,15.5A2.5,2.5 0 0,0 7.5,13M16.5,13A2.5,2.5 0 0,0 14,15.5A2.5,2.5 0 0,0 16.5,18A2.5,2.5 0 0,0 19,15.5A2.5,2.5 0 0,0 16.5,13Z" /></svg>
-                </div>
-                <div class="feature-number">AI</div>
-                <h3>AI-інновації</h3>
-                <p>Використовую штучний інтелект для унікальних ефектів.</p>
-            </div>
-        </div>
-    </div>
+<main id="main">
+<div class="wrap">
+<section class="cover" aria-label="Про послуги">
+<div>
+<h1><span class="kick">UGC і AI-відео для брендів beauty, fashion і jewelry</span>Відео, що <em>продають</em> ваш продукт у Reels</h1>
+<p class="lede">Сюжетні ролики, UGC-огляди й AI-креативи, які виглядають як звичайний рілс у стрічці. <b>Готове відео за 48&nbsp;годин</b> після отримання товару.</p>
+<div class="acts"><a class="btn btn--go" href="https://ig.me/m/diana.tsiolkovska" target="_blank" rel="noopener" data-cta="hero_direct">Обговорити відео в Direct</a><a class="tlink" href="#works">Дивитись відео</a></div>
+</div>
+<figure class="portrait">
+<img src="assets/me-720.webp" srcset="assets/me-480.webp 480w, assets/me-720.webp 720w, assets/me-960.webp 960w" sizes="(max-width: 760px) 100vw, (max-width: 1240px) 38vw, 453px" width="720" height="960" alt="Діана Ціолковська на рожевому тлі" fetchpriority="high" decoding="async">
+<figcaption>Діана Ціолковська, UGC та AI creator. 7 років у моделінгу.</figcaption>
+</figure>
 </section>
 
-<section id="portfolio" class="section">
-    <div class="container">
-        <h2 class="section-title">Останні роботи</h2>
+<div class="who">
+<p class="who-name">Діана Ціолковська <span>(Diana Tsiolkovska)</span></p>
+<p>UGC- та AI-кріейторка, яка знімає сюжетні й AI-відео для брендів beauty, fashion і jewelry і має 7 років досвіду в моделінгу.</p>
+</div>
+<section class="logos" aria-labelledby="brands-title">
+<p class="sub" id="brands-title">Знімала для брендів</p>
+<ul class="lgrid">
+<li><img src="assets/logos/brand-gerdan.webp" width="182" height="194" alt="Gerdan Jewelry" style="--k:0.818" loading="lazy" decoding="async"></li>
+<li><img src="assets/logos/brand-bogenia.webp" width="214" height="156" alt="Bogenia" style="--k:0.659" loading="lazy" decoding="async"></li>
+<li><img src="assets/logos/brand-neverti.webp" width="354" height="74" alt="Neverti" style="--k:0.31" loading="lazy" decoding="async"></li>
+<li><img src="assets/logos/brand-fitoproduct.webp" width="228" height="114" alt="Fitoproduct" style="--k:0.482" loading="lazy" decoding="async"></li>
+<li><img src="assets/logos/brand-whiteandwhite.webp" width="220" height="208" alt="White &amp; White" style="--k:0.878" loading="lazy" decoding="async"></li>
+<li><img src="assets/logos/brand-2wenty5ive.webp" width="142" height="142" alt="2wenty5ive" style="--k:0.6" loading="lazy" decoding="async"></li>
+</ul>
+<p class="also">А також Genabelle і Blacktouch.</p>
+</section>
+</div>
 
-        <div class="portfolio-tabs">
-        </div>
-
-        <div class="video-grid"></div>
-    </div>
+<section class="band revband" id="reviews" aria-labelledby="reviews-title">
+<div class="wrap">
+<div class="shead"><h2 id="reviews-title">Відгуки брендів</h2></div>
+<div class="revs">
+<figure class="rev">
+<blockquote>«Відео не лише красиве, а й реально працює — після нього до нас прийшло багато нових клієнтів.»</blockquote>
+<figcaption><img src="assets/logos/brand-gerdan.webp" width="182" height="194" alt="" style="--k:0.818" loading="lazy" decoding="async"><span><b>Gerdan Jewelry</b>, відгук в Instagram</span></figcaption>
+<a class="rev-shot" href="assets/reviews/review_gerdan.png"><img src="assets/reviews/review_gerdan-480.webp" width="480" height="238" alt="Скрін відгуку Gerdan Jewelry в Instagram Direct" loading="lazy" decoding="async"><span>Відкрити скрін відгуку</span></a>
+</figure>
+<figure class="rev">
+<blockquote>«Щиро вдячні Вам за такий неймовірний огляд нашої косметики… будемо раді продовжити співпрацю!»</blockquote>
+<figcaption><img src="assets/logos/brand-fitoproduct.webp" width="228" height="114" alt="" style="--k:0.482" loading="lazy" decoding="async"><span><b>Fitoproduct</b>, відгук в Instagram</span></figcaption>
+<a class="rev-shot" href="assets/reviews/review_fitoproduct.png"><img src="assets/reviews/review_fitoproduct-480.webp" width="480" height="278" alt="Скрін відгуку Fitoproduct в Instagram Direct" loading="lazy" decoding="async"><span>Відкрити скрін відгуку</span></a>
+</figure>
+<figure class="rev">
+<blockquote>«Дуже дякуємо за професійний підхід, легкість у процесі та класний результат!»</blockquote>
+<figcaption><img src="assets/logos/brand-whiteandwhite.webp" width="220" height="208" alt="" style="--k:0.878" loading="lazy" decoding="async"><span><b>White &amp; White</b>, відгук в Instagram</span></figcaption>
+<a class="rev-shot" href="assets/reviews/review_whiteandwhite.png"><img src="assets/reviews/review_whiteandwhite-480.webp" width="480" height="230" alt="Скрін відгуку White &amp; White в Instagram Direct" loading="lazy" decoding="async"><span>Відкрити скрін відгуку</span></a>
+</figure>
+<figure class="rev">
+<blockquote>«Вау, вийшло неперевершено та дуже смачно))»</blockquote>
+<figcaption><img src="assets/logos/brand-2wenty5ive.webp" width="142" height="142" alt="" style="--k:0.6" loading="lazy" decoding="async"><span><b>2wenty5ive</b>, відгук в Instagram</span></figcaption>
+<a class="rev-shot" href="assets/reviews/review_2wenty5ive.png"><img src="assets/reviews/review_2wenty5ive-480.webp" width="480" height="108" alt="Скрін відгуку 2wenty5ive в Instagram Direct" loading="lazy" decoding="async"><span>Відкрити скрін відгуку</span></a>
+</figure>
+</div>
+</div>
 </section>
 
-<section id="process" class="section">
-    <div class="container">
-        <h2 class="section-title">Як ми працюємо</h2>
-        <div class="process-grid">
-            <div class="process-step">
-                <span class="step-number">01</span>
-                <h3>Бриф</h3>
-                <p>Обговорюємо продукт, цілі та цільову аудиторію (15 хв)</p>
-            </div>
-            <div class="process-step">
-                <span class="step-number">02</span>
-                <h3>Концепт</h3>
-                <p>Пропоную 2-3 ідеї відео на основі трендів (24 год)</p>
-            </div>
-            <div class="process-step">
-                <span class="step-number">03</span>
-                <h3>Зйомка</h3>
-                <p>Створюю контент з вашим продуктом (1 день)</p>
-            </div>
-            <div class="process-step">
-                <span class="step-number">04</span>
-                <h3>Готово</h3>
-                <p>Отримуєте готове відео в форматі Reels/TikTok (48 год)</p>
-            </div>
-        </div>
-    </div>
+<section class="band" id="works" aria-labelledby="works-title">
+<span id="portfolio"></span>
+<div class="wrap">
+<div class="shead">
+<div><h2 id="works-title">Відео для брендів</h2><p class="sub">23 ролики у форматі Reels: від AI-польоту над хмарами для Gerdan Jewelry до сюжету з бальзамом для губ Genabelle.</p></div>
+<div class="tabs" role="group" aria-label="Категорія відео" hidden><button type="button" aria-pressed="true" data-cat="all">Всі</button><button type="button" aria-pressed="false" data-cat="plot">Сюжетні</button><button type="button" aria-pressed="false" data-cat="ugc">Beauty</button><button type="button" aria-pressed="false" data-cat="fashion">Fashion</button></div>
+</div>
+<div class="spread" id="videos" data-limit="9">
+<figure class="vcard big" data-cat="plot" data-preview>
+<div class="vid">
+<img src="assets/video/gerdan_ai_sky/poster-720.webp" srcset="assets/video/gerdan_ai_sky/poster-480.webp 480w, assets/video/gerdan_ai_sky/poster-720.webp 720w" sizes="(max-width: 760px) calc(100vw - 32px), 562px" width="720" height="1290" alt="AI-відео: дівчина летить крізь хмари з пакетом Gerdan" loading="lazy" decoding="async">
+<a class="vplay" href="assets/video/gerdan_ai_sky/video.mp4" aria-label="Дивитись зі звуком: Gerdan Jewelry, AI-відео: політ над хмарами з прикрасами, 0:15" data-dur="0:15"><span class="vdur vdur--idle" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 1.2v9.6L10.6 6z" fill="currentColor"/></svg>0:15</span></a>
+</div>
+<figcaption><b>Gerdan Jewelry</b> <span>AI-відео: політ над хмарами з прикрасами</span></figcaption>
+</figure>
+<figure class="vcard" data-cat="ugc">
+<div class="vid">
+<img src="assets/video/neverti_blysk/poster-480.webp" srcset="assets/video/neverti_blysk/poster-480.webp 480w, assets/video/neverti_blysk/poster-720.webp 720w" sizes="(max-width: 760px) calc(50vw - 22px), 271px" width="480" height="846" alt="Кадр із відео для Neverti: блиск для губ" loading="lazy" decoding="async">
+<a class="vplay" href="assets/video/neverti_blysk/video.mp4" aria-label="Дивитись зі звуком: Neverti, UGC · блиск для губ, 0:28" data-dur="0:28"><span class="vdur vdur--idle" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 1.2v9.6L10.6 6z" fill="currentColor"/></svg>0:28</span></a>
+</div>
+<figcaption><b>Neverti</b> <span>UGC · блиск для губ</span></figcaption>
+</figure>
+<figure class="vcard" data-cat="plot">
+<div class="vid">
+<img src="assets/video/bogenia_spf_2/poster-480.webp" srcset="assets/video/bogenia_spf_2/poster-480.webp 480w, assets/video/bogenia_spf_2/poster-720.webp 720w" sizes="(max-width: 760px) calc(50vw - 22px), 271px" width="480" height="848" alt="Кадр із відео для Bogenia: SPF-крем" loading="lazy" decoding="async">
+<a class="vplay" href="assets/video/bogenia_spf_2/video.mp4" aria-label="Дивитись зі звуком: Bogenia, Сюжет · SPF-крем, 0:16" data-dur="0:16"><span class="vdur vdur--idle" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 1.2v9.6L10.6 6z" fill="currentColor"/></svg>0:16</span></a>
+</div>
+<figcaption><b>Bogenia</b> <span>Сюжет · SPF-крем</span></figcaption>
+</figure>
+<figure class="vcard" data-cat="plot">
+<div class="vid">
+<img src="assets/video/gerdan_robber/poster-480.webp" srcset="assets/video/gerdan_robber/poster-480.webp 480w, assets/video/gerdan_robber/poster-720.webp 720w" sizes="(max-width: 760px) calc(50vw - 22px), 271px" width="480" height="846" alt="Кадр із відео для Gerdan Jewelry: прикраси" loading="lazy" decoding="async">
+<a class="vplay" href="assets/video/gerdan_robber/video.mp4" aria-label="Дивитись зі звуком: Gerdan Jewelry, Сюжет · прикраси, 0:21" data-dur="0:21"><span class="vdur vdur--idle" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 1.2v9.6L10.6 6z" fill="currentColor"/></svg>0:21</span></a>
+</div>
+<figcaption><b>Gerdan Jewelry</b> <span>Сюжет · прикраси</span></figcaption>
+</figure>
+<figure class="vcard" data-cat="plot">
+<div class="vid">
+<img src="assets/video/genabelle_balsam_robber/poster-480.webp" srcset="assets/video/genabelle_balsam_robber/poster-480.webp 480w, assets/video/genabelle_balsam_robber/poster-720.webp 720w" sizes="(max-width: 760px) calc(50vw - 22px), 271px" width="480" height="822" alt="Кадр із відео для Genabelle: бальзам для губ" loading="lazy" decoding="async">
+<a class="vplay" href="assets/video/genabelle_balsam_robber/video.mp4" aria-label="Дивитись зі звуком: Genabelle, Сюжет · бальзам для губ, 0:39" data-dur="0:39"><span class="vdur vdur--idle" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 1.2v9.6L10.6 6z" fill="currentColor"/></svg>0:39</span></a>
+</div>
+<figcaption><b>Genabelle</b> <span>Сюжет · бальзам для губ</span></figcaption>
+</figure>
+<figure class="vcard" data-cat="ugc">
+<div class="vid">
+<img src="assets/video/whiteandwhite/poster-480.webp" srcset="assets/video/whiteandwhite/poster-480.webp 480w, assets/video/whiteandwhite/poster-720.webp 720w" sizes="(max-width: 760px) calc(50vw - 22px), 271px" width="480" height="842" alt="Кадр із відео для White &amp; White: стоматологія" loading="lazy" decoding="async">
+<a class="vplay" href="assets/video/whiteandwhite/video.mp4" aria-label="Дивитись зі звуком: White &amp; White, UGC · стоматологія, 1:27" data-dur="1:27"><span class="vdur vdur--idle" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 1.2v9.6L10.6 6z" fill="currentColor"/></svg>1:27</span></a>
+</div>
+<figcaption><b>White &amp; White</b> <span>UGC · стоматологія</span></figcaption>
+</figure>
+<figure class="vcard" data-cat="plot">
+<div class="vid">
+<img src="assets/video/neverti_praga_pudra/poster-480.webp" srcset="assets/video/neverti_praga_pudra/poster-480.webp 480w, assets/video/neverti_praga_pudra/poster-720.webp 720w" sizes="(max-width: 760px) calc(50vw - 22px), 271px" width="480" height="854" alt="Кадр із відео для Neverti: пудра" loading="lazy" decoding="async">
+<a class="vplay" href="assets/video/neverti_praga_pudra/video.mp4" aria-label="Дивитись зі звуком: Neverti, Сюжет · пудра, 0:21" data-dur="0:21"><span class="vdur vdur--idle" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 1.2v9.6L10.6 6z" fill="currentColor"/></svg>0:21</span></a>
+</div>
+<figcaption><b>Neverti</b> <span>Сюжет · пудра</span></figcaption>
+</figure>
+<figure class="vcard" data-cat="plot">
+<div class="vid">
+<img src="assets/video/bogenia_shampoo/poster-480.webp" srcset="assets/video/bogenia_shampoo/poster-480.webp 480w, assets/video/bogenia_shampoo/poster-720.webp 720w" sizes="(max-width: 760px) calc(50vw - 22px), 271px" width="480" height="850" alt="Кадр із відео для Bogenia: догляд за волоссям" loading="lazy" decoding="async">
+<a class="vplay" href="assets/video/bogenia_shampoo/video.mp4" aria-label="Дивитись зі звуком: Bogenia, Сюжет · догляд за волоссям, 0:44" data-dur="0:44"><span class="vdur vdur--idle" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 1.2v9.6L10.6 6z" fill="currentColor"/></svg>0:44</span></a>
+</div>
+<figcaption><b>Bogenia</b> <span>Сюжет · догляд за волоссям</span></figcaption>
+</figure>
+<figure class="vcard" data-cat="fashion">
+<div class="vid">
+<img src="assets/video/lifestyle_clothes_wawel/poster-480.webp" srcset="assets/video/lifestyle_clothes_wawel/poster-480.webp 480w, assets/video/lifestyle_clothes_wawel/poster-720.webp 720w" sizes="(max-width: 760px) calc(50vw - 22px), 271px" width="480" height="852" alt="Кадр із fashion-рілса Діани: власний образ" loading="lazy" decoding="async">
+<a class="vplay" href="assets/video/lifestyle_clothes_wawel/video.mp4" aria-label="Дивитись зі звуком: Особистий рілс, Fashion · власний образ, 0:16" data-dur="0:16"><span class="vdur vdur--idle" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 1.2v9.6L10.6 6z" fill="currentColor"/></svg>0:16</span></a>
+</div>
+<figcaption><b>Особистий рілс</b> <span>Fashion · власний образ</span></figcaption>
+</figure>
+<figure class="vcard" data-cat="plot">
+<div class="vid">
+<img src="assets/video/bogenia_peel_gel/poster-480.webp" srcset="assets/video/bogenia_peel_gel/poster-480.webp 480w, assets/video/bogenia_peel_gel/poster-720.webp 720w" sizes="(max-width: 760px) calc(50vw - 22px), 271px" width="480" height="850" alt="Кадр із відео для Bogenia: скраб для обличчя" loading="lazy" decoding="async">
+<a class="vplay" href="assets/video/bogenia_peel_gel/video.mp4" aria-label="Дивитись зі звуком: Bogenia, Сюжет · скраб для обличчя, 0:44" data-dur="0:44"><span class="vdur vdur--idle" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 1.2v9.6L10.6 6z" fill="currentColor"/></svg>0:44</span></a>
+</div>
+<figcaption><b>Bogenia</b> <span>Сюжет · скраб для обличчя</span></figcaption>
+</figure>
+<figure class="vcard" data-cat="ugc">
+<div class="vid">
+<img src="assets/video/bogenia_dubai_krem/poster-480.webp" srcset="assets/video/bogenia_dubai_krem/poster-480.webp 480w, assets/video/bogenia_dubai_krem/poster-720.webp 720w" sizes="(max-width: 760px) calc(50vw - 22px), 271px" width="480" height="1044" alt="Кадр із відео для Bogenia: креми для рук" loading="lazy" decoding="async">
+<a class="vplay" href="assets/video/bogenia_dubai_krem/video.mp4" aria-label="Дивитись зі звуком: Bogenia, UGC · креми для рук, 0:56" data-dur="0:56"><span class="vdur vdur--idle" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 1.2v9.6L10.6 6z" fill="currentColor"/></svg>0:56</span></a>
+</div>
+<figcaption><b>Bogenia</b> <span>UGC · креми для рук</span></figcaption>
+</figure>
+<figure class="vcard" data-cat="ugc">
+<div class="vid">
+<img src="assets/video/neverti_matova_pomada/poster-480.webp" srcset="assets/video/neverti_matova_pomada/poster-480.webp 480w, assets/video/neverti_matova_pomada/poster-720.webp 720w" sizes="(max-width: 760px) calc(50vw - 22px), 271px" width="480" height="852" alt="Кадр із відео для Neverti: матова помада" loading="lazy" decoding="async">
+<a class="vplay" href="assets/video/neverti_matova_pomada/video.mp4" aria-label="Дивитись зі звуком: Neverti, UGC · матова помада, 0:45" data-dur="0:45"><span class="vdur vdur--idle" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 1.2v9.6L10.6 6z" fill="currentColor"/></svg>0:45</span></a>
+</div>
+<figcaption><b>Neverti</b> <span>UGC · матова помада</span></figcaption>
+</figure>
+<figure class="vcard" data-cat="ugc">
+<div class="vid">
+<img src="assets/video/bogenia_spf/poster-480.webp" srcset="assets/video/bogenia_spf/poster-480.webp 480w, assets/video/bogenia_spf/poster-720.webp 720w" sizes="(max-width: 760px) calc(50vw - 22px), 271px" width="480" height="848" alt="Кадр із відео для Bogenia: SPF-крем" loading="lazy" decoding="async">
+<a class="vplay" href="assets/video/bogenia_spf/video.mp4" aria-label="Дивитись зі звуком: Bogenia, UGC · SPF-крем, 0:26" data-dur="0:26"><span class="vdur vdur--idle" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 1.2v9.6L10.6 6z" fill="currentColor"/></svg>0:26</span></a>
+</div>
+<figcaption><b>Bogenia</b> <span>UGC · SPF-крем</span></figcaption>
+</figure>
+<figure class="vcard" data-cat="ugc">
+<div class="vid">
+<img src="assets/video/genabelle_3_in_1/poster-480.webp" srcset="assets/video/genabelle_3_in_1/poster-480.webp 480w, assets/video/genabelle_3_in_1/poster-720.webp 720w" sizes="(max-width: 760px) calc(50vw - 22px), 271px" width="480" height="838" alt="Кадр із відео для Genabelle: догляд за обличчям" loading="lazy" decoding="async">
+<a class="vplay" href="assets/video/genabelle_3_in_1/video.mp4" aria-label="Дивитись зі звуком: Genabelle, UGC · догляд за обличчям, 0:52" data-dur="0:52"><span class="vdur vdur--idle" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 1.2v9.6L10.6 6z" fill="currentColor"/></svg>0:52</span></a>
+</div>
+<figcaption><b>Genabelle</b> <span>UGC · догляд за обличчям</span></figcaption>
+</figure>
+<figure class="vcard" data-cat="ugc">
+<div class="vid">
+<img src="assets/video/neverti_balsam/poster-480.webp" srcset="assets/video/neverti_balsam/poster-480.webp 480w, assets/video/neverti_balsam/poster-720.webp 720w" sizes="(max-width: 760px) calc(50vw - 22px), 271px" width="480" height="846" alt="Кадр із відео для Neverti: помада-бальзам" loading="lazy" decoding="async">
+<a class="vplay" href="assets/video/neverti_balsam/video.mp4" aria-label="Дивитись зі звуком: Neverti, UGC · помада-бальзам, 0:46" data-dur="0:46"><span class="vdur vdur--idle" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 1.2v9.6L10.6 6z" fill="currentColor"/></svg>0:46</span></a>
+</div>
+<figcaption><b>Neverti</b> <span>UGC · помада-бальзам</span></figcaption>
+</figure>
+<figure class="vcard" data-cat="ugc">
+<div class="vid">
+<img src="assets/video/bodenia_blysk/poster-480.webp" srcset="assets/video/bodenia_blysk/poster-480.webp 480w, assets/video/bodenia_blysk/poster-720.webp 720w" sizes="(max-width: 760px) calc(50vw - 22px), 271px" width="480" height="848" alt="Кадр із відео для Bogenia: блиск для губ" loading="lazy" decoding="async">
+<a class="vplay" href="assets/video/bodenia_blysk/video.mp4" aria-label="Дивитись зі звуком: Bogenia, UGC · блиск для губ, 0:38" data-dur="0:38"><span class="vdur vdur--idle" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 1.2v9.6L10.6 6z" fill="currentColor"/></svg>0:38</span></a>
+</div>
+<figcaption><b>Bogenia</b> <span>UGC · блиск для губ</span></figcaption>
+</figure>
+<figure class="vcard" data-cat="fashion">
+<div class="vid">
+<img src="assets/video/flat_jump_clothes/poster-480.webp" srcset="assets/video/flat_jump_clothes/poster-480.webp 480w, assets/video/flat_jump_clothes/poster-720.webp 720w" sizes="(max-width: 760px) calc(50vw - 22px), 271px" width="480" height="848" alt="Кадр із fashion-рілса Діани: Get Ready With Me" loading="lazy" decoding="async">
+<a class="vplay" href="assets/video/flat_jump_clothes/video.mp4" aria-label="Дивитись зі звуком: Особистий рілс, Fashion · Get Ready With Me, 0:08" data-dur="0:08"><span class="vdur vdur--idle" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 1.2v9.6L10.6 6z" fill="currentColor"/></svg>0:08</span></a>
+</div>
+<figcaption><b>Особистий рілс</b> <span>Fashion · Get Ready With Me</span></figcaption>
+</figure>
+<figure class="vcard" data-cat="fashion">
+<div class="vid">
+<img src="assets/video/parking_clothes/poster-480.webp" srcset="assets/video/parking_clothes/poster-480.webp 480w, assets/video/parking_clothes/poster-720.webp 720w" sizes="(max-width: 760px) calc(50vw - 22px), 271px" width="480" height="852" alt="Кадр із fashion-рілса Діани: спортивний костюм" loading="lazy" decoding="async">
+<a class="vplay" href="assets/video/parking_clothes/video.mp4" aria-label="Дивитись зі звуком: Особистий рілс, Fashion · спортивний костюм, 0:17" data-dur="0:17"><span class="vdur vdur--idle" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 1.2v9.6L10.6 6z" fill="currentColor"/></svg>0:17</span></a>
+</div>
+<figcaption><b>Особистий рілс</b> <span>Fashion · спортивний костюм</span></figcaption>
+</figure>
+<figure class="vcard" data-cat="fashion">
+<div class="vid">
+<img src="assets/video/lifestyle_clothes/poster-480.webp" srcset="assets/video/lifestyle_clothes/poster-480.webp 480w, assets/video/lifestyle_clothes/poster-720.webp 720w" sizes="(max-width: 760px) calc(50vw - 22px), 271px" width="480" height="856" alt="Кадр із fashion-рілса Діани: кілька образів" loading="lazy" decoding="async">
+<a class="vplay" href="assets/video/lifestyle_clothes/video.mp4" aria-label="Дивитись зі звуком: Особистий рілс, Fashion · кілька образів, 0:07" data-dur="0:07"><span class="vdur vdur--idle" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 1.2v9.6L10.6 6z" fill="currentColor"/></svg>0:07</span></a>
+</div>
+<figcaption><b>Особистий рілс</b> <span>Fashion · кілька образів</span></figcaption>
+</figure>
+<figure class="vcard" data-cat="fashion">
+<div class="vid">
+<img src="assets/video/lifestyle_clothes_yellow/poster-480.webp" srcset="assets/video/lifestyle_clothes_yellow/poster-480.webp 480w, assets/video/lifestyle_clothes_yellow/poster-720.webp 720w" sizes="(max-width: 760px) calc(50vw - 22px), 271px" width="480" height="850" alt="Кадр із fashion-рілса Діани: костюм" loading="lazy" decoding="async">
+<a class="vplay" href="assets/video/lifestyle_clothes_yellow/video.mp4" aria-label="Дивитись зі звуком: Особистий рілс, Fashion · костюм, 0:18" data-dur="0:18"><span class="vdur vdur--idle" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 1.2v9.6L10.6 6z" fill="currentColor"/></svg>0:18</span></a>
+</div>
+<figcaption><b>Особистий рілс</b> <span>Fashion · костюм</span></figcaption>
+</figure>
+<figure class="vcard" data-cat="fashion">
+<div class="vid">
+<img src="assets/video/lifestyle_clothes_2/poster-480.webp" srcset="assets/video/lifestyle_clothes_2/poster-480.webp 480w, assets/video/lifestyle_clothes_2/poster-720.webp 720w" sizes="(max-width: 760px) calc(50vw - 22px), 271px" width="480" height="846" alt="Кадр із fashion-рілса Діани: образ" loading="lazy" decoding="async">
+<a class="vplay" href="assets/video/lifestyle_clothes_2/video.mp4" aria-label="Дивитись зі звуком: Особистий рілс, Fashion · образ, 0:09" data-dur="0:09"><span class="vdur vdur--idle" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 1.2v9.6L10.6 6z" fill="currentColor"/></svg>0:09</span></a>
+</div>
+<figcaption><b>Особистий рілс</b> <span>Fashion · образ</span></figcaption>
+</figure>
+<figure class="vcard" data-cat="fashion">
+<div class="vid">
+<img src="assets/video/lifestyle_kopalniku/poster-480.webp" srcset="assets/video/lifestyle_kopalniku/poster-480.webp 480w, assets/video/lifestyle_kopalniku/poster-720.webp 720w" sizes="(max-width: 760px) calc(50vw - 22px), 271px" width="480" height="640" alt="Кадр із fashion-рілса Діани: купальники" loading="lazy" decoding="async">
+<a class="vplay" href="assets/video/lifestyle_kopalniku/video.mp4" aria-label="Дивитись зі звуком: Особистий рілс, Fashion · купальники, 0:26" data-dur="0:26"><span class="vdur vdur--idle" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 1.2v9.6L10.6 6z" fill="currentColor"/></svg>0:26</span></a>
+</div>
+<figcaption><b>Особистий рілс</b> <span>Fashion · купальники</span></figcaption>
+</figure>
+<figure class="vcard" data-cat="fashion">
+<div class="vid">
+<img src="assets/video/losyny/poster-480.webp" srcset="assets/video/losyny/poster-480.webp 480w, assets/video/losyny/poster-720.webp 720w" sizes="(max-width: 760px) calc(50vw - 22px), 271px" width="480" height="848" alt="Кадр із fashion-рілса Діани: лосини" loading="lazy" decoding="async">
+<a class="vplay" href="assets/video/losyny/video.mp4" aria-label="Дивитись зі звуком: Fashion-рілс, лосини, 0:25" data-dur="0:25"><span class="vdur vdur--idle" aria-hidden="true"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 1.2v9.6L10.6 6z" fill="currentColor"/></svg>0:25</span></a>
+</div>
+<figcaption><b>Fashion-рілс</b> <span>лосини</span></figcaption>
+</figure>
+</div>
+<div class="more"><button type="button" class="btn btn--line" data-more hidden>Показати всі 23 ролики</button><a class="tlink" href="https://ig.me/m/diana.tsiolkovska" target="_blank" rel="noopener" data-cta="works_direct">Хочете таке відео? Напишіть у Direct</a></div>
+</div>
 </section>
 
-<section id="reviews" class="section">
-    <div class="container">
-        <h2 class="section-title">Клієнти говорять</h2>
-        <div class="reviews-wrapper-relative">
-            <button class="slider-arrow prev-arrow" aria-label="Назад">
-                <svg viewBox="0 0 24 24"><path d="M15.41,16.58L10.83,12L15.41,7.41L14,6L8,12L14,18L15.41,16.58Z"/></svg>
-            </button>
-
-            <div class="reviews-slider"></div>
-
-            <button class="slider-arrow next-arrow" aria-label="Вперед">
-                <svg viewBox="0 0 24 24"><path d="M8.59,16.58L13.17,12L8.59,7.41L10,6L16,12L10,18L8.59,16.58Z"/></svg>
-            </button>
-        </div>
-    </div>
+<section class="band band--flush" id="process" aria-labelledby="process-title">
+<div class="wrap">
+<div class="shead"><h2 id="process-title">Як ми працюємо</h2></div>
+<div class="times">
+<div><b>15 хв</b><h3>Бриф</h3><p>Обговорюємо продукт, цілі та цільову аудиторію.</p></div>
+<div><b>24 год</b><h3>Концепт</h3><p>Пропоную 2–3 ідеї відео на основі трендів.</p></div>
+<div><b>1 день</b><h3>Зйомка</h3><p>Створюю контент з вашим продуктом.</p></div>
+<div><b>48 год</b><h3>Готово</h3><p>Отримуєте готове відео в форматі Reels/TikTok. Відлік 48 годин іде від отримання товару.</p></div>
+</div>
+</div>
 </section>
 
-<section class="section">
-    <div class="container">
-        <h2 class="section-title">Послуги</h2>
-        <div class="services-grid">
-            <div class="service-card">
-                <span class="price-badge">Ціна в Direct</span>
-                <div class="service-icon-bg">
-                    <svg viewBox="0 0 24 24"><path d="M17,10.5V7A1,1 0 0,0 16,6H4A1,1 0 0,0 3,7V17A1,1 0 0,0 4,18H16A1,1 0 0,0 17,17V13.5L21,17.5V6.5L17,10.5Z" /></svg>
-                </div>
-                <div>
-                    <h3 class="service-title">UGC Storytelling</h3>
-                    <p class="service-desc">Сюжетні відео, що залучають: від розпаковки до емоційного огляду. Сценарій, зйомка та трендовий монтаж.</p>
-                </div>
-                <a href="https://ig.me/m/diana.tsiolkovska"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   class="service-btn">
-                    Обговорити проєкт <span class="arrow-icon" aria-hidden="true">→</span>
-                </a>
-            </div>
-
-            <div class="service-card">
-                <span class="price-badge">Ціна в Direct</span>
-                <div class="service-icon-bg">
-                    <svg viewBox="0 0 24 24"><path d="M7.5,5.6L5,0L2.5,5.6L0,8L2.5,10.4L5,16L7.5,10.4L10,8L7.5,5.6M19,16L17.5,19L19,22L20.5,19L22,16L20.5,13L19,10L17.5,13L19,16M13,8L11.5,13L10,18L11.5,23L13,18L14.5,13L16,8L14.5,3L13,8Z" /></svg>
-                </div>
-                <div>
-                    <h3 class="service-title">AI Creative</h3>
-                    <p class="service-desc">Wow-контент майбутнього: заміна фону, AI-аватари та футуристичні ефекти, які неможливо прогорнути.</p>
-                </div>
-                <a href="https://ig.me/m/diana.tsiolkovska"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   class="service-btn">
-                    Обговорити проєкт <span class="arrow-icon" aria-hidden="true">→</span>
-                </a>
-            </div>
-
-            <div class="service-card">
-                <span class="price-badge">Ціна в Direct</span>
-                <div class="service-icon-bg">
-                    <svg viewBox="0 0 24 24"><path d="M12,16L19.36,10.27L21,9L12,2L3,9L4.63,10.27M12,18.54L4.62,12.81L3,14.07L12,21.07L21,14.07L19.37,12.8L12,18.54Z" /></svg>
-                </div>
-                <div>
-                    <h3 class="service-title">Контент "Під ключ"</h3>
-                    <p class="service-desc">Повний цикл виробництва для вашого бренду: стратегія, серія роликів та 2 раунди правок.</p>
-                </div>
-                <a href="https://ig.me/m/diana.tsiolkovska"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   class="service-btn">
-                    Дізнатися вартість <span class="arrow-icon" aria-hidden="true">→</span>
-                </a>
-            </div>
-
-            <div class="service-card">
-                <span class="price-badge">Ціна в Direct</span>
-                <div class="service-icon-bg">
-                    <svg viewBox="0 0 24 24"><path d="M12,17.27L18.18,21L16.54,13.97L22,9.24L14.81,8.62L12,2L9.19,8.62L2,9.24L7.45,13.97L5.82,21L12,17.27Z" /></svg>
-                </div>
-                <div>
-                    <h3 class="service-title">Моделінг</h3>
-                    <p class="service-desc">Професійна робота в кадрі для каталогів та кампейнів. 7 років досвіду для ідеального результату.</p>
-                </div>
-                <a href="https://ig.me/m/diana.tsiolkovska"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   class="service-btn">
-                    Отримати консультацію <span class="arrow-icon" aria-hidden="true">→</span>
-                </a>
-            </div>
-        </div>
-    </div>
+<section class="band" id="services" aria-labelledby="services-title">
+<div class="wrap">
+<div class="shead"><div><h2 id="services-title">Послуги</h2><p class="sub">Точний кошторис під ваш продукт надсилаю в Direct.</p></div></div>
+<div class="menu">
+<div><h3>UGC-сюжет</h3><p>Сюжетне відео: від розпаковки до емоційного огляду. Сценарій, зйомка, трендовий монтаж.</p><a class="plink" href="https://ig.me/m/diana.tsiolkovska" target="_blank" rel="noopener" data-cta="service_ugc" aria-label="Ціна на UGC-сюжет в Direct">Ціна в Direct</a></div>
+<div><h3>AI-креатив</h3><p>Заміна фону, AI-аватари й сцени, які не зняти камерою, як політ над хмарами з прикрасами Gerdan Jewelry.</p><a class="plink" href="https://ig.me/m/diana.tsiolkovska" target="_blank" rel="noopener" data-cta="service_ai" aria-label="Ціна на AI-креатив в Direct">Ціна в Direct</a></div>
+<div><h3>Контент під ключ</h3><p>Стратегія, серія роликів і 2 раунди правок для кампанії.</p><a class="plink" href="https://ig.me/m/diana.tsiolkovska" target="_blank" rel="noopener" data-cta="service_turnkey" aria-label="Ціна на контент під ключ в Direct">Ціна в Direct</a></div>
+<div><h3>Моделінг</h3><p>Робота в кадрі для каталогів і кампейнів.</p><a class="plink" href="https://ig.me/m/diana.tsiolkovska" target="_blank" rel="noopener" data-cta="service_modeling" aria-label="Ціна на моделінг в Direct">Ціна в Direct</a></div>
+</div>
+</div>
 </section>
 
-<section id="guarantee" class="section">
-    <div class="container">
-        <div class="guarantee-wrapper">
-            <h2 class="guarantee-title">Моя гарантія</h2>
-            <div class="guarantee-grid">
-                <div class="guarantee-item">
-                    <svg class="guarantee-icon" viewBox="0 0 24 24"><path d="M9,20.42L2.79,14.21L5.62,11.38L9,14.77L18.88,4.88L21.71,7.71L9,20.42Z" /></svg>
-                    <h3>Результат</h3>
-                    <p>Якщо результат не відповідає погодженому брифу — безкоштовне доопрацювання або повернення коштів</p>
-                </div>
-                <div class="guarantee-item">
-                    <svg class="guarantee-icon" viewBox="0 0 24 24"><path d="M19,3H5C3.89,3 3,3.89 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V5C21,3.89 20.1,3 19,3M19,5V19H5V5H19M16.5,16.25L19,14.75V18.25L16.5,16.75M7.5,7.75L5,9.25V5.75L7.5,7.25M12,9A3,3 0 0,1 15,12A3,3 0 0,1 12,15A3,3 0 0,1 9,12A3,3 0 0,1 12,9Z" /></svg>
-                    <h3>2 раунди правок</h3>
-                    <p>Коригую відео, поки не будете на 100% задоволені</p>
-                </div>
-                <div class="guarantee-item">
-                    <svg class="guarantee-icon" viewBox="0 0 24 24"><path d="M12,20A8,8 0 0,0 20,12A8,8 0 0,0 12,4A8,8 0 0,0 4,12A8,8 0 0,0 12,20M12,2A10,10 0 0,1 22,12A10,10 0 0,1 12,22C6.47,22 2,17.5 2,12A10,10 0 0,1 12,2M12.5,7V12.25L17,14.92L16.25,16.15L11,13V7H12.5Z" /></svg>
-                    <h3>Доставка в термін</h3>
-                    <p>Готове відео точно за 48 годин або компенсую затримку</p>
-                </div>
-            </div>
-        </div>
-    </div>
+<section class="band band--flush" id="guarantee" aria-labelledby="guarantee-title">
+<div class="wrap">
+<div class="shead"><h2 id="guarantee-title">Моя гарантія</h2></div>
+<div class="guar">
+<div><h3>Результат</h3><p>Якщо результат не відповідає погодженому брифу — безкоштовне доопрацювання або повернення коштів.</p></div>
+<div><h3>2 раунди правок</h3><p>Коригую відео, поки не будете на 100% задоволені.</p></div>
+<div><h3>Доставка в термін</h3><p>Готове відео точно за 48 годин або компенсую затримку.</p></div>
+</div>
+</div>
 </section>
 
-<section id="faq" class="section">
-    <div class="container">
-        <h2 class="section-title">Часті запитання</h2>
-        <div class="faq-list">
-            <details class="faq-item">
-                <summary>Скільки коштує одне відео?</summary>
-                <div class="pricing-list">
-                    <div class="pricing-items">
-                        <div class="pricing-item">
-                            <div class="pricing-item-icon">
-                                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
-                                    <path d="M7 2h10v2H7zm0 18h10v2H7zm-2-4h2v4H5zm14 0h2v4h-2zM3 8h18v8H3z" fill="currentColor"/>
-                                </svg>
-                            </div>
-                            <div class="pricing-item-content">
-                                <div class="pricing-item-title">1. UGC огляд на продукт (розпаковка)</div>
-                                <div class="pricing-item-desc">Коротке динамічне відео: розпаковка, перші враження і демонстрація ключових характеристик.</div>
-                            </div>
-                        </div>
-
-                        <div class="pricing-item">
-                            <div class="pricing-item-icon">
-                                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
-                                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" fill="currentColor"/>
-                                </svg>
-                            </div>
-                            <div class="pricing-item-content">
-                                <div class="pricing-item-title">2. UGC сюжетне відео</div>
-                                <div class="pricing-item-desc">Сюжетна історія, режисура, прості переходи і монтаж під трендову музику.</div>
-                            </div>
-                        </div>
-
-                        <div class="pricing-item">
-                            <div class="pricing-item-icon">
-                                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
-                                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm3.5-9c.83 0 1.5-.67 1.5-1.5S16.33 8 15.5 8 14 8.67 14 9.5s.67 1.5 1.5 1.5zm-7 0c.83 0 1.5-.67 1.5-1.5S9.33 8 8.5 8 7 8.67 7 9.5 7.67 11 8.5 11zm3.5 6.5c2.33 0 4.31-1.46 5.11-3.5H6.89c.8 2.04 2.78 3.5 5.11 3.5z" fill="currentColor"/>
-                                </svg>
-                            </div>
-                            <div class="pricing-item-content">
-                                <div class="pricing-item-title">3. AI Креатив</div>
-                                <div class="pricing-item-desc">Ефекти з допомогою AI: заміна фону, генерація переходів, AI-еталони. Підходить для wow-ефекту.</div>
-                            </div>
-                        </div>
-
-                        <div class="pricing-item">
-                            <div class="pricing-item-icon">
-                                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
-                                    <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 9.5c0 .83-.67 1.5-1.5 1.5S11 13.33 11 12.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5zm5 0c0 .83-.67 1.5-1.5 1.5s-1.5-.67-1.5-1.5.67-1.5 1.5-1.5 1.5.67 1.5 1.5zM8.5 12.5c0 .83-.67 1.5-1.5 1.5s-1.5-.67-1.5-1.5.67-1.5 1.5-1.5 1.5.67 1.5 1.5z" fill="currentColor"/>
-                                </svg>
-                            </div>
-                            <div class="pricing-item-content">
-                                <div class="pricing-item-title">4. Контент під ключ</div>
-                                <div class="pricing-item-desc">Пакетна пропозиція: сценарій, зйомка, монтаж, підбір звуку і 2 раунди правок. Оптимально для комплексної кампанії.</div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="pricing-note">
-                        <div class="pricing-note-icon">
-                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
-                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z" fill="currentColor"/>
-                            </svg>
-                        </div>
-                        <div class="pricing-note-text">Актуальні ціни та точний кошторис надсилаю в Direct — просто напишіть мені, і я підрахую вартість під ваш запит. Вона залежить від складності, тривалості і кількості відео, а також додаткових запитів (наприклад, локації, реквізит, додаткові правки).</div>
-                    </div>
-                </div>
-            </details>
-            <details class="faq-item">
-                <summary>Чи надаєте ви сценарії?</summary>
-                <div class="faq-content">
-                    <div class="faq-answer-block">
-                        <div>Так, я розробляю концепт на основі актуальних трендів та вашої ніші.</div>
-                        <ul class="faq-list-items">
-                            <li>Отримуєте 2-3 варіанти ідей</li>
-                            <li>Розробка перед зйомкою</li>
-                            <li>Узгодження з вами</li>
-                        </ul>
-                    </div>
-                </div>
-            </details>
-            <details class="faq-item">
-                <summary>Скільки правок включено?</summary>
-                <div class="faq-content">
-                    <div class="faq-answer-block">
-                        <ul class="faq-list-items">
-                            <li><strong>2 раунди правок</strong> включені в вартість безкоштовно</li>
-                            <li>Додаткові правки обговорюються окремо</li>
-                        </ul>
-                    </div>
-                </div>
-            </details>
-            <details class="faq-item">
-                <summary>Яка тривалість відео?</summary>
-                <div class="faq-content">
-                    <div class="faq-answer-block">
-                        <div>Стандартна тривалість:</div>
-                        <ul class="faq-list-items">
-                            <li><strong>15-60 секунд</strong> — оптимально для Reels/TikTok</li>
-                            <li>Інші формати за запитом</li>
-                        </ul>
-                    </div>
-                </div>
-            </details>
-            <details class="faq-item">
-                <summary>Чи обов’язково надсилати фізичний товар?</summary>
-                <div class="faq-content">
-                    <div class="faq-answer-block">
-                        <div><strong>Для створення якісного UGC-відео нам знадобиться ваш продукт.</strong></div>
-                        <div>
-                            <div class="faq-section-header">Альтернатива:</div>
-                            <ul class="faq-list-items">
-                                <li>Якщо немає можливості надіслати зразок, ми можемо створити AI-контент. Для цього потрібні якісні фото продукту — саме вони є фундаментом крутого фінального результату.</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </details>
-            <details class="faq-item">
-                <summary>Які формати відео ви надаєте?</summary>
-                <div class="faq-content">
-                    <div class="faq-answer-block">
-                        <div>Готові відео в стандартному форматі:</div>
-                        <ul class="faq-list-items">
-                            <li><strong>9:16 (vertical)</strong> — Instagram Reels, TikTok, YouTube Shorts</li>
-                            <li>Інші формати за попереднім запитом</li>
-                        </ul>
-                    </div>
-                </div>
-            </details>
-        </div>
-    </div>
+<section class="band band--flush" id="faq" aria-labelledby="faq-title">
+<div class="wrap faq">
+<h2 id="faq-title">Запитання</h2>
+<div>
+<details open><summary>Скільки коштує одне відео?</summary><p>Ціна залежить від складності, тривалості й кількості відео, а також від локацій і реквізиту. Напишіть у Direct, і я підрахую вартість під ваш запит.</p></details>
+<details><summary>Чи надаєте ви сценарії?</summary><p>Так. Пропоную 2–3 ідеї на основі трендів і вашої ніші, узгоджуємо до зйомки.</p></details>
+<details><summary>Скільки правок включено?</summary><p>2 раунди правок входять у вартість. Додаткові обговорюємо окремо.</p></details>
+<details><summary>Яка тривалість відео?</summary><p>Стандартна тривалість 15–60 секунд, оптимально для Reels і TikTok. Інші формати за запитом.</p></details>
+<details><summary>Чи обовʼязково надсилати товар?</summary><p>Для UGC потрібен продукт. Якщо надіслати зразок не вийде, можна зробити AI-контент за якісними фото продукту.</p></details>
+<details><summary>Які формати відео ви надаєте?</summary><p>9:16, вертикальні: Instagram Reels, TikTok, YouTube Shorts. Інші формати за попереднім запитом.</p></details>
+</div>
+</div>
 </section>
 
-<footer class="footer">
-    <div class="container">
+<section class="finale" aria-labelledby="final-title">
+<div class="wrap">
+<div><h2 id="final-title">Розкажіть про свій продукт</h2><p>Що продаєте і де покажете відео. Я запропоную ідеї й назву ціну.</p></div>
+<a class="btn btn--light" href="https://ig.me/m/diana.tsiolkovska" target="_blank" rel="noopener" data-cta="final_direct">Написати в Direct</a>
+</div>
+</section>
+</main>
 
-        <div class="footer-cta-card">
-            <h2 class="footer-title">Готові до співпраці?</h2>
-            <p class="footer-desc">Давайте створимо контент, який розірве охоплення.</p>
-
-            <div class="social-buttons">
-                <a href="https://instagram.com/diana.tsiolkovska"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   class="social-btn insta"
-                   aria-label="Перейти до Instagram">
-                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.8,2H16.2C19.4,2 22,4.6 22,7.8V16.2A5.8,5.8 0 0,1 16.2,22H7.8C4.6,22 2,19.4 2,16.2V7.8A5.8,5.8 0 0,1 7.8,2M7.6,4A3.6,3.6 0 0,0 4,7.6V16.4C4,18.39 5.61,20 7.6,20H16.4A3.6,3.6 0 0,0 20,16.4V7.6C20,5.61 18.39,4 16.4,4H7.6M17.25,5.5A1.25,1.25 0 0,1 18.5,6.75A1.25,1.25 0 0,1 17.25,8A1.25,1.25 0 0,1 16,6.75A1.25,1.25 0 0,1 17.25,5.5M12,7A5,5 0 0,1 17,12A5,5 0 0,1 12,17A5,5 0 0,1 7,12A5,5 0 0,1 12,7M12,9A3,3 0 0,0 9,12A3,3 0 0,0 12,15A3,3 0 0,0 15,12A3,3 0 0,0 12,9Z" /></svg>
-                </a>
-
-                <a href="https://t.me/diana_ugc"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   class="social-btn tg"
-                   aria-label="Перейти до Telegram">
-                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.78,18.65L10.06,14.42L17.74,7.5C18.08,7.19 17.67,7.04 17.22,7.31L7.74,13.3L3.64,12C2.76,11.75 2.75,11.14 3.84,10.7L19.81,4.54C20.54,4.21 21.24,4.72 20.96,5.84L18.24,18.65C18.05,19.56 17.5,19.78 16.74,19.36L12.6,16.3L10.61,18.23C10.38,18.46 10.19,18.65 9.78,18.65Z" /></svg>
-                </a>
-
-                <a href="mailto:tsiolkovskadiana@gmail.com"
-                   class="social-btn email"
-                   aria-label="Написати Email">
-                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20,8L12,13L4,8V6L12,11L20,6M20,4H4C2.89,4 2,4.89 2,6V18A2,2 0 0,0 4,20H20A2,2 0 0,0 22,18V6C22,4.89 21.11,4 20,4Z" /></svg>
-                </a>
-            </div>
-        </div>
-
-        <a href="guides/" class="footer-guides-link">
-            Безкоштовні AI-гайди з готовими промптами <span class="arrow-icon" aria-hidden="true">→</span>
-        </a>
-
-        <p class="copyright">© 2026 Diana Tsiolkovska | Designed with AI</p>
-    </div>
+<footer class="wrap">
+<nav class="foot-guides" aria-label="Безкоштовні AI-гайди">
+<span>Гайди з готовими промптами:</span>
+<a href="guides/avtovoronka/">Слово в коментарях — гайд у директ</a>
+<a href="guides/insert-yourself/">Встав себе в будь-яке відео</a>
+<a href="guides/rakursy/">Одне фото — 20 ракурсів</a>
+<a href="guides/ceiling-fall/">Жінка провалюється крізь стелю</a>
+</nav>
+<div class="foot">
+<span>© Diana Tsiolkovska</span>
+<a href="https://www.instagram.com/diana.tsiolkovska" target="_blank" rel="noopener" data-cta="footer_instagram">Instagram</a>
+<a href="https://t.me/diana_ugc" target="_blank" rel="noopener" data-cta="footer_telegram">Telegram</a>
+<a href="mailto:tsiolkovskadiana@gmail.com" data-cta="footer_email">tsiolkovskadiana@gmail.com</a>
+<a href="guides/">Безкоштовні AI-гайди</a>
+</div>
 </footer>
 
-<script type="module" src="src/js/main.js"></script>
-
+<script src="src/js/home.js" defer></script>
 </body>
 </html>

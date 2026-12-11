@@ -1,5 +1,6 @@
 /*
-  Homepage behaviour (design B): video cards, category tabs, «Показати всі», contact-click analytics.
+  Homepage behaviour (design B): video cards, category tabs, «Показати всі», reviews slider, logo line, contact-click
+  analytics.
   Classic script (no modules, no fetch), so it also works when index.html is opened from disk.
   Without JS every poster is visible and each card links to its mp4.
 
@@ -212,6 +213,53 @@
   document.addEventListener('visibilitychange', function () {
     if (document.hidden) cards.forEach(stopPreview);
   });
+
+  // Reviews slider, one review per view, no autoplay. Swipe and trackpad scrolling are native (scroll-snap); the
+  // buttons, dots and arrow keys scroll the track to a slide; the counter and dots follow the scroll position.
+  var rsl = document.querySelector('.rsl');
+  if (rsl) {
+    var rtrack = rsl.querySelector('.rtrack');
+    var slides = rtrack.children;
+    var dots = rsl.querySelectorAll('.rdots button');
+    var count = rsl.querySelector('.rcount span');
+    var cur = 0, target = null, ticking = false;
+    var pos = function (i) { return slides[i].offsetLeft - slides[0].offsetLeft; };
+    var at = function () {
+      var step = slides.length > 1 ? pos(1) : 1;
+      return Math.max(0, Math.min(slides.length - 1, Math.round(rtrack.scrollLeft / step)));
+    };
+    var go = function (i) {
+      target = (i + slides.length) % slides.length;
+      rtrack.scrollTo({ left: pos(target), behavior: calm.matches ? 'auto' : 'smooth' });
+    };
+    rtrack.addEventListener('scroll', function () {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(function () {
+        ticking = false;
+        var i = at();
+        if (target === i && Math.abs(rtrack.scrollLeft - pos(i)) < 2) target = null;
+        if (i === cur) return;
+        cur = i;
+        count.textContent = String(i + 1);
+        [].forEach.call(dots, function (d, k) { if (k === i) d.setAttribute('aria-current', 'true'); else d.removeAttribute('aria-current'); });
+      });
+    }, { passive: true });
+    // A finger or the wheel takes over from a button-started scroll
+    ['pointerdown', 'wheel'].forEach(function (t) { rtrack.addEventListener(t, function () { target = null; }, { passive: true }); });
+    rsl.addEventListener('click', function (e) {
+      var b = e.target.closest('button');
+      if (!b) return;
+      if (b.hasAttribute('data-go')) go(Number(b.getAttribute('data-go')));
+      else go((target === null ? cur : target) + Number(b.getAttribute('data-step')));
+    });
+    rsl.addEventListener('keydown', function (e) {
+      if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
+      e.preventDefault();
+      go((target === null ? cur : target) + (e.key === 'ArrowRight' ? 1 : -1));
+    });
+    rsl.setAttribute('data-on', '');
+  }
 
   // Category tabs and «Показати всі»: the first `limit` cards show under «Всі» until the visitor asks for more.
   var spread = document.getElementById('videos');

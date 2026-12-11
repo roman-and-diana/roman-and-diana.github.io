@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Одне фото — кіно з конем: промпти для Nano Banana Pro і Seedance 2.0 | Diana Tsiolkovska</title>
+<title>Кіно з конем: промпти для Nano Banana Pro і Seedance 2.0</title>
 <meta name="description" content="Стартовий кадр у Nano Banana Pro і 15-секундне кінематографічне відео з конем у Seedance 2.0. Два готові промпти англійською, таймлайн і швидкі фікси.">
 <link rel="canonical" href="https://diana-creator.site/guides/kino-z-konem/">
-<meta name="theme-color" content="#03000a">
+<meta name="theme-color" content="#ffffff">
 
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://diana-creator.site/guides/kino-z-konem/">
@@ -15,6 +15,8 @@
 <meta property="og:image" content="https://diana-creator.site/guides/kino-z-konem/images/start-frame.jpg">
 <meta property="og:locale" content="uk_UA">
 <meta property="og:site_name" content="Diana Tsiolkovska">
+<meta property="article:published_time" content="2026-10-08">
+<meta property="article:modified_time" content="2026-12-11">
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Одне фото — кіно з конем">
@@ -27,10 +29,11 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;500;700;900&family=Manrope:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-
-<!-- Relative path so the page also renders when opened straight from disk -->
-<link rel="stylesheet" href="../../src/css/guide.css">
+<link rel="preload" as="image" href="images/start-frame-720.webp" imagesrcset="images/start-frame-480.webp 480w, images/start-frame-720.webp 720w" imagesizes="(max-width: 760px) 100vw, 50vw" fetchpriority="high">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;family=Onest:wght@400;500;600&amp;family=Prata&amp;family=Source+Serif+4:opsz,wght@18,400;18,600&amp;display=swap" rel="stylesheet">
+<!-- Relative paths so the page also renders when opened straight from disk -->
+<link rel="stylesheet" href="../../src/css/site.css">
+<link rel="stylesheet" href="../../src/css/guide-b.css">
 
 <script type="application/ld+json">
 {
@@ -41,6 +44,8 @@
   "url": "https://diana-creator.site/guides/kino-z-konem/",
   "inLanguage": "uk",
   "image": "https://diana-creator.site/guides/kino-z-konem/images/start-frame.jpg",
+  "datePublished": "2026-10-08",
+  "dateModified": "2026-12-11",
   "author": {
     "@type": "Person",
     "name": "Diana Tsiolkovska",
@@ -59,257 +64,173 @@
   }
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "Можна зробити стартовий кадр не в Nano Banana Pro?", "acceptedAnswer": { "@type": "Answer", "text": "Краще ні. Промпт написаний під Nano Banana Pro, в інших моделях обличчя й композиція вийдуть інакше." } },
+    { "@type": "Question", "name": "На всіх моїх фото я в окулярах. Що робити?", "acceptedAnswer": { "@type": "Answer", "text": "Лишай окуляри. Модель не бачила твоїх очей і вигадає чужі." } },
+    { "@type": "Question", "name": "Як змінити образ?", "acceptedAnswer": { "@type": "Answer", "text": "Допиши в кінець промпту 1 «Outfit: …» і опиши, у чому ти маєш бути." } },
+    { "@type": "Question", "name": "Яке відео вийде?", "acceptedAnswer": { "@type": "Answer", "text": "15 секунд, вертикальне 9:16, 1080p, зі звуком. Один дубль без склейок, камера в руках оператора." } }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Головна", "item": "https://diana-creator.site/" },
+    { "@type": "ListItem", "position": 2, "name": "Гайди", "item": "https://diana-creator.site/guides/" },
+    { "@type": "ListItem", "position": 3, "name": "Кіно з конем", "item": "https://diana-creator.site/guides/kino-z-konem/" }
+  ]
+}
+</script>
 </head>
-<body>
+<body class="B">
+<a class="skip" href="#main">Перейти до змісту</a>
 
-<div class="global-background">
-  <div class="gradient-orb orb-1"></div>
-  <div class="gradient-orb orb-2"></div>
-  <div class="gradient-orb orb-3"></div>
-  <div class="grid-overlay"></div>
+<div class="wrap">
+<header class="mast mast--guide">
+<nav class="crumbs" aria-label="Шлях до сторінки"><ol><li><a href="../../">Головна</a></li><li><a href="../">Гайди</a></li><li aria-current="page">Кіно з конем</li></ol></nav>
+<a class="logo" href="../../" aria-label="Diana Tsiolkovska, головна">Diana Tsiolkovska</a>
+</header>
 </div>
 
-<a href="https://ig.me/m/diana.tsiolkovska"
-   target="_blank" rel="noopener noreferrer"
-   class="floating-cta"
-   aria-label="Написати в Instagram Direct">
-  <span>Написати</span>
-  <span aria-hidden="true">✈️</span>
-</a>
+<main id="main">
+<section class="feature" aria-labelledby="title">
+<figure class="pic">
+<img src="images/start-frame-720.webp" srcset="images/start-frame-480.webp 480w, images/start-frame-720.webp 720w" sizes="(max-width: 760px) 100vw, 50vw" width="720" height="1290" alt="Стартовий кадр: дівчина в білій сукні з білою парасолькою сидить у кріслі на піску, за нею трава й ліс" fetchpriority="high">
+<figcaption>Стартовий кадр із промпту 1. З нього Seedance робить 15 секунд відео.</figcaption>
+</figure>
+<div class="txt">
+<h1 id="title"><span class="kick">AI-відео: промпт для Seedance 2.0</span>Одне фото — кіно з конем</h1>
+<p class="lede">Завантажуєш своє фото й отримуєш 15-секундний кінематографічний рілс: чорний кінь вбігає за спиною, стає на дибки в сповільненні, обходить тебе й збиває камеру мордою. <b>Обличчя й образ лишаються твоїми.</b></p>
+<ul class="facts-line"><li>2 промпти · EN</li><li>Nano Banana Pro → Seedance 2.0</li><li>9:16 · 15 с</li></ul>
+<div class="acts"><a class="btn btn--go" href="#prompts">Перейти до промптів</a><span class="meta"><a href="../../">Діана Ціолковська</a>, <a href="https://www.instagram.com/diana.tsiolkovska/" target="_blank" rel="noopener noreferrer">@diana.tsiolkovska</a> · Оновлено: <time datetime="2026-12">грудень 2026</time></span></div>
+</div>
+</section>
 
-<header class="hero">
-  <div class="ceiling"><div class="ceiling__glow"></div><div class="ceiling__grid"></div></div>
-  <div class="wrap hero__inner">
-    <a class="backlink" href="../"><span aria-hidden="true">←</span> Всі гайди</a>
-    <p class="eyebrow">AI · Відео · Seedance 2.0</p>
-    <h1>Одне фото — <span class="accent">кіно з конем</span></h1>
-    <p class="lede">
-      Завантажуєш своє фото — і отримуєш 15-секундний кінематографічний рілс: чорний кінь вбігає за твоєю спиною,
-      стає на дибки у сповільненні, обходить тебе і збиває камеру мордою.
-      Спершу робиш <strong>стартовий кадр у Nano Banana Pro</strong>, потім <strong>оживляєш його в Seedance 2.0</strong>.
-      Обличчя й образ лишаються твоїми.
-    </p>
-    <ul class="chips">
-      <li>2 промпти · EN</li>
-      <li>Nano Banana Pro</li>
-      <li>Seedance 2.0</li>
-      <li>9:16 · 15 с</li>
-    </ul>
+<div class="wrap">
+<div class="gbody">
+<div>
+<p class="def"><b>«Кіно з конем»</b> — це два готові промпти англійською: перший робить у Nano Banana Pro стартовий кадр із твоїм обличчям, другий у Seedance 2.0 знімає з цього кадру один дубль без склейок.</p>
 
-    <div class="author">
-      <img src="../../assets/me.png" alt="Diana Tsiolkovska" width="52" height="52" loading="lazy">
-      <div>
-        <div class="author__name">@diana.tsiolkovska</div>
-        <div class="author__role">UGC &amp; AI Creator · твій гайд від Діани</div>
-      </div>
-    </div>
-  </div>
-</header>
+<h2 id="how">Як зробити відео з конем у Seedance 2.0</h2>
+<p class="sub">Чотири кроки. Найважливіший другий: зі стартового кадру Seedance бере і тебе, і локацію, і композицію.</p>
+<ol class="gsteps">
+<li class="step"><span class="n" aria-hidden="true">1</span><div><h3>Обери фото</h3><p>Повний зріст, денне світло, чітке обличчя без сильних тіней. 2–3 фото з різних ракурсів дадуть точніше обличчя.</p></div></li>
+<li class="step"><span class="n" aria-hidden="true">2</span><div><h3>Зроби стартовий кадр</h3><p>Тільки в Nano Banana Pro (у Gemini, AI Studio чи Higgsfield). Встав <a href="#photo">промпт 1</a>, згенеруй 4 варіанти й обери той, де обличчя найсхожіше.</p></div></li>
+<li class="step"><span class="n" aria-hidden="true">3</span><div><h3>Відкрий Seedance 2.0</h3><p>У Dreamina: режим «Перший кадр», 15 с, 9:16, 1080p, звук увімкнений. Завантаж тільки стартовий кадр, без інших референсів.</p></div></li>
+<li class="step"><span class="n" aria-hidden="true">4</span><div><h3>Встав промпт для відео</h3><p>Обери «Вона» чи «Він», скопіюй <a href="#video">промпт 2</a> і встав його в Seedance.</p></div></li>
+</ol>
 
-<main class="wrap">
+<h2 id="prompts" class="gsec">Промпти для Nano Banana Pro і Seedance 2.0</h2>
+<p class="sub">Англійською, копіюються цілком. Нічого міняти не треба.</p>
 
-  <section>
-    <div class="sect-head">
-      <span class="sect-num">Крок за кроком</span>
-      <h2>Як це працює</h2>
-      <p class="sect-sub">Чотири кроки. Найважливіший — стартовий кадр: з нього Seedance бере і тебе, і локацію, і композицію.</p>
-    </div>
+<article class="pbox" id="photo" aria-labelledby="photo-title">
+<div class="ph"><h3 id="photo-title">1. Стартовий кадр</h3><span>Nano Banana Pro · фото 9:16</span></div>
+<p class="sub">Ти в кріслі на піску з парасолькою, за спиною піщаний вал, золота трава й ліс, сонце світить ззаду. Ліва частина кадру вільна: там зʼявиться кінь.</p>
+<div class="pact"><button type="button" class="btn btn--go" data-copy="photo">Копіювати промпт</button><span class="meta">встав разом із 1–3 фото</span></div>
+<pre class="prompt" id="p-photo">Use the uploaded photo(s) as the ONLY reference for the person. Keep the face exactly identical: same face shape, eyes, nose, lips, eyebrows, skin tone, hairstyle and hair color. Do not beautify or change the person. Keep the same outfit and accessories as in the photo. Ignore the original background and pose.
 
-    <div class="steps">
-      <div class="step">
-        <span class="step__n">01</span>
-        <div>
-          <span class="step__t">Обери фото</span>
-          <p>Повний зріст, денне світло, чітке обличчя без сильних тіней. Можна додати 2–3 фото з різних ракурсів — так обличчя вийде точнішим.</p>
-        </div>
-      </div>
-      <div class="step">
-        <span class="step__n">02</span>
-        <div>
-          <span class="step__t">Зроби стартовий кадр</span>
-          <p>Тільки в Nano Banana Pro (у Gemini, AI Studio чи Higgsfield). Встав <a href="#photo">промпт для фото</a>, згенеруй 4 варіанти й обери той, де обличчя найбільш схоже.</p>
-        </div>
-      </div>
-      <div class="step">
-        <span class="step__n">03</span>
-        <div>
-          <span class="step__t">Відкрий Seedance 2.0</span>
-          <p>У Dreamina: режим «Перший кадр», 15 с, 9:16, 1080p, звук увімкнений. Завантаж тільки стартовий кадр — жодних інших референсів.</p>
-        </div>
-      </div>
-      <div class="step">
-        <span class="step__n">04</span>
-        <div>
-          <span class="step__t">Встав промпт для відео</span>
-          <p>Обери «Вона» чи «Він», скопіюй <a href="#video">промпт для відео</a> і встав його в Seedance.</p>
-        </div>
-      </div>
-    </div>
-  </section>
+<span class="tc2">Scene:</span> vertical 9:16 photorealistic editorial photo, golden hour. The person sits in a black folding camping chair on light sand, legs crossed, relaxed and confident, holding a white paper parasol with bamboo ribs resting on the shoulder. Looking straight into the camera with a calm, slight smile.
 
-  <section id="photo">
-    <div class="sect-head">
-      <span class="sect-num">Крок 1 · Фото</span>
-      <h2>Стартовий кадр</h2>
-      <p class="sect-sub">Ти сидиш у кріслі на піску, за спиною — піщаний вал, золота трава й ліс, сонце світить ззаду. Ліва частина кадру лишається вільною: саме там з'явиться кінь.</p>
-    </div>
+<span class="tc2">Location:</span> behind the person is a low sand berm, then a strip of tall dry golden grass, and behind it a dense green forest on a hill with the first autumn colors, softly blurred. Low warm sun from behind and to the side, rim light on the hair and on the parasol, long soft shadows on the sand, warm amber tones.
 
-    <div class="cards">
-      <article class="card card--shot">
-        <figure class="card__figure">
-          <img class="card__shot" src="images/start-frame.jpg" alt="Приклад стартового кадру: дівчина в білій сукні з парасолькою сидить у кріслі на піску" width="720" height="1290" loading="lazy" decoding="async">
-          <figcaption class="card__shot-tag">Приклад кадру</figcaption>
-        </figure>
-        <div class="card__body">
-          <div class="card__top"><span class="card__n">01</span><h3>Крісло на піску</h3></div>
-          <code class="cmd">ФОТО · 9:16</code>
-          <p class="card__desc">Камера на рівні очей, золота година. Ти трохи правіше центру, парасолька праворуч, а ліворуч — вільний простір для коня.</p>
+<span class="tc2">Composition:</span> camera at eye level about 2.5 meters away, 35mm lens, shallow depth of field. The person sits slightly right of center in the lower half of the frame, with the parasol on the right side of the frame. The left side of the frame and the space above stay open, showing the sand berm, the grass and the forest. No other people, no animals, no text.</pre>
+</article>
 
-          <div class="prompt">
-            <div class="prompt__label"><span class="prompt__text">Повний промпт</span><span class="prompt__tool">Nano Banana Pro</span></div>
-            <pre class="design" id="p-photo"></pre>
-            <div class="card__foot">
-              <button class="copy" type="button" data-copy="photo">Копіювати промпт</button>
-              <span class="hint">фото → кадр 9:16</span>
-            </div>
-          </div>
-        </div>
-      </article>
-    </div>
+<article class="pbox" id="video" aria-labelledby="video-title">
+<div class="ph"><h3 id="video-title">2. Відео з конем</h3><span>Seedance 2.0 · перший кадр · 15 с</span></div>
+<p class="sub">Один безперервний дубль, камера в руках оператора. Промпт уже враховує вітер у волоссі й одязі, вагу коня і те, що кінь вбігає з-за краю кадру, а не зʼявляється з нізвідки.</p>
+<div class="field"><span id="who-label">Хто в кадрі</span><div class="seg" role="group" aria-labelledby="who-label"><button type="button" data-g="she" aria-pressed="true">Вона</button><button type="button" data-g="he" aria-pressed="false">Він</button></div></div>
+<div class="pact"><button type="button" class="btn btn--go" data-copy="video">Копіювати промпт</button><span class="meta">15 с · 9:16 · 1080p · звук</span></div>
+<pre class="prompt" id="p-video">Vertical 9:16, 15 seconds, one continuous shot, no cuts. Hyper-realistic cinematic footage, golden hour, starting exactly from the first frame.
 
-    <div class="tips tips--after">
-      <div class="tip"><b>Тільки Nano Banana Pro</b>Стартовий кадр роби саме в ньому — промпт написаний під Nano Banana Pro, в інших моделях обличчя й композиція вийдуть інакше.</div>
-      <div class="tip"><b>Окуляри</b>Якщо на всіх твоїх фото ти в окулярах — лишай їх. Модель не бачила твоїх очей і вигадає чужі.</div>
-      <div class="tip"><b>Інший образ</b>Допиши в кінець промпту <i>Outfit: …</i> і опиши, у чому ти маєш бути.</div>
-    </div>
-  </section>
+<span class="tc2">CAMERA:</span> the whole video is handheld by an operator. Light stabilization only: the frame floats, micro-shakes, the horizon drifts slightly, reframing is a little late. Never a tripod. The operator is never seen.
 
-  <section id="video">
-    <div class="sect-head">
-      <span class="sect-num">Крок 2 · Відео</span>
-      <h2>Оживлюємо кадр</h2>
-      <p class="sect-sub">Один безперервний дубль на 15 секунд, камера в руках оператора. Головна фішка — сповільнення, коли кінь стає на дибки, ніби знімали на 120 кадрів/с.</p>
-    </div>
+The woman stays seated in the folding chair with her legs crossed the whole time. Her body moves naturally: breathing, small weight shifts. She never lets go of the parasol. A light, steady breeze blows from behind her toward the camera: loose strands of her hair drift, the fabric of her outfit ripples softly — it flows naturally, it does not flap. Nothing is exaggerated.
+The horse: a real black Friesian stallion, no saddle, no bridle, long wavy black mane and tail, glossy coat, anatomically correct. Warm backlight outlines the black horse against the forest.
 
-    <ul class="chips">
-      <li>Перший кадр</li>
-      <li>15 с</li>
-      <li>9:16</li>
-      <li>1080p</li>
-      <li>Звук: on</li>
-    </ul>
+<span class="tc">0–4s</span>, real speed: the operator slowly walks a few steps toward her, a gentle handheld push-in. She looks straight into the lens with a calm, slight smile and slowly twirls the parasol in her hand, the parasol turning slowly around its handle. At first the horse is not in the frame — only the sound of approaching hoofbeats is heard. At the 2nd second the horse gallops into the frame from beyond the left edge, along the top of the sand berm behind her: first its head and front legs cross the edge of the frame, then its whole body, hooves throwing sand. It does not appear out of nowhere and does not fade in. It slows down behind her on the left side of the frame.
+<span class="tc">4–8s</span>, slow motion: on top of the berm, the horse rears up on its hind legs. The video smoothly ramps into true slow motion, as if shot at 120 fps and slowed down: front legs pawing the air, mane and tail floating, sand spraying from the hooves and glowing in the backlight. The horse holds the rear. She stops twirling the parasol and holds it almost still, with only a slight soft sway, and keeps looking into the lens. Everything slows together — sand, the strands of her hair, the folds of her clothes, the camera sway. The camera tilts up slightly to keep the whole horse in frame.
+<span class="tc">8–9s</span>: speed snaps back to real time exactly as the front hooves hit the sand — heavy impact, burst of sand, the horse snorts and shakes its head. A moment later the breeze carries a soft gust of air and fine sand to her: her hair lifts and her clothes flutter, then settle.
+<span class="tc">9–12s</span>, real speed: the horse steps down from the berm and walks toward the camera, passing on the left side of the frame about one meter from her feet, never touching her. The air it moves stirs her hair and clothes; its mane and tail swing with every step. Only now does she look away from the lens and follow the horse with her eyes: her head turns first, her shoulders follow slightly, the parasol tilts naturally with her hand. The operator steps back, the camera shakes more.
+<span class="tc">12–15s</span>: the horse's muzzle fills the lens — flaring nostrils, whiskers, breath — and bumps the camera. The camera is knocked out of the operator's hands, whips sideways with motion blur and falls onto the sand. Last frame: a tilted view from the ground, the horse's hooves close up, the woman in the background still watching the horse.
 
-    <div class="timeline">
-      <p class="base__label">Таймлайн · 15 секунд</p>
-      <div class="timeline__bar" aria-hidden="true">
-        <i class="t1" style="flex:4"></i><i class="t2" style="flex:4"></i><i class="t3" style="flex:1"></i><i class="t4" style="flex:3"></i><i class="t5" style="flex:3"></i>
-      </div>
-      <div class="timeline__ticks" aria-hidden="true">
-        <span style="left:0">0</span><span style="left:26.7%">4</span><span style="left:53.3%">8</span><span style="left:60%">9</span><span style="left:80%">12</span><span style="left:100%">15с</span>
-      </div>
-      <ol class="timeline__list">
-        <li><span class="timeline__tm t1">0–4 с</span><span>Камера плавно наближається, ти крутиш парасольку й дивишся в об'єктив. Спершу чути тупіт — і кінь <b>вбігає з-за лівого краю</b>.</span></li>
-        <li><span class="timeline__tm t2">4–8 с</span><span><span class="timeline__slow">SLOW-MO</span>Кінь <b>стає на дибки</b> на піщаному валу. Ти завмираєш і далі дивишся в камеру.</span></li>
-        <li><span class="timeline__tm t3">8–9 с</span><span>Копита б'ють у пісок — швидкість повертається, до тебе долітає <b>порив вітру з піском</b>.</span></li>
-        <li><span class="timeline__tm t4">9–12 с</span><span>Кінь <b>обходить тебе зліва</b> — і тільки тепер ти проводжаєш його поглядом.</span></li>
-        <li><span class="timeline__tm t5">12–15 с</span><span>Морда коня заповнює кадр і <b>збиває камеру</b>.</span></li>
-      </ol>
-    </div>
+<span class="tc2">Sound:</span> approaching hoofbeats before the horse is seen, then galloping on sand; during the slow motion a deep slowed-down rumble; a sharp hoof impact when speed returns; snorting, breathing into the mic, a thud when the camera falls; wind.
+Realistic horse anatomy, realistic hair and fabric physics, four legs, natural motion blur, film grain. Her face stays exactly as in the first frame. No cuts, no text, no other people or horses.</pre>
+<ol class="tl" aria-label="Таймлайн, 15 секунд">
+<li><span class="t">0–4 с</span><span>Камера наближається, ти крутиш парасольку й дивишся в обʼєктив. Спершу чути тупіт, і кінь вбігає з-за лівого краю.</span></li>
+<li><span class="t slow">4–8 с</span><span>Сповільнення, ніби знімали на 120 кадрів/с: кінь стає на дибки на піщаному валу, ти завмираєш і дивишся в камеру.</span></li>
+<li><span class="t">8–9 с</span><span>Копита бʼють у пісок, швидкість повертається, до тебе долітає порив вітру з піском.</span></li>
+<li><span class="t">9–12 с</span><span>Кінь обходить тебе зліва, і тільки тепер ти проводжаєш його поглядом.</span></li>
+<li><span class="t">12–15 с</span><span>Морда коня заповнює кадр і збиває камеру.</span></li>
+</ol>
+</article>
 
-    <div class="cards">
-      <article class="card card--feature">
-        <div class="card__top"><span class="card__n">02</span><h3>Кінь у slow-mo</h3></div>
-        <code class="cmd">SEEDANCE 2.0 · 1 ДУБЛЬ</code>
-        <p class="card__desc">Промпт уже враховує фізику: вітер у волоссі й одязі, вагу коня, ручну камеру і вхід коня з-за краю кадру — а не «з нізвідки».</p>
+<article class="pbox pbox--alt" id="final" aria-labelledby="final-title">
+<div class="ph"><h3 id="final-title">Запасний фінал</h3><span>замість блоку 12–15s</span></div>
+<p class="sub">Якщо падіння камери вийшло дивним, заміни в промпті 2 останній блок на цей. Камера тільки різко смикнеться й нахилиться.</p>
+<pre class="prompt" id="p-final"><span class="tc">12–15s</span>: the horse's muzzle fills the lens — flaring nostrils, whiskers, breath — and bumps the camera. The frame jolts hard and tilts sharply sideways with motion blur; the woman in the background still watching the horse.</pre>
+<div class="pact"><button type="button" class="btn btn--line" data-copy="final">Копіювати фінал</button></div>
+</article>
 
-        <div class="seg-row">
-          <span>Хто в кадрі:</span>
-          <div class="seg" role="group" aria-label="Хто в кадрі">
-            <button type="button" class="is-on" data-g="she" aria-pressed="true">Вона</button>
-            <button type="button" data-g="he" aria-pressed="false">Він</button>
-          </div>
-        </div>
+<h2 id="fixes" class="gsec">Якщо щось не так</h2>
+<div class="fixes">
+<div><b>Кінь зʼявився з нізвідки</b><p>У промпті кінь уже вбігає з-за лівого краю, а тупіт чути раніше. Якщо він однаково «проявився» посеред кадру, додай у стартовий кадр маленького чорного коня далеко ліворуч біля лісу.</p></div>
+<div><b>Камера «зламалась» у фіналі</b><p>Падіння камери найскладніше для моделі. Заміни блок 12–15s на запасний фінал вище.</p></div>
+<div><b>Обличчя стало іншим</b><p>Якщо схожість є вже на стартовому кадрі, просто перегенеруй відео. Якщо ні, зроби кадр заново з 2–3 фото й обери найкращий із 4 варіантів.</p></div>
+<div><b>Кожен дубль виходить гірше</b><p>Запускай відео з того самого стартового кадру, а не з останнього кадру попереднього відео. Помилки накопичуються, і вже на третьому дублі в кадрі буде інша людина.</p></div>
+</div>
 
-        <div class="prompt">
-          <div class="prompt__label"><span class="prompt__text">Повний промпт</span><span class="prompt__tool">Seedance 2.0</span></div>
-          <pre class="design design--long" id="p-video"></pre>
-          <div class="card__foot">
-            <button class="copy" type="button" data-copy="video">Копіювати промпт</button>
-            <span class="hint">15 с · 9:16 · перший кадр</span>
-          </div>
-        </div>
+<h2 id="faq" class="gsec">Часті питання</h2>
+<details><summary>Можна зробити стартовий кадр не в Nano Banana Pro?</summary><p>Краще ні. Промпт написаний під Nano Banana Pro, в інших моделях обличчя й композиція вийдуть інакше.</p></details>
+<details><summary>На всіх моїх фото я в окулярах. Що робити?</summary><p>Лишай окуляри. Модель не бачила твоїх очей і вигадає чужі.</p></details>
+<details><summary>Як змінити образ?</summary><p>Допиши в кінець промпту 1 «Outfit: …» і опиши, у чому ти маєш бути.</p></details>
+<details><summary>Яке відео вийде?</summary><p>15 секунд, вертикальне 9:16, 1080p, зі звуком. Один дубль без склейок, камера в руках оператора.</p></details>
+</div>
 
-        <div class="prompt">
-          <div class="prompt__label"><span class="prompt__text">Запасний фінал</span><span class="prompt__tool">Заміна блоку 12–15s</span></div>
-          <p class="prompt__lead">Якщо падіння камери вийшло дивним — заміни в промпті останній блок на цей. Камера тільки різко смикнеться і нахилиться.</p>
-          <pre class="design design--gpt" id="p-final"></pre>
-          <div class="card__foot">
-            <button class="copy copy--ghost" type="button" data-copy="final">Копіювати фінал</button>
-          </div>
-        </div>
-      </article>
-    </div>
-  </section>
+<aside class="aside" aria-labelledby="need-title">
+<h2 id="need-title">Що знадобиться</h2>
+<ul>
+<li><b>1–3 твої фото.</b> Повний зріст, денне світло, чітке обличчя.</li>
+<li><b>Nano Banana Pro</b> у Gemini, AI Studio чи Higgsfield, для кадру.</li>
+<li><b>Seedance 2.0</b> у Dreamina, режим «Перший кадр», для відео.</li>
+</ul>
+</aside>
+</div>
+</div>
 
-  <section>
-    <div class="sect-head">
-      <span class="sect-num">Якщо щось не так</span>
-      <h2>Швидкі фікси</h2>
-    </div>
+<section class="related" aria-labelledby="related-title">
+<div class="wrap">
+<h2 id="related-title">Схожі гайди</h2>
+<ul class="rows">
+<li><a class="row" href="../gclass-birthday/"><div class="th th--type" aria-hidden="true"><b>G-Class</b></div><div class="ct"><span class="kick">AI-відео</span><h3>Happy Birthday з люка G-Class</h3><p data-truncates="2 рядки на телефоні, повний опис у гайді">Нічне шосе, бордовий G-Class і шампанське. Змінюєш лише себе й того, хто за кермом.</p><span class="meta">1 промпт · Seedance 2.0</span></div></a></li>
+<li><a class="row" href="../rakursy/"><div class="th"><img src="../rakursy/images/card-320.webp" width="320" height="574" alt="Дівчина в блакитній сукні, ракурс знизу" loading="lazy" decoding="async"></div><div class="ct"><span class="kick">AI-фото</span><h3>Одне фото — 20 ракурсів</h3><p data-truncates="2 рядки на телефоні, повний опис у гайді">Перезніми фото з дрона, із землі чи крупним планом. Обличчя й одяг лишаються твоїми.</p><span class="meta">20 промптів · Nano Banana Pro · ChatGPT</span></div></a></li>
+</ul>
+</div>
+</section>
 
-    <div class="tips">
-      <div class="tip"><b>Кінь з'явився з нізвідки</b>У промпті вже прописано, що кінь вбігає з-за лівого краю, а тупіт чути раніше. Якщо він усе одно «проявився» посеред кадру — додай у стартовий кадр маленького чорного коня далеко ліворуч біля лісу.</div>
-      <div class="tip"><b>Камера зламалась у фіналі</b>Падіння камери — найскладніший момент для моделі. Заміни блок <i>12–15s</i> на «Запасний фінал» вище.</div>
-      <div class="tip"><b>Обличчя стало іншим</b>Перевір стартовий кадр: якщо схожість є вже там — просто перегенеруй відео. Якщо ні — зроби кадр заново з 2–3 фото і вибери найкращий з 4 варіантів.</div>
-      <div class="tip"><b>Кожен раз — з оригіналу</b>Перезапускай відео з того самого стартового кадру, а не з останнього кадру попереднього відео. Помилки накопичуються, і вже на третьому дублі в кадрі буде інша людина.</div>
-    </div>
-  </section>
-
-  <section>
-    <div class="sect-head">
-      <span class="sect-num">Профіль</span>
-      <h2>Автор промптів</h2>
-    </div>
-
-    <div class="profile">
-      <div class="profile__avatar">
-        <img src="../../assets/me.png" alt="Diana Tsiolkovska" width="100" height="100" loading="lazy">
-      </div>
-      <div class="profile__body">
-        <h3 class="profile__name">Diana | UGC &amp; AI Creator</h3>
-        <p class="profile__handle">@diana.tsiolkovska</p>
-        <ul class="profile__stats">
-          <li><b>569</b><i>дописів</i></li>
-          <li><b>5&nbsp;220</b><i>підписників</i></li>
-          <li><b>663</b><i>підписки</i></li>
-        </ul>
-        <p class="profile__bio">
-          <span>Твій UGC креатор з баченням майбутнього</span>
-          <span>Туторіали по AI | Зйомка | Монтаж</span>
-          <span>Portfolio &amp; Collab ⤵️</span>
-        </p>
-        <a class="profile__link" href="../../">diana-creator.site</a>
-      </div>
-    </div>
-
-    <div class="cta-stack">
-      <a class="btn-cta" href="https://www.instagram.com/diana.tsiolkovska/" target="_blank" rel="noopener noreferrer">Підписатись @diana.tsiolkovska</a>
-      <a class="btn-primary" href="https://ig.me/m/diana.tsiolkovska" target="_blank" rel="noopener noreferrer">Написати мені</a>
-      <a class="btn-guides" href="../">Безкоштовні гайди</a>
-    </div>
-  </section>
-
+<section class="band authorband" aria-label="Автор гайду">
+<div class="wrap">
+<div class="sig">
+<img src="../../assets/me-480.webp" width="480" height="640" alt="Діана Ціолковська" loading="lazy" decoding="async">
+<div><p class="who-line">Промпти від @diana.tsiolkovska</p><p class="sub" style="margin-top:6px">Туторіали з AI, зйомка, монтаж. Більше промптів в Instagram.</p></div>
+<div class="stack"><a class="btn btn--go" href="https://www.instagram.com/diana.tsiolkovska/" target="_blank" rel="noopener noreferrer">Підписатись @diana.tsiolkovska</a><a class="btn btn--line" href="https://ig.me/m/diana.tsiolkovska" target="_blank" rel="noopener noreferrer">Написати в Direct</a></div>
+</div>
+</div>
+</section>
 </main>
 
-<footer>
-  <div class="wrap">
-    <p class="sign">Гайд від <a href="https://www.instagram.com/diana.tsiolkovska/" target="_blank" rel="noopener noreferrer">@diana.tsiolkovska</a></p>
-    <p class="foot-note">Більше промптів — в Instagram @diana.tsiolkovska</p>
-    <div class="foot-links">
-      <a href="../">Інші гайди</a>
-      <a href="../../">diana-creator.site</a>
-    </div>
-  </div>
+<footer class="wrap">
+<div class="foot">
+<span>© Diana Tsiolkovska</span>
+<a href="../">Інші гайди</a>
+<a href="../../">Знімаю UGC- і AI-відео для брендів</a>
+</div>
 </footer>
 
 <script>
@@ -335,7 +256,8 @@
 
   P.final = '12–15s: the horse\'s muzzle fills the lens — flaring nostrils, whiskers, breath — and bumps the camera. The frame jolts hard and tilts sharply sideways with motion blur; the {W} in the background still watching the horse.';
 
-  // "Вона / Він" switch: the video prompts are written with pronoun placeholders
+  // "Вона / Він" switch: the video prompts are written with pronoun placeholders.
+  // The page HTML already carries the «Вона» text (search engines and no-JS readers see it); JS only switches it.
   var FORMS = {
     she: { W: 'woman', S: 'she', Ss: 'She', P: 'her', Pc: 'Her', O: 'her' },
     he:  { W: 'man',   S: 'he',  Ss: 'He',  P: 'his', Pc: 'His', O: 'him' }
@@ -356,45 +278,41 @@
       if (el) el.innerHTML = hl(fill(P[k]));
     });
   }
+
+  // Edit a prompt here AND in its <pre> above (the «Вона» version); this call keeps JS readers on the JS text either way.
   render();
 
-  document.querySelectorAll('.seg button').forEach(function(b){
-    b.addEventListener('click', function(){
-      gender = b.dataset.g;
-      document.querySelectorAll('.seg button').forEach(function(x){
-        var on = x === b;
-        x.classList.toggle('is-on', on);
-        x.setAttribute('aria-pressed', on);
-      });
-      render();
-    });
+  var seg = document.querySelectorAll('.seg button');
+  for (var i = 0; i < seg.length; i++) seg[i].addEventListener('click', function(){
+    var b = this;
+    gender = b.getAttribute('data-g');
+    for (var j = 0; j < seg.length; j++) seg[j].setAttribute('aria-pressed', seg[j] === b ? 'true' : 'false');
+    render();
   });
 
   function fallback(text, done){
     var ta = document.createElement('textarea');
     ta.value = text;
-    ta.setAttribute('readonly','');
+    ta.setAttribute('readonly', '');
     ta.style.cssText = 'position:absolute;left:-9999px;top:0';
     document.body.appendChild(ta);
     ta.select(); ta.setSelectionRange(0, ta.value.length);
-    try{ document.execCommand('copy'); done(); }catch(e){}
+    try { document.execCommand('copy'); done(); } catch (e) {}
     document.body.removeChild(ta);
   }
   function copyText(text, btn){
     var done = function(){
-      btn.dataset.label = btn.dataset.label || btn.textContent;
+      btn.setAttribute('data-label', btn.getAttribute('data-label') || btn.textContent);
       btn.textContent = 'Скопійовано ✓';
-      btn.classList.add('done');
       clearTimeout(btn._t);
-      btn._t = setTimeout(function(){ btn.textContent = btn.dataset.label; btn.classList.remove('done'); }, 1800);
+      btn._t = setTimeout(function(){ btn.textContent = btn.getAttribute('data-label'); }, 1800);
     };
-    if(navigator.clipboard && window.isSecureContext){
+    if (navigator.clipboard && window.isSecureContext) {
       navigator.clipboard.writeText(text).then(done, function(){ fallback(text, done); });
     } else { fallback(text, done); }
   }
-  document.querySelectorAll('[data-copy]').forEach(function(btn){
-    btn.addEventListener('click', function(){ copyText(fill(P[btn.dataset.copy]), btn); });
-  });
+  var copies = document.querySelectorAll('[data-copy]');
+  for (var c = 0; c < copies.length; c++) copies[c].addEventListener('click', function(){ copyText(fill(P[this.getAttribute('data-copy')]), this); });
 })();
 </script>
 </body>

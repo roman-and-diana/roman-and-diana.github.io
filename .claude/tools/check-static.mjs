@@ -122,7 +122,9 @@ for (const file of pages) {
     if (!hub.includes(`href="${slug}/"`)) err(file, `no card on guides/index.html (href="${slug}/")`);
     if (!hub.includes(`"url": "${SITE}/guides/${slug}/"`)) err(file, "missing from the hub JSON-LD ItemList");
     if (!/"@type":\s*"(Article|HowTo)"/.test(html)) warn(file, "no Article/HowTo JSON-LD (search engines get less context)");
-    if (!html.includes('href="../../src/css/guide.css"')) warn(file, "does not load ../../src/css/guide.css");
+    // Design B guides load site.css + guide-b.css; guides not migrated yet keep guide.css.
+    if (!html.includes('href="../../src/css/guide.css"') && !html.includes('href="../../src/css/guide-b.css"'))
+      warn(file, "loads neither ../../src/css/guide.css nor ../../src/css/guide-b.css");
   }
 }
 

@@ -170,3 +170,6 @@
 @media (max-width: 760px) {
   .B .jump { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* Byline links in the cover («Діана Ціолковська, @diana.tsiolkovska»): text stays inline, the tap area grows to 44 px */
+.B .meta a { display: inline-block; padding-block: 12px; margin-block: -12px; }

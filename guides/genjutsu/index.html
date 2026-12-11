@@ -3,18 +3,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Опинись будь-де, не виходячи з дому: AI-відео в Genjutsu | Diana Tsiolkovska</title>
+<title>Опинись будь-де, не виходячи з дому: AI-відео в Genjutsu</title>
 <meta name="description" content="Одне відео вдома — і ти на подіумі, у Монако чи над Каппадокією. Покроковий гайд і 12 готових промптів для Nano Banana та Higgsfield Genjutsu.">
 <link rel="canonical" href="https://diana-creator.site/guides/genjutsu/">
-<meta name="theme-color" content="#03000a">
+<meta name="theme-color" content="#ffffff">
 
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://diana-creator.site/guides/genjutsu/">
 <meta property="og:title" content="Опинись будь-де, не виходячи з дому">
 <meta property="og:description" content="Покроковий гайд і 12 готових промптів для Nano Banana та Higgsfield Genjutsu: подіум, Монако, Каппадокія — з одного відео вдома.">
 <meta property="og:image" content="https://diana-creator.site/assets/me.png">
-<meta property="og:locale" content="uk_UA"> 
+<meta property="og:locale" content="uk_UA">
 <meta property="og:site_name" content="Diana Tsiolkovska">
+<meta property="article:published_time" content="2026-10-01">
+<meta property="article:modified_time" content="2026-12-11">
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Опинись будь-де, не виходячи з дому">
@@ -27,10 +29,27 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;500;700;900&family=Manrope:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-
-<!-- Relative path so the page also renders when opened straight from disk -->
-<link rel="stylesheet" href="../../src/css/guide.css">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;family=Onest:wght@400;500;600&amp;family=Prata&amp;family=Source+Serif+4:opsz,wght@18,400;18,600&amp;display=swap" rel="stylesheet">
+<!-- Relative paths so the page also renders when opened straight from disk -->
+<link rel="stylesheet" href="../../src/css/site.css">
+<link rel="stylesheet" href="../../src/css/guide-b.css">
+<style>
+/* Page-scoped: type cover (no photo yet), locations with two prompt boxes each, h4 in a box, tip line */
+.pg-genjutsu .feature--type { min-height: 520px; }
+.pg-genjutsu .feature--type .pic { background: var(--lilac); display: flex; align-items: flex-end; padding: 40px clamp(16px, 4vw, 64px); }
+.pg-genjutsu .feature--type .pic b { font: 400 clamp(56px, 8vw, 120px)/.95 Prata, Georgia, serif; color: var(--acc); letter-spacing: -.02em; }
+.pg-genjutsu .scene { margin-top: 56px; scroll-margin-top: 16px; }
+.pg-genjutsu .scene > h3 { font-size: clamp(26px, 3vw, 32px); margin: 6px 0 10px; }
+.pg-genjutsu .pbox h4 { font: 400 22px/1.2 Prata, Georgia, serif; margin: 0; }
+.pg-genjutsu .tip { border-left: 2px solid var(--acc); padding: 2px 0 2px 14px; font-size: 16px; color: var(--sub); }
+.pg-genjutsu .tip b { display: block; font: 600 16px/1.4 Onest, sans-serif; color: var(--ink); margin-bottom: 2px; }
+.pg-genjutsu .aside > p { font-size: 15px; margin-bottom: 14px; }
+@media (max-width: 760px) {
+  .pg-genjutsu .feature--type .pic { aspect-ratio: auto; padding: 20px var(--side); }
+  .pg-genjutsu .feature--type .pic b { font-size: 44px; }
+  .pg-genjutsu .scene { margin-top: 44px; }
+}
+</style>
 
 <script type="application/ld+json">
 {
@@ -41,6 +60,8 @@
   "url": "https://diana-creator.site/guides/genjutsu/",
   "inLanguage": "uk",
   "image": "https://diana-creator.site/assets/me.png",
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-11",
   "author": {
     "@type": "Person",
     "name": "Diana Tsiolkovska",
@@ -59,164 +80,89 @@
   }
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "Яке відео зняти для Genjutsu?", "acceptedAnswer": { "@type": "Answer", "text": "Вертикально 9:16, 1080p, при денному світлі, телефон на штативі або стабілізаторі. На кожну кімнату шматок від 4 до 30 секунд: саме такі кліпи приймає Genjutsu." } },
+    { "@type": "Question", "name": "Де згенерувати фон без себе?", "acceptedAnswer": { "@type": "Answer", "text": "У Nano Banana (Gemini) або в ChatGPT: завантаж скриншот кімнати й встав промпт «Фон» потрібної локації." } },
+    { "@type": "Question", "name": "Що робити, якщо меблі на фоні «поїхали»?", "acceptedAnswer": { "@type": "Answer", "text": "Згенеруй фон ще раз. Диван, стіл, поручень мають бути на тих самих місцях і тієї самої висоти, що й в оригіналі." } },
+    { "@type": "Question", "name": "У якій якості запускати Genjutsu?", "acceptedAnswer": { "@type": "Answer", "text": "Перший прогін у 720p, так дешевше. Фінал у 1080p: чим вища якість, тим точніше зберігаються риси обличчя. Вартість Genjutsu показує ще до генерації." } },
+    { "@type": "Question", "name": "Як змінити одяг у відео?", "acceptedAnswer": { "@type": "Answer", "text": "Зроби в Nano Banana образ на невидимому манекені й додай у промпт «Відео» рядок Outfit. Референсів тоді буде два: фон і образ." } }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Головна", "item": "https://diana-creator.site/" },
+    { "@type": "ListItem", "position": 2, "name": "Гайди", "item": "https://diana-creator.site/guides/" },
+    { "@type": "ListItem", "position": 3, "name": "Опинись будь-де, не виходячи з дому", "item": "https://diana-creator.site/guides/genjutsu/" }
+  ]
+}
+</script>
 </head>
-<body>
+<body class="B pg-genjutsu">
+<a class="skip" href="#main">Перейти до змісту</a>
 
-<div class="global-background">
-  <div class="gradient-orb orb-1"></div>
-  <div class="gradient-orb orb-2"></div>
-  <div class="gradient-orb orb-3"></div>
-  <div class="grid-overlay"></div>
+<div class="wrap">
+<header class="mast mast--guide">
+<nav class="crumbs" aria-label="Шлях до сторінки"><ol><li><a href="../../">Головна</a></li><li><a href="../">Гайди</a></li><li aria-current="page">Опинись будь-де, не виходячи з дому</li></ol></nav>
+<a class="logo" href="../../" aria-label="Diana Tsiolkovska, головна">Diana Tsiolkovska</a>
+</header>
 </div>
 
-<a href="https://ig.me/m/diana.tsiolkovska"
-   target="_blank" rel="noopener noreferrer"
-   class="floating-cta"
-   aria-label="Написати в Instagram Direct">
-  <span>Написати</span>
-  <span aria-hidden="true">✈️</span>
-</a>
+<main id="main">
+<section class="feature feature--type" aria-labelledby="title">
+<div class="pic" aria-hidden="true"><b>Монако</b></div>
+<div class="txt">
+<h1 id="title"><span class="kick">Higgsfield Genjutsu: нова локація з одного відео</span>Опинись будь&#8209;де, не виходячи з&nbsp;дому</h1>
+<p class="lede">Знімаєш одне відео у своїй квартирі, а AI переносить тебе на подіум, у Монако чи в кошик повітряної кулі над Каппадокією. <b>Твої рухи, міміка й голос лишаються справжніми</b>, змінюється тільки світ навколо.</p>
+<ul class="facts-line"><li>12 промптів · EN</li><li>Nano Banana</li><li>Higgsfield Genjutsu</li></ul>
+<div class="acts"><a class="btn btn--go" href="#prompts">Перейти до промптів</a><span class="meta"><a href="../../">Діана Ціолковська</a>, <a href="https://www.instagram.com/diana.tsiolkovska/" target="_blank" rel="noopener noreferrer">@diana.tsiolkovska</a> · Оновлено: <time datetime="2026-12">грудень 2026</time></span></div>
+</div>
+</section>
 
-<header class="hero">
-  <div class="ceiling"><div class="ceiling__glow"></div><div class="ceiling__grid"></div></div>
-  <div class="wrap hero__inner">
-    <a class="backlink" href="../"><span aria-hidden="true">←</span> Всі гайди</a>
-    <p class="eyebrow">AI · Відео · 12 промптів</p>
-    <h1>Опинись будь&#8209;де,<br><span class="accent">не виходячи з&nbsp;дому</span></h1>
-    <p class="lede">
-      Знімаєш одне відео у своїй квартирі — а AI переносить тебе на подіум, у Монако
-      чи в кошик повітряної кулі над Каппадокією. <strong>Твої рухи, міміка й голос лишаються справжніми</strong>,
-      змінюється тільки світ навколо.
-    </p>
-    <ul class="chips">
-      <li>12 промптів · EN</li>
-      <li>Nano Banana</li>
-      <li>Higgsfield Genjutsu</li>
-    </ul>
+<div class="wrap">
+<div class="gbody">
+<div>
+<p class="def"><b>«Опинись будь-де»</b> — це 6 локацій і 12 промптів англійською: для кожної один промпт робить фон без тебе в Nano Banana, а другий вставляється в Higgsfield Genjutsu разом із цим фоном.</p>
 
-    <div class="author">
-      <img src="../../assets/me.png" alt="Diana Tsiolkovska" width="52" height="52" loading="lazy">
-      <div>
-        <div class="author__name">@diana.tsiolkovska</div>
-        <div class="author__role">UGC &amp; AI Creator · твій гайд від Діани</div>
-      </div>
-    </div>
-  </div>
-</header>
+<h2 id="how">Як перенести себе в нову локацію з Genjutsu</h2>
+<p class="sub">Genjutsu зберігає рух, камеру й таймінг твого відео, а змінює лише те, що ти попросиш: локацію, одяг чи предмети. Уся магія — в хорошому фоні та точному промпті.</p>
+<ol class="gsteps">
+<li class="step"><span class="n" aria-hidden="true">1</span><div><h3>Зніми одне відео</h3><p>Вертикально 9:16, 1080p, при денному світлі. Телефон на штативі або стабілізаторі, рухайся плавно. На кожну кімнату — шматок від 4 до 30 секунд: саме такі кліпи приймає Genjutsu. Однотонний одяг, мінімум дзеркал, тримайся ближче до центру кадру.</p></div></li>
+<li class="step"><span class="n" aria-hidden="true">2</span><div><h3>Зроби скриншот кімнати</h3><p>З кожного шматка візьми кадр, де добре видно кімнату. Камера має стояти так само, як у відео: тоді перспектива нового фону ідеально збігатиметься з твоїм кадром.</p></div></li>
+<li class="step"><span class="n" aria-hidden="true">3</span><div><h3>Згенеруй фон без себе</h3><p>Відкрий Nano Banana (Gemini) або ChatGPT, завантаж скриншот і встав промпт «Фон» потрібної локації. AI прибере тебе з кадру й перетворить кімнату на нову локацію, зберігши розміри та місця предметів.</p></div></li>
+<li class="step"><span class="n" aria-hidden="true">4</span><div><h3>Звір фон з оригіналом</h3><p>Постав результат поруч з оригіналом. Диван, стіл, поручень мають бути на тих самих місцях і тієї самої висоти. Якщо щось «поїхало», просто згенеруй ще раз.</p></div></li>
+<li class="step"><span class="n" aria-hidden="true">5</span><div><h3>Запусти Genjutsu</h3><p class="path">Higgsfield → Video → Create Video → Genjutsu → Objects swap</p><p>Завантаж шматок відео, як референс додай фон із кроку 3 і встав промпт «Відео» тієї ж локації.</p></div></li>
+<li class="step"><span class="n" aria-hidden="true">6</span><div><h3>Тест, потім фінал</h3><p>Перший прогін роби в 720p, так дешевше. Фінал — у 1080p: чим вища якість, тим точніше зберігаються риси обличчя. Вартість Genjutsu показує ще до генерації.</p></div></li>
+</ol>
 
-<main class="wrap">
+<h2 id="prompts" class="gsec">Промпти для 6 локацій: фон і відео</h2>
+<p class="sub">Для кожної два промпти. A генерує фон без тебе в Nano Banana, B вставляється в Genjutsu разом із цим фоном.</p>
+<ol class="jump" aria-label="Локації">
+<li><a href="#runway"><span>1</span>Подіум</a></li>
+<li><a href="#witch"><span>2</span>Кухня відьми</a></li>
+<li><a href="#abandoned"><span>3</span>100 років</a></li>
+<li><a href="#monaco"><span>4</span>Монако</a></li>
+<li><a href="#cappadocia"><span>5</span>Каппадокія</a></li>
+<li><a href="#forest"><span>6</span>Ліс</a></li>
+</ol>
 
-  <section>
-    <div class="sect-head">
-      <span class="sect-num">Що знадобиться</span>
-      <h2>Три інструменти</h2>
-      <p class="sect-sub">Один дубль у твоїй хаті, шість локацій і дванадцять промптів — фон плюс відео для кожної.</p>
-    </div>
+<section class="scene" id="runway" aria-labelledby="runway-title">
+<p class="kick">Локація 1 · Коридор · йдеш на камеру</p>
+<h3 id="runway-title">Подіум Paris Fashion Week</h3>
+<p class="sub">Коридор перетворюється на глянцевий подіум: навколо глядачі, спалахи камер і фотографи. Іди впевнено, як модель, а в кінці зупинись у позі.</p>
 
-    <div class="kit">
-      <div class="kit__item">
-        <span class="kit__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M11 18.5h2"/></svg></span>
-        <div>
-          <b>Телефон і штатив</b>
-          <span>Або стабілізатор — камера має рухатися плавно</span>
-        </div>
-      </div>
-      <div class="kit__item">
-        <span class="kit__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="1.8"/><path d="M21 16l-5-5-8 8"/></svg></span>
-        <div>
-          <b>Nano Banana</b>
-          <span>У Gemini (або ChatGPT) — генерує фон без тебе</span>
-        </div>
-      </div>
-      <div class="kit__item">
-        <span class="kit__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2.5" y="5" width="14" height="14" rx="3"/><path d="M16.5 10l5-3v10l-5-3"/></svg></span>
-        <div>
-          <b>Higgsfield Genjutsu</b>
-          <span>Переносить тебе з відео в нову локацію</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section>
-    <div class="sect-head">
-      <span class="sect-num">Крок за кроком</span>
-      <h2>Як це працює</h2>
-      <p class="sect-sub">Genjutsu зберігає рух, камеру й таймінг твого відео, а змінює лише те, що ти попросиш: локацію, одяг чи предмети. Уся магія — в хорошому фоні та точному промпті.</p>
-    </div>
-
-    <div class="steps">
-      <div class="step">
-        <span class="step__n">01</span>
-        <div>
-          <span class="step__t">Зніми одне відео</span>
-          <p>Вертикально 9:16, 1080p, при денному світлі. Телефон на штативі або стабілізаторі, рухайся плавно. На кожну кімнату — шматок від 4 до 30 секунд: саме такі кліпи приймає Genjutsu. Однотонний одяг, мінімум дзеркал, тримайся ближче до центру кадру.</p>
-        </div>
-      </div>
-      <div class="step">
-        <span class="step__n">02</span>
-        <div>
-          <span class="step__t">Зроби скриншот кімнати</span>
-          <p>З кожного шматка візьми кадр, де добре видно кімнату. Камера має стояти так само, як у відео: тоді перспектива нового фону ідеально збігатиметься з твоїм кадром.</p>
-        </div>
-      </div>
-      <div class="step">
-        <span class="step__n">03</span>
-        <div>
-          <span class="step__t">Згенеруй фон без себе</span>
-          <p>Відкрий Nano Banana (Gemini) або ChatGPT, завантаж скриншот і встав промпт «Фон» потрібної локації. AI прибере тебе з кадру й перетворить кімнату на нову локацію, зберігши розміри та місця предметів.</p>
-        </div>
-      </div>
-      <div class="step">
-        <span class="step__n">04</span>
-        <div>
-          <span class="step__t">Звір фон з оригіналом</span>
-          <p>Постав результат поруч з оригіналом. Диван, стіл, поручень мають бути на тих самих місцях і тієї самої висоти. Якщо щось «поїхало» — просто згенеруй ще раз.</p>
-        </div>
-      </div>
-      <div class="step">
-        <span class="step__n">05</span>
-        <div>
-          <span class="step__t">Запусти Genjutsu</span>
-          <p>Higgsfield → Video → Create Video → Genjutsu → режим <i>Objects swap</i>. Завантаж шматок відео, як референс додай фон із кроку 3 і встав промпт «Відео» тієї ж локації.</p>
-        </div>
-      </div>
-      <div class="step">
-        <span class="step__n">06</span>
-        <div>
-          <span class="step__t">Тест, потім фінал</span>
-          <p>Перший прогін роби в 720p — так дешевше. Фінал — у 1080p: чим вища якість, тим точніше зберігаються риси обличчя. Вартість Genjutsu показує ще до генерації.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section>
-    <div class="sect-head">
-      <span class="sect-num">Промпти / EN</span>
-      <h2>Шість локацій</h2>
-      <p class="sect-sub">Для кожної — два промпти. <b>A</b> генерує фон без тебе в Nano Banana, <b>B</b> вставляється в Genjutsu разом із цим фоном.</p>
-    </div>
-
-    <nav class="jump" aria-label="Локації">
-      <a href="#runway"><b>01</b>Подіум</a>
-      <a href="#witch"><b>02</b>Кухня відьми</a>
-      <a href="#abandoned"><b>03</b>100 років</a>
-      <a href="#monaco"><b>04</b>Монако</a>
-      <a href="#cappadocia"><b>05</b>Каппадокія</a>
-      <a href="#forest"><b>06</b>Ліс</a>
-    </nav>
-
-    <div class="cards">
-
-      <article class="card" id="runway">
-        <div class="card__top"><span class="card__n">01</span><h3>Подіум Paris Fashion Week</h3></div>
-        <div class="card__tags"><span class="guide-tag">Коридор</span><span class="guide-tag">Йдеш на камеру</span></div>
-        <p class="card__desc">Коридор перетворюється на глянцевий подіум: навколо глядачі, спалахи камер і фотографи. Іди впевнено, як модель, а в кінці зупинись у позі.</p>
-
-        <div class="prompt">
-          <div class="prompt__label"><span class="prompt__step">A</span><span class="prompt__text">Фон без тебе: скриншот кімнати + цей промпт</span><span class="prompt__tool">Nano Banana</span></div>
-<pre class="design design--long">Remove the person completely and fill the space naturally, so only the scene remains. Then transform this room into a Paris Fashion Week runway.
+<article class="pbox" aria-labelledby="runway-a">
+<div class="ph"><h4 id="runway-a">A. Фон без тебе</h4><span>Nano Banana</span></div>
+<p class="sub">Скриншот кімнати + цей промпт.</p>
+<div class="pact"><button type="button" class="btn btn--go" data-copy="p-runway-bg">Копіювати фон</button></div>
+<pre class="prompt" id="p-runway-bg">Remove the person completely and fill the space naturally, so only the scene remains. Then transform this room into a Paris Fashion Week runway.
 
 IMPORTANT: keep the exact same camera position, angle, lens, framing and aspect ratio. Every large object stays in exactly the same position, size, scale, proportions and height as in the original photo — only its material and style change. Do not move, resize, crop or zoom anything.
 
@@ -227,14 +173,13 @@ IMPORTANT: keep the exact same camera position, angle, lens, framing and aspect 
 - The runway itself stays completely empty.
 
 Lighting: bright high-key show lighting, soft reflections on the glossy runway floor. Editorial fashion-show look, cinematic, photorealistic, sharp details.</pre>
-          <div class="card__foot">
-            <button class="copy" type="button">Копіювати фон</button>
-          </div>
-        </div>
+</article>
 
-        <div class="prompt">
-          <div class="prompt__label"><span class="prompt__step">B</span><span class="prompt__text">Відео: Objects swap + фон з кроку A як референс</span><span class="prompt__tool">Genjutsu</span></div>
-<pre class="design design--long">Swap only the location: replace the room with the fashion runway from the location reference image. The person walks down the center of the glossy white runway toward the camera, in correct scale, with a soft reflection and shadow under their feet.
+<article class="pbox" aria-labelledby="runway-b">
+<div class="ph"><h4 id="runway-b">B. Відео</h4><span>Genjutsu</span></div>
+<p class="sub">Objects swap + фон з кроку A як референс.</p>
+<div class="pact"><button type="button" class="btn btn--go" data-copy="p-runway-video">Копіювати відео</button></div>
+<pre class="prompt" id="p-runway-video">Swap only the location: replace the room with the fashion runway from the location reference image. The person walks down the center of the glossy white runway toward the camera, in correct scale, with a soft reflection and shadow under their feet.
 
 Preserve the person exactly as in the original video: same face, identity, natural skin tone, facial expressions, lip movements and speech, hair, outfit, body, gestures and all movements. Preserve the original motion, camera movement, framing and timing.
 
@@ -243,20 +188,19 @@ The audience on both sides moves naturally: guests follow the person with their 
 Lighting: bright white overhead spotlights as in the reference image, realistic soft shadows on the person and on the floor.
 
 Match the person to the scene: same color temperature, exposure, contrast, sharpness, film grain and depth of field as the background, so they look filmed on location. Photorealistic, cinematic, fashion-week atmosphere, stable image, no morphing, no frame jitter.</pre>
-          <div class="card__foot">
-            <button class="copy" type="button">Копіювати відео</button>
-          </div>
-        </div>
-      </article>
+</article>
+</section>
 
-      <article class="card" id="witch">
-        <div class="card__top"><span class="card__n">02</span><h3>Кухня відьми</h3></div>
-        <div class="card__tags"><span class="guide-tag">Кухня</span><span class="guide-tag">Помішуєш у каструлі</span></div>
-        <p class="card__desc">Каструля стає чавунним котлом зі світним зіллям, шафки перетворюються на полиці з пляшечками й травами, а на стільниці сидить чорний кіт. Ідеально на жовтень.</p>
+<section class="scene" id="witch" aria-labelledby="witch-title">
+<p class="kick">Локація 2 · Кухня · помішуєш у каструлі</p>
+<h3 id="witch-title">Кухня відьми</h3>
+<p class="sub">Каструля стає чавунним котлом зі світним зіллям, шафки перетворюються на полиці з пляшечками й травами, а на стільниці сидить чорний кіт. Ідеально на жовтень.</p>
 
-        <div class="prompt">
-          <div class="prompt__label"><span class="prompt__step">A</span><span class="prompt__text">Фон без тебе: скриншот кімнати + цей промпт</span><span class="prompt__tool">Nano Banana</span></div>
-<pre class="design design--long">Remove the person completely and fill the space naturally, so only the scene remains. Then transform this modern kitchen into an old witch's kitchen.
+<article class="pbox" aria-labelledby="witch-a">
+<div class="ph"><h4 id="witch-a">A. Фон без тебе</h4><span>Nano Banana</span></div>
+<p class="sub">Скриншот кімнати + цей промпт.</p>
+<div class="pact"><button type="button" class="btn btn--go" data-copy="p-witch-bg">Копіювати фон</button></div>
+<pre class="prompt" id="p-witch-bg">Remove the person completely and fill the space naturally, so only the scene remains. Then transform this modern kitchen into an old witch's kitchen.
 
 IMPORTANT: keep the exact same camera position, angle, lens, framing and aspect ratio. Every large object stays in exactly the same position, size, scale, proportions and height as in the original photo — only its material and style change. Do not move, resize, crop or zoom anything.
 
@@ -270,14 +214,13 @@ IMPORTANT: keep the exact same camera position, angle, lens, framing and aspect 
 - The ceiling lamp becomes an old iron candle chandelier, the floor becomes worn wooden floorboards.
 
 Lighting: soft daylight from a small window mixed with warm candlelight and a magical purple glow from the cauldron. Cinematic, photorealistic, sharp details, no people.</pre>
-          <div class="card__foot">
-            <button class="copy" type="button">Копіювати фон</button>
-          </div>
-        </div>
+</article>
 
-        <div class="prompt">
-          <div class="prompt__label"><span class="prompt__step">B</span><span class="prompt__text">Відео: Objects swap + фон з кроку A як референс</span><span class="prompt__tool">Genjutsu</span></div>
-<pre class="design design--long">Swap the location and two objects:
+<article class="pbox" aria-labelledby="witch-b">
+<div class="ph"><h4 id="witch-b">B. Відео</h4><span>Genjutsu</span></div>
+<p class="sub">Objects swap + фон з кроку A як референс.</p>
+<div class="pact"><button type="button" class="btn btn--go" data-copy="p-witch-video">Копіювати відео</button></div>
+<pre class="prompt" id="p-witch-video">Swap the location and two objects:
 1. Location: replace the kitchen with the witch's kitchen from the location reference image.
 2. The pot on the stove becomes the black iron cauldron from the reference image, in exactly the same position and size, with glowing purple-green potion bubbling inside.
 3. The spoon in the person's hand becomes the long wooden ladle from the reference image. They stir the potion with exactly the same hand motion as in the original video.
@@ -289,20 +232,19 @@ Bring the scene to life naturally: the potion bubbles and glows, purple mist ris
 Lighting: warm candlelight and soft daylight from the window as in the reference image, mixed with the magical purple glow from the cauldron, realistic soft shadows on the person and on the wooden floor.
 
 Match the person to the scene: same color temperature, exposure, contrast, sharpness, film grain and depth of field as the background, so they look filmed on location. Photorealistic, cinematic, cozy autumn mood, stable image, no morphing, no frame jitter.</pre>
-          <div class="card__foot">
-            <button class="copy" type="button">Копіювати відео</button>
-          </div>
-        </div>
-      </article>
+</article>
+</section>
 
-      <article class="card" id="abandoned">
-        <div class="card__top"><span class="card__n">03</span><h3>Кімната через 100 років</h3></div>
-        <div class="card__tags"><span class="guide-tag">Вітальня</span><span class="guide-tag">Сидиш на дивані</span></div>
-        <p class="card__desc">Та сама кімната, у якій сто років не було людей: мох на дивані, ліани зі стелі, сонце крізь пробитий дах, а поруч спокійно пасеться олень.</p>
+<section class="scene" id="abandoned" aria-labelledby="abandoned-title">
+<p class="kick">Локація 3 · Вітальня · сидиш на дивані</p>
+<h3 id="abandoned-title">Кімната через 100 років</h3>
+<p class="sub">Та сама кімната, у якій сто років не було людей: мох на дивані, ліани зі стелі, сонце крізь пробитий дах, а поруч спокійно пасеться олень.</p>
 
-        <div class="prompt">
-          <div class="prompt__label"><span class="prompt__step">A</span><span class="prompt__text">Фон без тебе: скриншот кімнати + цей промпт</span><span class="prompt__tool">Nano Banana</span></div>
-<pre class="design design--long">Remove the person completely and fill the space naturally, so only the scene remains. Then transform this room into the same room abandoned for 100 years and reclaimed by nature.
+<article class="pbox" aria-labelledby="abandoned-a">
+<div class="ph"><h4 id="abandoned-a">A. Фон без тебе</h4><span>Nano Banana</span></div>
+<p class="sub">Скриншот кімнати + цей промпт.</p>
+<div class="pact"><button type="button" class="btn btn--go" data-copy="p-abandoned-bg">Копіювати фон</button></div>
+<pre class="prompt" id="p-abandoned-bg">Remove the person completely and fill the space naturally, so only the scene remains. Then transform this room into the same room abandoned for 100 years and reclaimed by nature.
 
 IMPORTANT: keep the exact same camera position, angle, lens, framing and aspect ratio. Every large object stays in exactly the same position, size, scale, proportions and height as in the original photo — only its material and style change. Do not move, resize, crop or zoom anything.
 
@@ -314,14 +256,13 @@ IMPORTANT: keep the exact same camera position, angle, lens, framing and aspect 
 - A young deer stands calmly in a free corner of the room, in realistic scale.
 
 Lighting: warm daylight from the same side as the window light in the original photo and through the hole in the ceiling, soft sunbeams with floating dust and pollen. Peaceful post-apocalyptic mood, lush green tones. Cinematic, photorealistic, sharp details, no people.</pre>
-          <div class="card__foot">
-            <button class="copy" type="button">Копіювати фон</button>
-          </div>
-        </div>
+</article>
 
-        <div class="prompt">
-          <div class="prompt__label"><span class="prompt__step">B</span><span class="prompt__text">Відео: Objects swap + фон з кроку A як референс</span><span class="prompt__tool">Genjutsu</span></div>
-<pre class="design design--long">Swap only the location: replace the room with the same room abandoned for 100 years and reclaimed by nature from the location reference image. The person stays in exactly the same place and pose, on the moss-covered furniture.
+<article class="pbox" aria-labelledby="abandoned-b">
+<div class="ph"><h4 id="abandoned-b">B. Відео</h4><span>Genjutsu</span></div>
+<p class="sub">Objects swap + фон з кроку A як референс.</p>
+<div class="pact"><button type="button" class="btn btn--go" data-copy="p-abandoned-video">Копіювати відео</button></div>
+<pre class="prompt" id="p-abandoned-video">Swap only the location: replace the room with the same room abandoned for 100 years and reclaimed by nature from the location reference image. The person stays in exactly the same place and pose, on the moss-covered furniture.
 
 Preserve the person exactly as in the original video: same face, identity, natural skin tone, facial expressions, lip movements and speech, hair, outfit, body, gestures and all movements. Preserve the original motion, camera movement, framing and timing.
 
@@ -332,20 +273,19 @@ Atmosphere: dust and pollen float in the sunbeams from the hole in the ceiling, 
 Lighting: warm soft golden daylight from the hole in the ceiling and from the window side, as in the reference image. The sunlight gently lights the person's face and hair, with a subtle green bounce light from the moss on the shadow side. Skin stays natural and warm, not green-tinted. Realistic soft shadows.
 
 Match the person to the scene: same color temperature, exposure, contrast, sharpness, film grain and depth of field as the background, so they look filmed on location. Photorealistic, cinematic, peaceful mood, stable image, no morphing, no frame jitter.</pre>
-          <div class="card__foot">
-            <button class="copy" type="button">Копіювати відео</button>
-          </div>
-        </div>
-      </article>
+</article>
+</section>
 
-      <article class="card" id="monaco">
-        <div class="card__top"><span class="card__n">04</span><h3>Монако і Lamborghini</h3></div>
-        <div class="card__tags"><span class="guide-tag">Кухня або вітальня</span><span class="guide-tag">Стоїш і говориш</span></div>
-        <p class="card__desc">Зліва ряд яскравих Lamborghini, справа набережна з пальмами та яхтами, а позаду місто на пагорбах. Найкраще працює там, де є вільний простір підлоги.</p>
+<section class="scene" id="monaco" aria-labelledby="monaco-title">
+<p class="kick">Локація 4 · Кухня або вітальня · стоїш і говориш</p>
+<h3 id="monaco-title">Монако і Lamborghini</h3>
+<p class="sub">Зліва ряд яскравих Lamborghini, справа набережна з пальмами та яхтами, а позаду місто на пагорбах. Найкраще працює там, де є вільний простір підлоги.</p>
 
-        <div class="prompt">
-          <div class="prompt__label"><span class="prompt__step">A</span><span class="prompt__text">Фон без тебе: скриншот кімнати + цей промпт</span><span class="prompt__tool">Nano Banana</span></div>
-<pre class="design design--long">Remove the person completely and fill the space naturally, so only the scene remains. Then transform this room into a luxury street in Monte Carlo, Monaco.
+<article class="pbox" aria-labelledby="monaco-a">
+<div class="ph"><h4 id="monaco-a">A. Фон без тебе</h4><span>Nano Banana</span></div>
+<p class="sub">Скриншот кімнати + цей промпт.</p>
+<div class="pact"><button type="button" class="btn btn--go" data-copy="p-monaco-bg">Копіювати фон</button></div>
+<pre class="prompt" id="p-monaco-bg">Remove the person completely and fill the space naturally, so only the scene remains. Then transform this room into a luxury street in Monte Carlo, Monaco.
 
 IMPORTANT: keep the exact same camera position, angle, lens, framing and aspect ratio. Every large object stays in exactly the same position, size, scale, proportions and height as in the original photo — only its material and style change. Do not move, resize, crop or zoom anything.
 
@@ -356,14 +296,13 @@ IMPORTANT: keep the exact same camera position, angle, lens, framing and aspect 
 - The ceiling becomes open blue sky.
 
 Lighting: warm golden late-afternoon sunlight from the same side as the main light in the original photo, long soft shadows of the palm trees on the pavement. Glamorous French Riviera mood. Cinematic, photorealistic, sharp details, no people in the foreground.</pre>
-          <div class="card__foot">
-            <button class="copy" type="button">Копіювати фон</button>
-          </div>
-        </div>
+</article>
 
-        <div class="prompt">
-          <div class="prompt__label"><span class="prompt__step">B</span><span class="prompt__text">Відео: Objects swap + фон з кроку A як референс</span><span class="prompt__tool">Genjutsu</span></div>
-<pre class="design design--long">Swap only the location: replace the room with the Monaco waterfront promenade from the location reference image. The person stands on the promenade next to the parked Lamborghinis: the cars are beside and slightly behind them, in realistic scale, never overlapping their body. Palm trees, the balustrade and the yachts are on the other side.
+<article class="pbox" aria-labelledby="monaco-b">
+<div class="ph"><h4 id="monaco-b">B. Відео</h4><span>Genjutsu</span></div>
+<p class="sub">Objects swap + фон з кроку A як референс.</p>
+<div class="pact"><button type="button" class="btn btn--go" data-copy="p-monaco-video">Копіювати відео</button></div>
+<pre class="prompt" id="p-monaco-video">Swap only the location: replace the room with the Monaco waterfront promenade from the location reference image. The person stands on the promenade next to the parked Lamborghinis: the cars are beside and slightly behind them, in realistic scale, never overlapping their body. Palm trees, the balustrade and the yachts are on the other side.
 
 Preserve the person exactly as in the original video: same face, identity, natural skin tone, facial expressions, lip movements and speech, hair, outfit, body, gestures and all movements. Preserve the original motion, camera movement, framing and timing.
 
@@ -372,20 +311,19 @@ Bring the scene to life naturally: palm leaves sway gently in the sea breeze, th
 Lighting and shadows: soft warm golden late-afternoon sunlight from the same side as in the reference image. One side of the face is lit, the other in gentle shade, with a warm rim light on the hair. The person casts a long soft shadow on the pavement in the same direction as the shadows of the palm trees, with a soft contact shadow under the feet, and the shadow moves with them. The glossy car paint shows a subtle reflection of the person.
 
 Match the person to the scene: same color temperature, exposure, contrast, sharpness, film grain and depth of field as the background, so they look filmed on location. Photorealistic, cinematic, glamorous French Riviera mood, stable image, no morphing, no frame jitter.</pre>
-          <div class="card__foot">
-            <button class="copy" type="button">Копіювати відео</button>
-          </div>
-        </div>
-      </article>
+</article>
+</section>
 
-      <article class="card" id="cappadocia">
-        <div class="card__top"><span class="card__n">05</span><h3>Повітряна куля над Каппадокією</h3></div>
-        <div class="card__tags"><span class="guide-tag">Балкон</span><span class="guide-tag">Стоїш біля поручня</span></div>
-        <p class="card__desc">Поручень стає бортиком кошика, а стеля — пальником і куполом кулі. Навколо сотні куль, унизу скелі-«димарі», і все це на рожевому світанку.</p>
+<section class="scene" id="cappadocia" aria-labelledby="cappadocia-title">
+<p class="kick">Локація 5 · Балкон · стоїш біля поручня</p>
+<h3 id="cappadocia-title">Повітряна куля над Каппадокією</h3>
+<p class="sub">Поручень стає бортиком кошика, а стеля — пальником і куполом кулі. Навколо сотні куль, унизу скелі-«димарі», і все це на рожевому світанку.</p>
 
-        <div class="prompt">
-          <div class="prompt__label"><span class="prompt__step">A</span><span class="prompt__text">Фон без тебе: скриншот кімнати + цей промпт</span><span class="prompt__tool">Nano Banana</span></div>
-<pre class="design design--long">Remove the person completely and fill the space naturally, so only the scene remains. Then transform this balcony into the inside of a hot air balloon basket floating high over Cappadocia at sunrise.
+<article class="pbox" aria-labelledby="cappadocia-a">
+<div class="ph"><h4 id="cappadocia-a">A. Фон без тебе</h4><span>Nano Banana</span></div>
+<p class="sub">Скриншот кімнати + цей промпт.</p>
+<div class="pact"><button type="button" class="btn btn--go" data-copy="p-cappadocia-bg">Копіювати фон</button></div>
+<pre class="prompt" id="p-cappadocia-bg">Remove the person completely and fill the space naturally, so only the scene remains. Then transform this balcony into the inside of a hot air balloon basket floating high over Cappadocia at sunrise.
 
 IMPORTANT: keep the exact same camera position, angle, lens, framing and aspect ratio. Every large object stays in exactly the same position, size, scale, proportions and height as in the original photo — only its material and style change. Do not move, resize, crop or zoom anything.
 
@@ -396,14 +334,13 @@ IMPORTANT: keep the exact same camera position, angle, lens, framing and aspect 
 - Everything beyond the railing becomes open sky with dozens of colorful hot air balloons, Cappadocia valleys and fairy chimney rock formations far below, soft morning haze.
 
 Lighting: low warm sunrise sun from the same side as the light in the original photo, creating golden backlight. Pink, orange and golden sky. Cinematic, photorealistic, sharp details, no people.</pre>
-          <div class="card__foot">
-            <button class="copy" type="button">Копіювати фон</button>
-          </div>
-        </div>
+</article>
 
-        <div class="prompt">
-          <div class="prompt__label"><span class="prompt__step">B</span><span class="prompt__text">Відео: Objects swap + фон з кроку A як референс</span><span class="prompt__tool">Genjutsu</span></div>
-<pre class="design design--long">Swap only the location: replace the balcony with the hot air balloon basket flying over Cappadocia at sunrise from the location reference image. The person stands inside the wicker basket; the leather-trimmed basket rim is at their waist height, the burner and the colorful balloon envelope are above, in realistic scale. No flowers or flower boxes.
+<article class="pbox" aria-labelledby="cappadocia-b">
+<div class="ph"><h4 id="cappadocia-b">B. Відео</h4><span>Genjutsu</span></div>
+<p class="sub">Objects swap + фон з кроку A як референс.</p>
+<div class="pact"><button type="button" class="btn btn--go" data-copy="p-cappadocia-video">Копіювати відео</button></div>
+<pre class="prompt" id="p-cappadocia-video">Swap only the location: replace the balcony with the hot air balloon basket flying over Cappadocia at sunrise from the location reference image. The person stands inside the wicker basket; the leather-trimmed basket rim is at their waist height, the burner and the colorful balloon envelope are above, in realistic scale. No flowers or flower boxes.
 
 Preserve the person exactly as in the original video: same face, identity, natural skin tone, facial expressions, lip movements and speech, hair, outfit, body, gestures and all movements. Preserve the original motion, camera movement, framing and timing.
 
@@ -412,20 +349,19 @@ The balloon is flying: the landscape below slowly glides past, the horizon drift
 Lighting and shadows: warm pink-golden sunrise light from the same side as in the reference image, with a golden rim light on the hair and shoulders. The shadow side is gently filled by the pink sky. Realistic soft shadows on the wicker basket.
 
 Match the person to the scene: same color temperature, exposure, contrast, sharpness, film grain and depth of field as the background, so they look filmed on location. Photorealistic, cinematic, dreamy sunrise mood, stable image, no morphing, no frame jitter.</pre>
-          <div class="card__foot">
-            <button class="copy" type="button">Копіювати відео</button>
-          </div>
-        </div>
-      </article>
+</article>
+</section>
 
-      <article class="card" id="forest">
-        <div class="card__top"><span class="card__n">06</span><h3>Чаювання в зачарованому лісі</h3></div>
-        <div class="card__tags"><span class="guide-tag">Вітальня зі столиком</span><span class="guide-tag">Наливаєш і п'єш</span></div>
-        <p class="card__desc">Диван стає замшілою колодою, чайник — глиняним глечиком, чашка — старовинною кружкою. Найефектніше виходить, коли знімаєш у промені сонця з вікна.</p>
+<section class="scene" id="forest" aria-labelledby="forest-title">
+<p class="kick">Локація 6 · Вітальня зі столиком · наливаєш і пʼєш</p>
+<h3 id="forest-title">Чаювання в зачарованому лісі</h3>
+<p class="sub">Диван стає замшілою колодою, чайник — глиняним глечиком, чашка — старовинною кружкою. Найефектніше виходить, коли знімаєш у промені сонця з вікна.</p>
 
-        <div class="prompt">
-          <div class="prompt__label"><span class="prompt__step">A</span><span class="prompt__text">Фон без тебе: скриншот кімнати + цей промпт</span><span class="prompt__tool">Nano Banana</span></div>
-<pre class="design design--long">Remove the person completely and fill the space naturally, so only the scene remains. Then transform this room into an ancient enchanted forest clearing at golden hour.
+<article class="pbox" aria-labelledby="forest-a">
+<div class="ph"><h4 id="forest-a">A. Фон без тебе</h4><span>Nano Banana</span></div>
+<p class="sub">Скриншот кімнати + цей промпт.</p>
+<div class="pact"><button type="button" class="btn btn--go" data-copy="p-forest-bg">Копіювати фон</button></div>
+<pre class="prompt" id="p-forest-bg">Remove the person completely and fill the space naturally, so only the scene remains. Then transform this room into an ancient enchanted forest clearing at golden hour.
 
 IMPORTANT: keep the exact same camera position, angle, lens, framing and aspect ratio. Every large object stays in exactly the same position, size, scale, proportions and height as in the original photo — only its material and style change. Do not move, resize, crop or zoom anything.
 
@@ -438,14 +374,13 @@ IMPORTANT: keep the exact same camera position, angle, lens, framing and aspect 
 - The rug and the floor become forest ground with moss, ferns, fallen leaves and small wild flowers.
 
 Lighting: keep the same light pattern as the original photo — warm golden sunbeams break through the trees from the same side and fall on the trunk, the table and the ground, with glowing dust and pollen in the beams. Everything else stays in deep green shadow. Cinematic, photorealistic, sharp details, no people.</pre>
-          <div class="card__foot">
-            <button class="copy" type="button">Копіювати фон</button>
-          </div>
-        </div>
+</article>
 
-        <div class="prompt">
-          <div class="prompt__label"><span class="prompt__step">B</span><span class="prompt__text">Відео: Objects swap + фон з кроку A як референс</span><span class="prompt__tool">Genjutsu</span></div>
-<pre class="design design--long">Swap the location and the objects on the table:
+<article class="pbox" aria-labelledby="forest-b">
+<div class="ph"><h4 id="forest-b">B. Відео</h4><span>Genjutsu</span></div>
+<p class="sub">Objects swap + фон з кроку A як референс.</p>
+<div class="pact"><button type="button" class="btn btn--go" data-copy="p-forest-video">Копіювати відео</button></div>
+<pre class="prompt" id="p-forest-video">Swap the location and the objects on the table:
 1. Location: replace the room with the enchanted forest clearing from the location reference image. The sofa becomes the moss-covered fallen tree trunk with the white sheepskin; the person sits on it in exactly the same place, height and pose.
 2. Tableware: the kettle becomes the ancient clay jug and the mug becomes the old clay cup from the reference image, in exactly the same size and position. Plates with snacks become the wooden board with bread and the bowl with berries and honeycomb.
 
@@ -462,142 +397,116 @@ Living forest: glowing dust and pollen float slowly in the sunbeams. A few dry l
 Lighting and shadows: keep the same light pattern as in the original video — a strong beam of warm golden sunlight through the trees falls on the person, the table and the ground; everything else stays in deep green shade. The clay jug and cup have a realistic matte texture with warm highlights. Skin stays natural and warm, not green-tinted. Realistic soft shadows on the table and the moss.
 
 Match the person to the scene: same color temperature, exposure, contrast, sharpness, film grain and depth of field as the background, so they look filmed on location. Photorealistic, cinematic, magical golden-hour mood, stable image, no morphing, no frame jitter.</pre>
-          <div class="card__foot">
-            <button class="copy" type="button">Копіювати відео</button>
-          </div>
-        </div>
-      </article>
+</article>
+</section>
+<h2 id="outfit" class="gsec">Бонус: новий образ без переодягання</h2>
+<p class="sub">Новий образ у кожній локації, і перед зйомкою переодягатися не треба.</p>
 
-    </div>
-  </section>
+<section class="scene" aria-labelledby="ghost-title">
+<h3 id="ghost-title">Образ на невидимому манекені</h3>
+<p class="sub">Знайди фото-натхнення з одягом і перетвори його на чистий референс: одяг на «невидимому манекені», без людини і зайвих деталей. Так Genjutsu не переплутає твоє обличчя з обличчям моделі.</p>
 
-  <section>
-    <div class="sect-head">
-      <span class="sect-num">Бонус</span>
-      <h2>Переодягнись</h2>
-      <p class="sect-sub">Новий образ у кожній локації — без того, щоб переодягатися перед зйомкою.</p>
-    </div>
-
-    <article class="card bonus">
-      <div class="card__top"><span class="card__n">+</span><h3>Образ на невидимому манекені</h3></div>
-      <div class="howto">
-        <p>Знайди фото-натхнення з одягом і перетвори його на чистий референс: одяг на «невидимому манекені», без людини і зайвих деталей. Так Genjutsu <b>не переплутає твоє обличчя з обличчям моделі</b>.</p>
-      </div>
-
-      <div class="prompt">
-        <div class="prompt__label"><span class="prompt__step">1</span><span class="prompt__text">Фото-натхнення + цей промпт</span><span class="prompt__tool">Nano Banana</span></div>
-<pre class="design">Recreate exactly the outfit from this photo as a professional fashion product photo on an invisible ghost mannequin. No person, no face, no hands, no skin — only the clothes, shoes and accessories.
+<article class="pbox" aria-labelledby="ghost-1">
+<div class="ph"><h4 id="ghost-1">1. Фото-натхнення + цей промпт</h4><span>Nano Banana</span></div>
+<div class="pact"><button type="button" class="btn btn--go" data-copy="p-outfit-front">Копіювати образ</button><span class="meta">вид спереду</span></div>
+<pre class="prompt" id="p-outfit-front">Recreate exactly the outfit from this photo as a professional fashion product photo on an invisible ghost mannequin. No person, no face, no hands, no skin — only the clothes, shoes and accessories.
 
 Remove everything else: no bag, no gloves, nothing held in the hands, no background from the original photo.
 
 Visible fabric texture, seams and folds, true colors, whites not overexposed. Plain medium grey seamless studio background, soft even studio lighting with gentle shadows. Full-length, front view, centered, photorealistic, high detail, vertical 9:16.</pre>
-        <div class="card__foot">
-          <button class="copy" type="button">Копіювати образ</button>
-          <span class="hint">вид спереду</span>
-        </div>
-      </div>
+</article>
 
-      <div class="prompt">
-        <div class="prompt__label"><span class="prompt__step">2</span><span class="prompt__text">Якщо стоїш у кадрі боком — додай другий ракурс</span><span class="prompt__tool">Nano Banana</span></div>
-<pre class="design">Show exactly the same outfit in a three-quarter view, the body slightly turned to the side, on the same invisible ghost mannequin, same plain medium grey background, same lighting and colors. No person, no face, no hands. Photorealistic, high detail, vertical 9:16.</pre>
-        <div class="card__foot">
-          <button class="copy" type="button">Копіювати ракурс</button>
-          <span class="hint">вид у три чверті</span>
-        </div>
-      </div>
+<article class="pbox" aria-labelledby="ghost-2">
+<div class="ph"><h4 id="ghost-2">2. Якщо стоїш у кадрі боком, додай другий ракурс</h4><span>Nano Banana</span></div>
+<div class="pact"><button type="button" class="btn btn--go" data-copy="p-outfit-side">Копіювати ракурс</button><span class="meta">вид у три чверті</span></div>
+<pre class="prompt" id="p-outfit-side">Show exactly the same outfit in a three-quarter view, the body slightly turned to the side, on the same invisible ghost mannequin, same plain medium grey background, same lighting and colors. No person, no face, no hands. Photorealistic, high detail, vertical 9:16.</pre>
+</article>
 
-      <div class="prompt">
-        <div class="prompt__label"><span class="prompt__step">3</span><span class="prompt__text">Додай у промпт «Відео» після опису локації</span><span class="prompt__tool">Genjutsu</span></div>
-<pre class="design">Outfit: replace the person's clothes and shoes with the outfit from the outfit reference image, fitted naturally to their body and pose, the fabric moving with them in every frame, lit by the same light as the scene. No clip-on microphone.</pre>
-        <div class="card__foot">
-          <button class="copy" type="button">Копіювати рядок</button>
-        </div>
-      </div>
+<article class="pbox" aria-labelledby="ghost-3">
+<div class="ph"><h4 id="ghost-3">3. Додай у промпт «Відео» після опису локації</h4><span>Genjutsu</span></div>
+<div class="pact"><button type="button" class="btn btn--go" data-copy="p-outfit-line">Копіювати рядок</button></div>
+<pre class="prompt" id="p-outfit-line">Outfit: replace the person's clothes and shoes with the outfit from the outfit reference image, fitted naturally to their body and pose, the fabric moving with them in every frame, lit by the same light as the scene. No clip-on microphone.</pre>
+<p class="tip"><b>Важливо</b>У реченні <i>Preserve the person…</i> видали слово <i>outfit</i>, а перший рядок заміни на <i>Swap the location and the outfit</i>. Референсів тоді буде два: фон і образ.</p>
+</article>
+</section>
 
-      <div class="warn">
-        <b>Важливо.</b> У реченні <i>Preserve the person…</i> видали слово <i>outfit</i>, а перший рядок
-        заміни на <i>Swap the location and the outfit</i>. Референсів тоді буде два: фон і образ.
-      </div>
-    </article>
-  </section>
+<h2 id="faq" class="gsec">Часті питання</h2>
+<details><summary>Яке відео зняти для Genjutsu?</summary><p>Вертикально 9:16, 1080p, при денному світлі, телефон на штативі або стабілізаторі. На кожну кімнату шматок від 4 до 30 секунд: саме такі кліпи приймає Genjutsu.</p></details>
+<details><summary>Де згенерувати фон без себе?</summary><p>У Nano Banana (Gemini) або в ChatGPT: завантаж скриншот кімнати й встав промпт «Фон» потрібної локації.</p></details>
+<details><summary>Що робити, якщо меблі на фоні «поїхали»?</summary><p>Згенеруй фон ще раз. Диван, стіл, поручень мають бути на тих самих місцях і тієї самої висоти, що й в оригіналі.</p></details>
+<details><summary>У якій якості запускати Genjutsu?</summary><p>Перший прогін у 720p, так дешевше. Фінал у 1080p: чим вища якість, тим точніше зберігаються риси обличчя. Вартість Genjutsu показує ще до генерації.</p></details>
+<details><summary>Як змінити одяг у відео?</summary><p>Зроби в Nano Banana образ на невидимому манекені й додай у промпт «Відео» рядок Outfit. Референсів тоді буде два: фон і образ.</p></details>
+</div>
 
-  <section>
-    <div class="sect-head">
-      <span class="sect-num">Профіль</span>
-      <h2>Автор промптів</h2>
-    </div>
+<aside class="aside" aria-labelledby="need-title">
+<h2 id="need-title">Що знадобиться</h2>
+<p class="sub">Один дубль у твоїй квартирі, шість локацій і дванадцять промптів: фон плюс відео для кожної.</p>
+<ul>
+<li><b>Телефон і штатив.</b> Або стабілізатор: камера має рухатися плавно.</li>
+<li><b>Nano Banana</b> у Gemini (або ChatGPT): генерує фон без тебе.</li>
+<li><b>Higgsfield Genjutsu:</b> переносить тебе з відео в нову локацію.</li>
+</ul>
+</aside>
+</div>
+</div>
 
-    <div class="profile">
-      <div class="profile__avatar">
-        <img src="../../assets/me.png" alt="Diana Tsiolkovska" width="100" height="100" loading="lazy">
-      </div>
-      <div class="profile__body">
-        <h3 class="profile__name">Diana | UGC &amp; AI Creator</h3>
-        <p class="profile__handle">@diana.tsiolkovska</p>
-        <ul class="profile__stats">
-          <li><b>569</b><i>дописів</i></li>
-          <li><b>5&nbsp;220</b><i>підписників</i></li>
-          <li><b>663</b><i>підписки</i></li>
-        </ul>
-        <p class="profile__bio">
-          <span>Твій UGC креатор з баченням майбутнього</span>
-          <span>Туторіали по AI | Зйомка | Монтаж</span>
-          <span>Portfolio &amp; Collab ⤵️</span>
-        </p>
-        <a class="profile__link" href="../../">diana-creator.site</a>
-      </div>
-    </div>
+<section class="related" aria-labelledby="related-title">
+<div class="wrap">
+<h2 id="related-title">Схожі гайди</h2>
+<ul class="rows">
+<li><a class="row" href="../perlyna/"><div class="th th--type" aria-hidden="true"><b>Сейф і Brabus</b></div><div class="ct"><span class="kick">AI-відео</span><h3>Зміни все навколо, крім себе</h3><p data-truncates="2 рядки на телефоні, повний опис у гайді">Сейф із кольє, паркінг з вишневим Brabus і сукня з кристалами. Обличчя, рухи й голос твої.</p><span class="meta">7 промптів · Nano Banana Pro · Genjutsu</span></div></a></li>
+<li><a class="row" href="../mashyna-mrii/"><div class="th"><img src="../mashyna-mrii/images/card-320.webp" width="320" height="568" alt="Рожева машина з дівчиною в рожевому костюмі" loading="lazy" decoding="async"></div><div class="ct"><span class="kick">AI-фото + відео</span><h3>Машина мрії через AI</h3><p data-truncates="2 рядки на телефоні, повний опис у гайді">Сіра машина стає рожевою: біла шкіра, туш у перемикачі, гардероб у багажнику.</p><span class="meta">22 промпти · Nano Banana · Gemini Omni · Genjutsu</span></div></a></li>
+</ul>
+</div>
+</section>
 
-    <div class="cta-stack">
-      <a class="btn-cta" href="https://www.instagram.com/diana.tsiolkovska/" target="_blank" rel="noopener noreferrer">Підписатись @diana.tsiolkovska</a>
-      <a class="btn-primary" href="https://ig.me/m/diana.tsiolkovska" target="_blank" rel="noopener noreferrer">Написати мені</a>
-      <a class="btn-guides" href="../">Безкоштовні гайди</a>
-    </div>
-  </section>
-
+<section class="band authorband" aria-label="Автор гайду">
+<div class="wrap">
+<div class="sig">
+<img src="../../assets/me-480.webp" width="480" height="640" alt="Діана Ціолковська" loading="lazy" decoding="async">
+<div><p class="who-line">Промпти від @diana.tsiolkovska</p><p class="sub" style="margin-top:6px">Зняла відео за цим гайдом? Відміть мене, покажу найкращі роботи в сторіз.</p></div>
+<div class="stack"><a class="btn btn--go" href="https://www.instagram.com/diana.tsiolkovska/" target="_blank" rel="noopener noreferrer">Підписатись @diana.tsiolkovska</a><a class="btn btn--line" href="https://ig.me/m/diana.tsiolkovska" target="_blank" rel="noopener noreferrer">Написати в Direct</a></div>
+</div>
+</div>
+</section>
 </main>
 
-<footer>
-  <div class="wrap">
-    <p class="sign">Гайд від <a href="https://www.instagram.com/diana.tsiolkovska/" target="_blank" rel="noopener noreferrer">@diana.tsiolkovska</a></p>
-    <p class="foot-note">Зняла відео за цим гайдом? Відміть мене — покажу найкращі роботи в сторіз.</p>
-    <div class="foot-links">
-      <a href="../">Інші гайди</a>
-      <a href="../../">diana-creator.site</a>
-    </div>
-  </div>
+<footer class="wrap">
+<div class="foot">
+<span>© Diana Tsiolkovska</span>
+<a href="../">Інші гайди</a>
+<a href="../../">Знімаю UGC- і AI-відео для брендів</a>
+</div>
 </footer>
 
 <script>
 (function(){
+  // Prompts are static text in the <pre> blocks; each button copies the block named in data-copy
   function fallback(text, done){
     var ta = document.createElement('textarea');
     ta.value = text;
-    ta.setAttribute('readonly','');
+    ta.setAttribute('readonly', '');
     ta.style.cssText = 'position:absolute;left:-9999px;top:0';
     document.body.appendChild(ta);
     ta.select(); ta.setSelectionRange(0, ta.value.length);
-    try{ document.execCommand('copy'); done(); }catch(e){}
+    try { document.execCommand('copy'); done(); } catch (e) {}
     document.body.removeChild(ta);
   }
   function copyText(text, btn){
     var done = function(){
-      btn.dataset.label = btn.dataset.label || btn.textContent;
+      btn.setAttribute('data-label', btn.getAttribute('data-label') || btn.textContent);
       btn.textContent = 'Скопійовано ✓';
-      btn.classList.add('done');
       clearTimeout(btn._t);
-      btn._t = setTimeout(function(){ btn.textContent = btn.dataset.label; btn.classList.remove('done'); }, 1800);
+      btn._t = setTimeout(function(){ btn.textContent = btn.getAttribute('data-label'); }, 1800);
     };
-    if(navigator.clipboard && window.isSecureContext){
+    if (navigator.clipboard && window.isSecureContext) {
       navigator.clipboard.writeText(text).then(done, function(){ fallback(text, done); });
     } else { fallback(text, done); }
   }
-  // Each location card holds two prompts, so copy from the nearest .prompt block
-  document.querySelectorAll('.prompt .copy').forEach(function(btn){
-    btn.addEventListener('click', function(){
-      var pre = btn.closest('.prompt').querySelector('.design');
-      copyText(pre.textContent.trim(), btn);
-    });
+  var copies = document.querySelectorAll('[data-copy]');
+  for (var c = 0; c < copies.length; c++) copies[c].addEventListener('click', function(){
+    var pre = document.getElementById(this.getAttribute('data-copy'));
+    if (pre) copyText(pre.textContent.replace(/^\s+|\s+$/g, ''), this);
   });
 })();
 </script>

@@ -44,8 +44,9 @@
 /* portfolio spread */
 .B .spread { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 36px 20px; }
 .B .spread figure { margin: 0; }
-.B .spread .big { grid-column: span 2; grid-row: span 2; }
-.B .spread figcaption { margin-top: 10px; font-size: 14px; line-height: 1.4; }
+/* The caption box has a fixed minimum height for every card, and the player controls appear inside it (over the
+   caption) — starting or stopping a video never moves the cards below. */
+.B .spread figcaption { position: relative; margin-top: 10px; min-height: 76px; font-size: 14px; line-height: 1.4; }
 .B .spread figcaption b { font-weight: 600; }
 .B .spread figcaption span { color: var(--sub); }
 .B .more { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; margin-top: 40px; border-top: 1px solid var(--rule); padding-top: 24px; }
@@ -62,7 +63,7 @@
 .B .vdur--snd svg { width: 14px; height: 14px; }
 .B .vsnd { position: absolute; right: 10px; bottom: 10px; z-index: 3; width: 44px; height: 44px; border-radius: 50%; border: 0; background: #fff; color: var(--ink); display: inline-flex; align-items: center; justify-content: center; cursor: pointer; padding: 0; }
 .B .vsnd svg, .B .vbtn--snd svg { width: 20px; height: 20px; display: block; }
-.B .vctl { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; margin-top: 10px; }
+.B .vctl { position: absolute; inset: -4px 0 auto 0; z-index: 1; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; padding-top: 4px; background: #fff; }
 .B .vseek { flex: 1 0 100%; --p: 0%; -webkit-appearance: none; appearance: none; height: 44px; margin: -16px 0 -12px; background: transparent; cursor: pointer; }
 .B .vseek::-webkit-slider-runnable-track { height: 3px; background: linear-gradient(to right, var(--acc) var(--p), var(--rule) var(--p)); }
 .B .vseek::-webkit-slider-thumb { -webkit-appearance: none; width: 12px; height: 12px; margin-top: -4.5px; border-radius: 50%; background: var(--acc); border: 0; }
@@ -124,7 +125,6 @@
   .B .revs { grid-template-columns: minmax(0, 1fr); gap: 30px; }
   .B .rev blockquote { font-size: 20px; }
   .B .spread { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 12px; }
-  .B .spread .big { grid-column: span 2; grid-row: auto; }
   .B .more .btn { width: 100%; }
   .B .vtot { display: none; }
   .B .times { grid-template-columns: repeat(2, minmax(0, 1fr)); }

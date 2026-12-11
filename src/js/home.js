@@ -106,7 +106,8 @@
     c.btnPlay.type = c.btnSnd.type = 'button';
     var clock = el('span', 'vtime', '<span>0:00</span><span class="vtot"> / ' + c.dur + '</span>');
     bar.appendChild(seek); bar.appendChild(c.btnPlay); bar.appendChild(clock); bar.appendChild(c.btnSnd);
-    c.fig.insertBefore(bar, c.fig.querySelector('figcaption'));
+    // Inside the caption box (reserved height), so the controls never push the grid down
+    c.fig.querySelector('figcaption').appendChild(bar);
 
     var show = function () {
       var p = v.duration ? v.currentTime / v.duration : 0;

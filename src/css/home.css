@@ -21,11 +21,12 @@
 /* brand logos: equal cells, hairlines, optical size per logo via --k */
 .B .logos { border-top: 1px solid var(--ink); border-bottom: 1px solid var(--rule); padding-top: 16px; }
 .B .logos > .sub { font: 500 14px Onest, sans-serif; margin: 0; }
-.B .lgrid { list-style: none; margin: 8px 0 0; padding: 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); --lg: 118px; }
+.B .lgrid { list-style: none; margin: 8px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); --lg: 118px; }
 .B .lgrid li { height: 150px; display: flex; align-items: center; justify-content: center; padding: 0 12px; }
 .B .lgrid li + li { border-left: 1px solid var(--rule); }
+.B .lgrid li:nth-child(4n+1) { border-left: 0; }
+.B .lgrid li:nth-child(n+5) { border-top: 1px solid var(--rule); }
 .B .lgrid img { display: block; height: calc(var(--lg) * var(--k)); width: auto; max-width: 100%; object-fit: contain; }
-.B .also { font-size: 14px; color: var(--sub); padding: 12px 0 16px; border-top: 1px solid var(--rule); }
 
 /* reviews: four verbatim excerpts with the DM screenshot as proof; rows line up across cards */
 .B .revband { background: var(--lilac); margin-top: 72px; }
@@ -118,10 +119,8 @@
   .B .who p { font-size: 17px; }
   .B .who .who-name { font-size: 22px; }
   .B .who .who-name span { display: block; font-size: 16px; margin-top: 2px; }
-  .B .lgrid { grid-template-columns: repeat(3, minmax(0, 1fr)); --lg: 74px; }
+  .B .lgrid { --lg: 74px; }
   .B .lgrid li { height: 108px; padding: 0 8px; }
-  .B .lgrid li:nth-child(3n+1) { border-left: 0; }
-  .B .lgrid li:nth-child(n+4) { border-top: 1px solid var(--rule); }
   .B .revs { grid-template-columns: minmax(0, 1fr); gap: 30px; }
   .B .rev blockquote { font-size: 20px; }
   .B .spread { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 12px; }

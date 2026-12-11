@@ -1,0 +1,6 @@
+# GitHub Pages (Jekyll) build settings. Dot-folders (.claude) are skipped by default;
+# these repo files are for people and tools, not for the website.
+exclude:
+  - CLAUDE.md
+  - README.md
+  - optimize-media.sh
